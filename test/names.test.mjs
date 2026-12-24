@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import { peopleQuery, sortBands, sorter } from "../scripts/people.mjs";
 import { adult, build, buildCompanies, buildPlayers, company, fold, ordinary, pen, playerQuery, read, tidy } from "../scripts/update.mjs";
 
 const list = (name) => { const file = new URL(`../names/${name}.txt`, import.meta.url); return fs.existsSync(file) ? read(fs.readFileSync(file, "utf8")) : []; };
@@ -44,8 +45,22 @@ test("football players", () => {
   assert.match(playerQuery(0, 14), /"1900-01-01T[^]*"1901-03-01T/);
 });
 
+test("names per profession", () => {
+  const now = new Date("2026-06-15T00:00:00Z");
+  const row = (n, en, pages, job = "Q1", more = {}) => ({ p: `x/Q${n}`, born: "1980-03-02T00:00:00Z", pages: String(pages), job: `http://www.wikidata.org/entity/${job}`, en, ...more });
+  const names = sorter({ Q1: new Set(["actors"]), Q2: new Set(["music", "comedians"]) }, new Set(["goneperson"]), now);
+  names.add([row(1, "Maya Vale", 12), row(1, "Maya Vale", 12, "Q2"), row(2, "Teo Rayburn", 4), row(3, "Zintara", 20, "Q2"), row(4, "Gone Person", 30), row(5, "James Jones", 30), row(6, "Young Talent", 30, "Q1", { born: "2010-03-02T00:00:00Z" }), row(7, "Unknown Job", 30, "Q9"), row(8, "Corin", 30), row(9, "Smallname", 3)]);
+  names.add([10, 11, 12].map((n) => row(n, `Corin Dalemont${"abc"[n - 10]}`, 3)));
+  assert.deepEqual(names.lists("actors"), [["Maya Vale"], ["Corin Dalemonta", "Corin Dalemontb", "Corin Dalemontc", "Teo Rayburn"]]);
+  assert.deepEqual([names.lists("music"), names.lists("comedians")[0]], [[["Maya Vale"], []], ["Maya Vale"]]);
+  assert.deepEqual(names.stage(), ["Zintara"], "Corin is also a first name");
+  assert.deepEqual(sortBands([{ en: "The Hollow Lanterns", pages: "14" }, { en: "Queen", pages: "90" }, { en: "Small Band Here", pages: "3" }]), [["The Hollow Lanterns"], ["Queen", "Small Band Here"]]);
+  assert.match(peopleQuery(["Q1", "Q2"])(0, 12), /IN \(wd:Q1, wd:Q2\)/);
+});
+
 test("the lists are clean", () => {
-  for (const name of ["closed", "famous", "wikidata", "footballers", "footballers-all"]) {
+  const files = fs.readdirSync(new URL("../names/", import.meta.url)).map((file) => file.replace(/\.txt$/, "")).filter((name) => !["companies", "wikidata-companies", "official-words", "removed"].includes(name));
+  for (const name of files) {
     const lines = list(name);
     if (["closed", "famous"].includes(name)) assert.ok(lines.length > 1000, name);
     for (const line of lines) {

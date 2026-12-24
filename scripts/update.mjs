@@ -10,7 +10,7 @@ const ALL_PLAYERS = new URL("../names/footballers-all.txt", import.meta.url);
 const MIN = Number(process.env.MIN_PAGES || 30);
 const MIN_COMPANY = Number(process.env.MIN_COMPANY_PAGES || 20);
 const MIN_PLAYER = Number(process.env.MIN_PLAYER_PAGES || 10);
-const OLDEST = 1900;
+export const OLDEST = 1900;
 const ENDPOINT = "https://query.wikidata.org/sparql";
 // Wikimedia asks scripts to say who they are and where to find who runs them.
 const AGENT = `public-figures/1.0 (https://github.com/${process.env.GITHUB_REPOSITORY || "yudikorsou/public-figures"}; monthly update of a public list) node/${process.versions.node}`;
@@ -41,7 +41,7 @@ export const companyQuery = (from, to) => `SELECT DISTINCT ?p ?en ?mul WHERE {
 }`;
 
 /** Football players (Q937857) by the month they were born, counted from January 1900. pages: how many projects like Wikipedia have a page. */
-const month = (n) => new Date(Date.UTC(OLDEST, n, 1)).toISOString().slice(0, 10);
+export const month = (n) => new Date(Date.UTC(OLDEST, n, 1)).toISOString().slice(0, 10);
 export const playerQuery = (from, to) => `SELECT ?p ?born ?pages ?en ?mul WHERE {
   hint:Query hint:optimizer "None".
   ?p wdt:P569 ?born. hint:Prior hint:rangeSafe true.
@@ -73,8 +73,8 @@ export function tidy(text) {
 export const pen = (text) => (tidy(text).split(" ").every((word) => /^\p{Lu}[\p{L}\p{M}-]{2,}$/u.test(word)) ? tidy(text) : "");
 
 const common = JSON.parse(fs.readFileSync(new URL("common.json", import.meta.url), "utf8"));
-const firsts = new Set(common.first.map(fold));
-const lasts = new Set(common.last.map(fold));
+export const firsts = new Set(common.first.map(fold));
+export const lasts = new Set(common.last.map(fold));
 /** James Jones, Luis Garcia: too many people have that name. */
 export const ordinary = (name) => { const words = name.split(" "); return firsts.has(fold(words[0])) && lasts.has(fold(words.slice(1).join(""))); };
 
@@ -121,7 +121,7 @@ export function buildPlayers(rows, known = new Set(), pages = MIN_PLAYER, now = 
 
 export const read = (text) => text.split(/\r?\n/).map((line) => line.replace(/#.*/, "").trim()).filter(Boolean);
 
-async function ask(make, from, to, tries = 4) {
+export async function ask(make, from, to, tries = 4) {
   for (let i = 1; ; i += 1) {
     let status = 0;
     try {
@@ -146,7 +146,7 @@ async function ask(make, from, to, tries = 4) {
 }
 
 /** One question at a time, and smaller ones when a question is too big. */
-async function collect(make, from, to, what = "pages") {
+export async function collect(make, from, to, what = "pages") {
   const rows = await ask(make, from, to);
   await sleep(3000);
   if (rows) { console.log(`${from} to ${to - 1} ${what}: ${rows.length} rows`); return rows; }
@@ -154,9 +154,9 @@ async function collect(make, from, to, what = "pages") {
   return [...await collect(make, from, half, what), ...await collect(make, half, to, what)];
 }
 
-const listed = (names) => new Set(names.flatMap((name) => read(fs.readFileSync(new URL(`../names/${name}.txt`, import.meta.url), "utf8"))).map(fold));
+export const listed = (names) => new Set(names.flatMap((name) => read(fs.readFileSync(new URL(`../names/${name}.txt`, import.meta.url), "utf8"))).map(fold));
 /** A bad answer never empties a list. */
-function save(file, names, least, about) {
+export function save(file, names, least, about) {
   const before = fs.existsSync(file) ? read(fs.readFileSync(file, "utf8")).length : 0;
   if (names.length < least || names.length < before * 0.8) throw new Error(`Only ${names.length} names, and there were ${before}. Nothing was changed.`);
   fs.writeFileSync(file, `# Made by scripts/update.mjs on ${new Date().toISOString().slice(0, 10)}. Do not change this file by hand: it is made again every month.\n${about}\n${names.join("\n")}\n`);
