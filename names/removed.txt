@@ -1,0 +1,1 @@
+# Names that the monthly update must leave out, one per line. For people who asked for it.

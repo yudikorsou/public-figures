@@ -1,0 +1,56 @@
+# public-figures
+
+Names of famous people that others might try to impersonate. For websites and apps where people choose a user name. Free to use for anything, and updated every month.
+
+Being on this list says only one thing: this name is well known. It says nothing about the person, and nothing about someone who happens to have the same name.
+
+## The lists
+
+| File | What is in it | Meant for |
+|---|---|---|
+| [`names/closed.txt`](names/closed.txt) | Names that nearly everyone connects to one person: Beyoncé, Lionel Messi, Shah Rukh Khan. Made by hand. | Do not give out such a user name, unless someone shows who they are |
+| [`names/famous.txt`](names/famous.txt) | Famous names that ordinary people have too: Sam Smith, Jan Smit, Luis Suárez. Thousands. | Allow it, but let a person look |
+| [`names/wikidata.txt`](names/wikidata.txt) | More of those, made by a script every month from Wikidata. The file is there after the first run. | Allow it, but let a person look |
+
+One name per line. Empty lines and lines with `#` are not names. A line with `!` in `famous.txt` is an ordinary name that only looks like a famous one, such as `!Christine`: never flag it.
+
+```
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/closed.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/famous.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/wikidata.txt
+```
+
+## How to use it well
+
+- **Never block or remove someone because of `famous.txt` or `wikidata.txt`.** Many ordinary people share a name with someone famous. Let a person decide.
+- Compare names without accents, spaces and capitals: "Beyoncé" and `beyonce` are the same. People also change letters (`t0mcruise`), add words (`realtomcruise`) and make small mistakes on purpose (`tomcruize`).
+- Give the real person a way in. A closed name should open for someone who shows who they are.
+- Keep first names free. `anna` and `tom` are for everyone.
+
+## The monthly update
+
+On the 3rd of every month GitHub runs [`scripts/update.mjs`](scripts/update.mjs). It asks [Wikidata](https://www.wikidata.org), the free database behind Wikipedia, for people with a page in at least 30 projects like Wikipedia, born since 1900. It adds the name and known pen names or stage names.
+
+- Only people of 18 and older.
+- Only names of two to four words, in Latin letters. One word can be an ordinary first name, so those are added by hand.
+- Only names. No birth dates, accounts, pictures or anything else are kept.
+- It writes `names/wikidata.txt` and nothing else. When the answer looks wrong, such as far fewer names than before, nothing is changed.
+
+To run it yourself: `npm run update`, with Node.js 20 or newer. To check the lists: `npm test`.
+
+## Add or remove a name
+
+Open an issue or a pull request. For `closed.txt`, the question is: would nearly everyone think of this one person? If many ordinary people have the name, it belongs in `famous.txt`.
+
+Is your own name on a list, and do you want it removed? Open an issue. Names in `wikidata.txt` come back every month, so for those we put it in [`names/removed.txt`](names/removed.txt), and the update leaves it out.
+
+The lists made by hand were written with the help of AI, so there can be mistakes and gaps. Corrections are welcome.
+
+## Sources and license
+
+Everything here is [CC0](LICENSE): use it for anything, without asking. The names come from:
+
+- [Wikidata](https://www.wikidata.org/wiki/Wikidata:Licensing), CC0
+- Pantheon 1.0: Yu, A. Z., Ronen, S., Hu, K., Lu, T., Hidalgo, C. A. (2016), [doi:10.7910/DVN/28201](https://doi.org/10.7910/DVN/28201), CC0
+- "Celebrities" from [dariusk/corpora](https://github.com/dariusk/corpora), CC0
+- Names added by hand

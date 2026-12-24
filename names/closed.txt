@@ -1,0 +1,2011 @@
+# Names that nearly everyone connects to one public person. Meant to be closed: nobody gets such a user name without showing who they are.
+# One name per line: first name, then last name, or a stage name. Never an ordinary first name on its own, like Anna or Tom.
+# A name that many ordinary people have too belongs in famous.txt. A line with # is not read.
+
+# Politics and public life
+Donald Trump
+Joe Biden
+Barack Obama
+Kamala Harris
+Hillary Clinton
+Bernie Sanders
+Emmanuel Macron
+Keir Starmer
+Boris Johnson
+Angela Merkel
+Olaf Scholz
+Friedrich Merz
+Giorgia Meloni
+Mark Rutte
+Geert Wilders
+Rob Jetten
+Ursula von der Leyen
+Volodymyr Zelensky
+Volodymyr Zelenskyy
+Vladimir Putin
+Xi Jinping
+Narendra Modi
+Justin Trudeau
+Mark Carney
+Benjamin Netanyahu
+Recep Erdogan
+Javier Milei
+Nayib Bukele
+Greta Thunberg
+King Charles
+Prince William
+Kate Middleton
+Prince Harry
+Meghan Markle
+Willem Alexander
+
+# Technology, business and crypto
+Elon Musk
+Jeff Bezos
+Bill Gates
+Mark Zuckerberg
+Tim Cook
+Sam Altman
+Dario Amodei
+Sundar Pichai
+Satya Nadella
+Jensen Huang
+Larry Page
+Sergey Brin
+Jack Dorsey
+Pavel Durov
+Warren Buffett
+Richard Branson
+Satoshi Nakamoto
+Vitalik Buterin
+Michael Saylor
+Brian Armstrong
+Changpeng Zhao
+Billy Markus
+Jackson Palmer
+Adam Back
+Hal Finney
+Nick Szabo
+
+# Sport
+Cristiano Ronaldo
+Lionel Messi
+Kylian Mbappe
+Erling Haaland
+Virgil van Dijk
+Memphis Depay
+David Beckham
+Max Verstappen
+Lewis Hamilton
+Charles Leclerc
+Valentino Rossi
+Michael Jordan
+LeBron James
+Stephen Curry
+Kevin Durant
+Kyrie Irving
+Roger Federer
+Rafael Nadal
+Novak Djokovic
+Serena Williams
+Tiger Woods
+Usain Bolt
+Simone Biles
+Tom Brady
+Patrick Mahomes
+Mike Tyson
+Floyd Mayweather
+Conor McGregor
+Tyson Fury
+
+# Music, film and online
+Taylor Swift
+Eminem
+Kanye West
+Kim Kardashian
+Kylie Jenner
+Kendall Jenner
+Justin Bieber
+Selena Gomez
+Ariana Grande
+Billie Eilish
+Lady Gaga
+Katy Perry
+Bruno Mars
+Ed Sheeran
+Dua Lipa
+Harry Styles
+Travis Scott
+Kendrick Lamar
+Snoop Dogg
+Nicki Minaj
+Cardi B
+Bad Bunny
+Karol G
+Jennifer Lopez
+Tom Cruise
+Tom Hanks
+Brad Pitt
+Angelina Jolie
+Leonardo DiCaprio
+Johnny Depp
+Will Smith
+Dwayne Johnson
+Kevin Hart
+Emma Watson
+Scarlett Johansson
+Margot Robbie
+Keanu Reeves
+Oprah Winfrey
+Ellen DeGeneres
+Joe Rogan
+Jimmy Fallon
+Gordon Ramsay
+Logan Paul
+Jake Paul
+MrBeast
+PewDiePie
+Kai Cenat
+Khaby Lame
+
+# Stage names and names everyone knows as one word
+Beyoncé
+Rihanna
+Shakira
+Madonna
+Zendaya
+Skrillex
+Deadmau5
+Avicii
+Tiësto
+Stormzy
+Ludacris
+Macklemore
+Timbaland
+Lizzo
+Coolio
+Rosalía Vila
+Post Malone
+The Weeknd
+Lil Wayne
+Lil Nas X
+Doja Cat
+Ice Cube
+Ice Spice
+Jay Z
+P Diddy
+Puff Daddy
+50 Cent
+Daddy Yankee
+XXXTentacion
+DaBaby
+Megan Thee Stallion
+Sabrina Carpenter
+Olivia Rodrigo
+Chappell Roan
+Charli XCX
+Oprah
+Banksy
+Neymar
+Ronaldinho
+Mbappé
+Zelensky
+Zelenskyy
+Markiplier
+Jacksepticeye
+IShowSpeed
+Pokimane
+SSSniperWolf
+DanTDM
+
+# Dutch artists
+Marco Borsato
+Guus Meeuwis
+André Hazes
+André Rieu
+Armin van Buuren
+Martin Garrix
+Hardwell
+Afrojack
+Oliver Heldens
+Don Diablo
+Duncan Laurence
+Joost Klein
+Ilse DeLange
+Caro Emerald
+Trijntje Oosterhuis
+Glennis Grace
+Gerard Joling
+René Froger
+Lee Towers
+Nick en Simon
+Suzan en Freek
+Suzan Freek
+Miss Montreal
+Within Temptation
+Fresku
+Goldband
+Roxy Dekker
+Mart Hoogkamer
+Yves Berendsen
+Samantha Steenwijk
+Davina Michelle
+Maan de Steenwinkel
+Emma Heesters
+Ronnie Flex
+Lil Kleine
+Kraantje Pappie
+Broederliefde
+Sevn Alias
+Jonna Fraser
+Frenna
+Josylvio
+Bizzey
+Edsilia Rombley
+Jeangu Macrooy
+Douwe Bob
+OG3NE
+Rob de Nijs
+Boudewijn de Groot
+Ramses Shaffy
+
+# Footballers
+Frenkie de Jong
+Matthijs de Ligt
+Cody Gakpo
+Denzel Dumfries
+Xavi Simons
+Wout Weghorst
+Nathan Aké
+Donyell Malen
+Tijjani Reijnders
+Ryan Gravenberch
+Jurriën Timber
+Quinten Timber
+Micky van de Ven
+Bart Verbruggen
+Teun Koopmeiners
+Steven Bergwijn
+Georginio Wijnaldum
+Jeremie Frimpong
+Brian Brobbey
+Noa Lang
+Daley Blind
+Jasper Cillessen
+Arjen Robben
+Robin van Persie
+Wesley Sneijder
+Rafael van der Vaart
+Ruud Gullit
+Marco van Basten
+Frank Rijkaard
+Dennis Bergkamp
+Johan Cruijff
+Johan Cruyff
+Clarence Seedorf
+Edgar Davids
+Patrick Kluivert
+Justin Kluivert
+Ruud van Nistelrooij
+Ruud van Nistelrooy
+Edwin van der Sar
+Klaas Jan Huntelaar
+Dirk Kuyt
+Ronald Koeman
+Louis van Gaal
+Guus Hiddink
+Jaap Stam
+Vivianne Miedema
+Lieke Martens
+Jill Roord
+Danielle van de Donk
+Shanice van de Sanden
+Sarina Wiegman
+Jude Bellingham
+Vinicius Junior
+Lamine Yamal
+Robert Lewandowski
+Kevin De Bruyne
+Harry Kane
+Bukayo Saka
+Phil Foden
+Marcus Rashford
+Luka Modric
+Karim Benzema
+Paulo Dybala
+Antoine Griezmann
+Paul Pogba
+Zlatan Ibrahimovic
+Andres Iniesta
+Zinedine Zidane
+Thierry Henry
+Diego Maradona
+Ronaldo Nazario
+Wayne Rooney
+Manuel Neuer
+Thibaut Courtois
+Romelu Lukaku
+Eden Hazard
+Gianluigi Buffon
+Sadio Mane
+Heungmin Son
+Jamal Musiala
+Florian Wirtz
+Raphinha
+Ousmane Dembele
+Achraf Hakimi
+Alexia Putellas
+Aitana Bonmati
+Megan Rapinoe
+Jose Mourinho
+Pep Guardiola
+Jurgen Klopp
+Carlo Ancelotti
+
+# YouTubers and streamers
+Enzo Knol
+Kwebbelkop
+NikkieTutorials
+Nikkie de Jager
+StukTV
+Dylan Haegens
+Gio Latooy
+Monica Geuze
+Anna Nooshin
+MeisjeDjamila
+DusDavid
+LinkTijger
+Bankzitters
+Koen van Heest
+Milo ter Reegen
+Matthy het Lam
+Robbie van de Graaf
+Kalvijn
+OnneDi
+Famke Louise
+Rutger Vink
+Mark Rober
+Marques Brownlee
+MKBHD
+Casey Neistat
+Linus Tech Tips
+Dude Perfect
+Emma Chamberlain
+David Dobrik
+Lilly Singh
+Zoella
+KSI
+Adin Ross
+xQc
+Valkyrae
+Amouranth
+GeorgeNotFound
+TommyInnit
+CaptainSparklez
+VanossGaming
+Smosh
+Vsauce
+Veritasium
+PrestonPlayz
+Ryan Trahan
+Airrack
+Charli D'Amelio
+Dixie D'Amelio
+Addison Rae
+Bella Poarch
+Ibai Llanos
+AuronPlay
+elrubiusOMG
+Fernanfloo
+Luisito Comunica
+Felipe Neto
+CarryMinati
+Technical Guruji
+Duke Dennis
+JiDion
+SteveWillDoIt
+Bretman Rock
+Jeffree Star
+Tana Mongeau
+Jesser
+
+# UK artists
+Coldplay
+Elton John
+Paul McCartney
+Ringo Starr
+John Lennon
+The Beatles
+Mick Jagger
+Keith Richards
+Rolling Stones
+Freddie Mercury
+David Bowie
+Robbie Williams
+Gary Barlow
+Take That
+Spice Girls
+Victoria Beckham
+Geri Halliwell
+Emma Bunton
+Liam Gallagher
+Noel Gallagher
+Amy Winehouse
+Annie Lennox
+Kate Bush
+Phil Collins
+Ozzy Osbourne
+Sharon Osbourne
+Rod Stewart
+Eric Clapton
+Robert Plant
+Pink Floyd
+Led Zeppelin
+Iron Maiden
+Arctic Monkeys
+Florence Welch
+Ellie Goulding
+Rita Ora
+Jessie J
+Jess Glynne
+Little Mix
+Perrie Edwards
+Jade Thirlwall
+Leigh Anne Pinnock
+Jesy Nelson
+One Direction
+Niall Horan
+Zayn Malik
+Liam Payne
+Louis Tomlinson
+Lewis Capaldi
+Calvin Harris
+Fatboy Slim
+Skepta
+Dizzee Rascal
+Tinie Tempah
+AJ Tracey
+Central Cee
+Slowthai
+Little Simz
+Headie One
+Digga D
+PinkPantheress
+Charlotte Church
+Susan Boyle
+Olly Murs
+Sam Fender
+Tom Grennan
+Ella Eyre
+Jorja Smith
+Arlo Parks
+Lily Allen
+Craig David
+Shirley Bassey
+Sam Ryder
+Joel Corry
+Rick Astley
+Boy George
+Duran Duran
+Depeche Mode
+Bring Me The Horizon
+Yungblud
+
+# UK footballers
+Frank Lampard
+Steven Gerrard
+Rio Ferdinand
+Alan Shearer
+Gary Lineker
+Peter Crouch
+Jamie Carragher
+Gary Neville
+Paul Gascoigne
+Theo Walcott
+Jermain Defoe
+Emile Heskey
+Raheem Sterling
+Jordan Pickford
+Trent Alexander Arnold
+Jack Grealish
+Mason Mount
+Kobbie Mainoo
+Ollie Watkins
+Ivan Toney
+Jarrod Bowen
+Eberechi Eze
+Marc Guehi
+Levi Colwill
+Kieran Trippier
+Jadon Sancho
+Harry Maguire
+Dele Alli
+Jamie Vardy
+Danny Welbeck
+Aaron Ramsdale
+Gareth Bale
+Ryan Giggs
+Scott McTominay
+Kenny Dalglish
+Gareth Southgate
+Bobby Charlton
+Kevin Keegan
+Leah Williamson
+Lucy Bronze
+Beth Mead
+Alessia Russo
+Lauren Hemp
+Mary Earps
+Ella Toone
+Fran Kirby
+Michelle Agyemang
+
+# UK YouTubers and streamers
+Olajide Olatunji
+Sidemen
+Miniminter
+Zerkaa
+TBJZL
+Behzinga
+Vikkstar123
+Vikkstar
+W2S
+Wroetoshaw
+Joe Sugg
+Zoe Sugg
+Caspar Lee
+Alfie Deyes
+Amazing Phil
+danisnotonfire
+Max Fosh
+Niko Omilana
+Chunkz
+Yung Filly
+Danny Aarons
+AngryGinge
+Calfreezy
+Callux
+Stephen Tries
+WillNE
+ImAllexx
+Memeulous
+Saffron Barker
+Molly Mae Hague
+Tommy Fury
+Stampylonghead
+Tubbo
+Wilbur Soot
+Philza
+Spencer FC
+F2Freestylers
+Colin Furze
+Yogscast
+TomSka
+Simon Whistler
+Mrwhosetheboss
+Arun Maini
+Ali Abdaal
+GeoWizard
+Beta Squad
+Mo Vlogs
+Grian
+Mumbo Jumbo
+Jaackmaate
+Tanya Burr
+
+# Europe
+Stromae
+Angèle Van Laeken
+Aya Nakamura
+David Guetta
+Daft Punk
+Edith Piaf
+Charles Aznavour
+Johnny Hallyday
+Céline Dion
+Maître Gims
+DJ Snake
+Ninho
+Indila
+Christine and the Queens
+Vianney Bureau
+Marion Cotillard
+Gérard Depardieu
+Jean Reno
+Brigitte Bardot
+Mylène Farmer
+Rammstein
+Till Lindemann
+Helene Fischer
+Capital Bra
+Apache 207
+Nena Kerner
+Herbert Grönemeyer
+Udo Lindenberg
+Robin Schulz
+Felix Jaehn
+Zedd
+Heidi Klum
+Claudia Schiffer
+Christoph Waltz
+Diane Kruger
+Til Schweiger
+Laura Pausini
+Eros Ramazzotti
+Andrea Bocelli
+Luciano Pavarotti
+Måneskin
+Damiano David
+Sfera Ebbasta
+Fedez
+Chiara Ferragni
+Monica Bellucci
+Sophia Loren
+Roberto Benigni
+Enrique Iglesias
+Julio Iglesias
+Alejandro Sanz
+Aitana Ocaña
+C Tangana
+Rosario Flores
+Penélope Cruz
+Javier Bardem
+Antonio Banderas
+Pedro Almodóvar
+Salvador Sobral
+Agnetha Fältskog
+Björn Ulvaeus
+Zara Larsson
+Tove Lo
+Swedish House Mafia
+Axwell
+Sebastian Ingrosso
+Steve Angello
+Alesso
+Robyn Carlsson
+Bill Skarsgard
+Alexander Skarsgard
+Stellan Skarsgard
+Ingrid Bergman
+Kygo
+Aurora Aksnes
+Sigrid Raabe
+Mads Mikkelsen
+Nikolaj Coster Waldau
+Lukas Graham
+Björk
+Sigur Ros
+Darude
+Käärijä
+Nightwish
+Demis Roussos
+Nana Mouskouri
+Helena Paparizou
+Eleni Foureira
+Giannis Antetokounmpo
+Alexandra Stan
+Bebe Rexha
+Ava Max
+Era Istrefi
+Netta Barzilai
+Gal Gadot
+Tarja Turunen
+Lost Frequencies
+Dimitri Vegas
+Selah Sue
+Jean Claude Van Damme
+Hooverphonic
+Hozier
+Sinead O'Connor
+Dermot Kennedy
+Westlife
+Ronan Keating
+Cillian Murphy
+Saoirse Ronan
+Colin Farrell
+Paul Mescal
+Pierce Brosnan
+Wolfgang Amadeus Mozart
+Arnold Schwarzenegger
+DJ Ötzi
+Conchita Wurst
+DJ BoBo
+Luca Hänni
+Nemo Mettler
+
+# Athletes from Europe
+Antoine Dupont
+Teddy Riner
+Victor Wembanyama
+Léon Marchand
+Michel Platini
+Eric Cantona
+Olivier Giroud
+Ngolo Kante
+Raphael Varane
+Michael Olise
+Desire Doue
+Bradley Barcola
+William Saliba
+Aurelien Tchouameni
+Eduardo Camavinga
+Joshua Kimmich
+Leroy Sane
+Kai Havertz
+Antonio Rüdiger
+Bastian Schweinsteiger
+Philipp Lahm
+Franz Beckenbauer
+Oliver Kahn
+Lukas Podolski
+Miroslav Klose
+Mesut Özil
+Toni Kroos
+Boris Becker
+Steffi Graf
+Alexander Zverev
+Sebastian Vettel
+Mick Schumacher
+Nico Rosberg
+Dirk Nowitzki
+Gianluigi Donnarumma
+Andrea Pirlo
+Francesco Totti
+Paolo Maldini
+Roberto Baggio
+Alessandro Del Piero
+Mario Balotelli
+Giorgio Chiellini
+Leonardo Bonucci
+Jannik Sinner
+Matteo Berrettini
+Kimi Antonelli
+Pecco Bagnaia
+Iker Casillas
+Gerard Pique
+Xavi Hernandez
+Sergio Busquets
+Carles Puyol
+Nico Williams
+Dani Olmo
+Fernando Alonso
+Carlos Sainz
+Marc Marquez
+Carlos Alcaraz
+Garbiñe Muguruza
+Pau Gasol
+Ilia Topuria
+Luis Figo
+Bruno Fernandes
+Ruben Dias
+Joao Felix
+Rafael Leao
+Diogo Jota
+Kobe Bryant
+Nuno Mendes
+Joao Cancelo
+Thierry Neuville
+Remco Evenepoel
+Wout van Aert
+Mathieu van der Poel
+Jeremy Doku
+Dries Mertens
+Vincent Kompany
+Kim Clijsters
+Justine Henin
+Jos Verstappen
+Epke Zonderland
+Sifan Hassan
+Femke Bol
+Dafne Schippers
+Alexander Isak
+Viktor Gyokeres
+Dejan Kulusevski
+Björn Borg
+Armand Duplantis
+Magnus Carlsen
+Martin Ødegaard
+Casper Ruud
+Karsten Warholm
+Jakob Ingebrigtsen
+Ada Hegerberg
+Christian Eriksen
+Kasper Schmeichel
+Peter Schmeichel
+Pierre Emile Højbjerg
+Rasmus Hojlund
+Holger Rune
+Caroline Wozniacki
+Jonas Vingegaard
+Viktor Axelsen
+Kimi Räikkönen
+Mika Häkkinen
+Valtteri Bottas
+Gylfi Sigurdsson
+Wojciech Szczesny
+Iga Swiatek
+Robert Kubica
+Lech Walesa
+Petr Cech
+Pavel Nedved
+Patrik Schick
+Jaromir Jagr
+Petra Kvitova
+Marek Hamsik
+Peter Sagan
+Dominik Szoboszlai
+Ferenc Puskas
+Gheorghe Hagi
+Nadia Comaneci
+Simona Halep
+Hristo Stoichkov
+Dimitar Berbatov
+Grigor Dimitrov
+Mateo Kovacic
+Josko Gvardiol
+Ivan Perisic
+Mario Mandzukic
+Marin Cilic
+Mirko Cro Cop
+Nikola Jokic
+Dusan Vlahovic
+Nemanja Vidic
+Ana Ivanovic
+Luka Doncic
+Tadej Pogacar
+Primoz Roglic
+Jan Oblak
+Goran Dragic
+Edin Dzeko
+Miralem Pjanic
+Granit Xhaka
+Xherdan Shaqiri
+Yann Sommer
+Martina Hingis
+Belinda Bencic
+Stan Wawrinka
+David Alaba
+Marko Arnautovic
+Marcel Hirscher
+Niki Lauda
+Dominic Thiem
+Arda Güler
+Hakan Calhanoglu
+Kenan Yildiz
+Stefanos Tsitsipas
+Maria Sakkari
+Oleksandr Usyk
+Vitali Klitschko
+Wladimir Klitschko
+Vasyl Lomachenko
+Andriy Shevchenko
+Oleksandr Zinchenko
+Mykhailo Mudryk
+Elina Svitolina
+Khvicha Kvaratskhelia
+Henrikh Mkhitaryan
+Jan Vertonghen
+Toby Alderweireld
+Rory McIlroy
+Katie McCabe
+
+# YouTubers and streamers from Europe
+Squeezie
+Norman Thavaud
+Tibo InShape
+Inoxtag
+Mcfly et Carlito
+Lena Situations
+Amixem
+Joyca
+Gotaga
+Kameto
+ZeratoR
+EnjoyPhoenix
+Gronkh
+PietSmiet
+Bianca Heinicke
+BibisBeautyPalace
+Julien Bam
+MontanaBlack88
+MontanaBlack
+Knossi
+Trymacs
+EliasN97
+Papaplatte
+Dagi Bee
+LeFloid
+Sami Slimani
+Favij
+FavijTV
+CiccioGamer89
+Me contro Te
+ElRubius
+Willyrex
+Vegetta777
+TheGrefg
+DjMaRiiO
+Alexby11
+Wuant
+SirKazzio
+Marzia Kisegi
+JockeProduction
+Friendlyjordies
+Average Rob
+Enes Batur
+Orkun Isitmak
+Danla Bilic
+Friz Ekipa
+Blowek
+Wardega
+xNikita
+Kurzgesagt
+
+# Leaders in Europe
+Viktor Orban
+Donald Tusk
+Alexander Stubb
+Sanna Marin
+Mette Frederiksen
+Ulf Kristersson
+Marine Le Pen
+Jordan Bardella
+Nicolas Sarkozy
+François Hollande
+Silvio Berlusconi
+Matteo Salvini
+Aleksandar Vucic
+Kyriakos Mitsotakis
+Alexander De Croo
+Alice Weidel
+Robert Habeck
+Pope Francis
+Pope Leo
+Dick Schoof
+Wopke Hoekstra
+Frans Timmermans
+Dilan Yesilgöz
+Thierry Baudet
+Queen Maxima
+Klaus Schwab
+Christine Lagarde
+Nigel Farage
+Rishi Sunak
+Liz Truss
+Theresa May
+Tony Blair
+David Cameron
+Jeremy Corbyn
+Volodymyr Zelenskyi
+Maia Sandu
+
+# Russia
+Alla Pugacheva
+Philipp Kirkorov
+Dima Bilan
+Morgenshtern
+Oxxxymiron
+Polina Gagarina
+Sergey Lazarev
+Zemfira
+Viktor Tsoi
+Instasamka
+Egor Kreed
+Kirill Bledny
+Nina Kraviz
+Regina Spektor
+Milla Jovovich
+Mila Kunis
+Irina Shayk
+Maria Sharapova
+Andrey Rublev
+Karen Khachanov
+Mirra Andreeva
+Marat Safin
+Anna Kournikova
+Alexander Ovechkin
+Evgeni Malkin
+Artemi Panarin
+Nikita Kucherov
+Khabib Nurmagomedov
+Islam Makhachev
+Umar Nurmagomedov
+Khamzat Chimaev
+Fedor Emelianenko
+Petr Yan
+Evgeni Plushenko
+Alina Kabaeva
+Alina Zagitova
+Kamila Valieva
+Anna Shcherbakova
+Lev Yashin
+Andrey Arshavin
+Artem Dzyuba
+Garry Kasparov
+Anatoly Karpov
+Vladimir Kramnik
+Nikita Mazepin
+Daniil Kvyat
+Vitaly Petrov
+Yuri Gagarin
+Yury Dud
+Ivangay
+SlivkiShow
+Vlad Bumaga
+Ilya Varlamov
+Sergey Lavrov
+Dmitry Peskov
+Maria Zakharova
+Alexei Navalny
+Yulia Navalnaya
+Sergei Shoigu
+Yevgeny Prigozhin
+Ramzan Kadyrov
+Mikhail Gorbachev
+Boris Yeltsin
+Roman Abramovich
+Mikhail Khodorkovsky
+Alisher Usmanov
+Alexander Lukashenko
+Sviatlana Tsikhanouskaya
+Eugene Kaspersky
+
+# Asia: music, film and online
+Blackpink
+Jungkook
+Jeon Jungkook
+Kim Namjoon
+Kim Seokjin
+Min Yoongi
+Jung Hoseok
+Lalisa Manoban
+Park Chaeyoung
+Stray Kids
+NewJeans
+Le Sserafim
+Aespa
+Enhypen
+G Dragon
+Lee Jung Jae
+Song Hye Kyo
+Song Joong Ki
+Hyun Bin
+Gong Yoo
+Bong Joon Ho
+Park Seo Joon
+Jackie Chan
+Donnie Yen
+Michelle Yeoh
+Chow Yun Fat
+Andy Lau
+Jackson Wang
+Wang Yibo
+Xiao Zhan
+Fan Bingbing
+Zhang Ziyi
+Hayao Miyazaki
+Akira Toriyama
+Eiichiro Oda
+Masashi Kishimoto
+Hideo Kojima
+Shigeru Miyamoto
+Yoko Ono
+Ken Watanabe
+Hikaru Utada
+Babymetal
+Yoasobi
+Kenshi Yonezu
+Naomi Osaka
+Marie Kondo
+Hatsune Miku
+HikakinTV
+Hikakin
+Gawr Gura
+Shah Rukh Khan
+Amitabh Bachchan
+Abhishek Bachchan
+Aishwarya Rai
+Priyanka Chopra
+Deepika Padukone
+Ranbir Kapoor
+Alia Bhatt
+Katrina Kaif
+Kareena Kapoor
+Hrithik Roshan
+Rajinikanth
+Prabhas
+Allu Arjun
+Shreya Ghoshal
+Neha Kakkar
+Diljit Dosanjh
+AP Dhillon
+Sidhu Moose Wala
+AR Rahman
+Bhuvan Bam
+Ashish Chanchlani
+Amit Bhadana
+Ajju Bhai
+Triggered Insaan
+BB Ki Vines
+Ranveer Allahbadia
+BeerBiceps
+Samay Raina
+Dhruv Rathee
+Atif Aslam
+Rahat Fateh Ali Khan
+Hania Aamir
+Ducky Bhai
+Agnez Mo
+Rich Brian
+Niki Zefanya
+Raisa Andriana
+Raffi Ahmad
+Atta Halilintar
+Ria Ricis
+Deddy Corbuzier
+Iko Uwais
+Joko Anwar
+Siti Nurhaliza
+Nas Daily
+Lea Salonga
+Manny Pacquiao
+Vice Ganda
+Kathryn Bernardo
+Ivana Alawi
+Son Tung MTP
+Tony Jaa
+Bella Hadid
+Gigi Hadid
+Nancy Ajram
+Elissa Khoury
+Amr Diab
+Mohamed Assaf
+AboFlah
+Noor Stars
+Anasala Family
+Huda Kattan
+Dimash Kudaibergen
+Dimash Qudaibergen
+Googoosh
+Ebi Hamedi
+
+# Asia: athletes and leaders
+Shohei Ohtani
+Ichiro Suzuki
+Yuzuru Hanyu
+Kei Nishikori
+Kaoru Mitoma
+Takefusa Kubo
+Shinji Kagawa
+Keisuke Honda
+Naoya Inoue
+Yuki Tsunoda
+Rui Hachimura
+Lee Kang In
+Yao Ming
+Jeremy Lin
+Eileen Gu
+Zheng Qinwen
+Zhou Guanyu
+Lee Chong Wei
+Lee Sang Hyeok
+Virat Kohli
+Sachin Tendulkar
+MS Dhoni
+Mahendra Singh Dhoni
+Hardik Pandya
+Jasprit Bumrah
+Shubman Gill
+Rishabh Pant
+KL Rahul
+Ravindra Jadeja
+Sunil Chhetri
+Neeraj Chopra
+PV Sindhu
+Saina Nehwal
+Sania Mirza
+Mary Kom
+Viswanathan Anand
+Gukesh Dommaraju
+Babar Azam
+Shaheen Afridi
+Shahid Afridi
+Shoaib Akhtar
+Wasim Akram
+Shakib Al Hasan
+Kumar Sangakkara
+Lasith Malinga
+Buakaw Banchamek
+Carlos Yulo
+Hidilyn Diaz
+Jamal Khashoggi
+Kim Jong Un
+Kim Jong Il
+Yoon Suk Yeol
+Lee Jae Myung
+Shinzo Abe
+Fumio Kishida
+Shigeru Ishiba
+Sanae Takaichi
+Lai Ching Te
+Tsai Ing Wen
+Dalai Lama
+Rahul Gandhi
+Mahatma Gandhi
+Indira Gandhi
+Mukesh Ambani
+Gautam Adani
+Ratan Tata
+Shehbaz Sharif
+Nawaz Sharif
+Benazir Bhutto
+Malala Yousafzai
+Sheikh Hasina
+Aung San Suu Kyi
+Prabowo Subianto
+Joko Widodo
+Anwar Ibrahim
+Mahathir Mohamad
+Lee Kuan Yew
+Lee Hsien Loong
+Ferdinand Marcos
+Bongbong Marcos
+Rodrigo Duterte
+Sara Duterte
+Leni Robredo
+Thaksin Shinawatra
+Mohammed bin Salman
+Ali Khamenei
+Masoud Pezeshkian
+Hassan Nasrallah
+Bashar al Assad
+Ahmed al Sharaa
+Mahmoud Abbas
+Yasser Arafat
+Yitzhak Rabin
+Queen Rania
+Recep Tayyip Erdogan
+Ekrem Imamoglu
+
+# Africa
+Burna Boy
+Wizkid
+Davido
+Ayra Starr
+Asake
+Yemi Alade
+Tiwa Savage
+Mr Eazi
+Olamide
+Fela Kuti
+Femi Kuti
+CKay
+Omah Lay
+Don Jazzy
+P Square
+Black Coffee
+Nasty C
+Cassper Nyovest
+Master KG
+Nomcebo Zikode
+Miriam Makeba
+Hugh Masekela
+Uncle Waffles
+Kabza De Small
+DJ Maphorisa
+Trevor Noah
+Charlize Theron
+Lupita Nyongo
+Djimon Hounsou
+Diamond Platnumz
+Zuchu
+Sauti Sol
+Eddy Kenzo
+Bobi Wine
+Sarkodie
+Stonebwoy
+Shatta Wale
+Black Sherif
+Fally Ipupa
+Koffi Olomide
+Papa Wemba
+Youssou NDour
+Baaba Maal
+Salif Keita
+Angelique Kidjo
+Cheb Khaled
+Saad Lamjarred
+El Grande Toto
+Mark Angel Comedy
+Chimamanda Adichie
+Genevieve Nnaji
+Funke Akindele
+Tony Elumelu
+Aliko Dangote
+Patrice Motsepe
+Didier Drogba
+Yaya Toure
+Kolo Toure
+Samuel Etoo
+Andre Onana
+Vincent Aboubakar
+Victor Osimhen
+Ademola Lookman
+Jay Jay Okocha
+Nwankwo Kanu
+Asisat Oshoala
+Riyad Mahrez
+Yassine Bounou
+Hakim Ziyech
+Sofyan Amrabat
+Omar Marmoush
+Kalidou Koulibaly
+El Hadji Diouf
+Asamoah Gyan
+Michael Essien
+Abedi Pele
+Thomas Partey
+Pierre Emerick Aubameyang
+Naby Keita
+Serhou Guirassy
+George Weah
+Emmanuel Adebayor
+Bryan Mbeumo
+Benni McCarthy
+Barbra Banda
+Eliud Kipchoge
+Kelvin Kiptum
+Faith Kipyegon
+David Rudisha
+Haile Gebrselassie
+Kenenisa Bekele
+Caster Semenya
+Wayde van Niekerk
+Siya Kolisi
+Oscar Pistorius
+AB de Villiers
+Kagiso Rabada
+Francis Ngannou
+Israel Adesanya
+Dricus du Plessis
+Kamaru Usman
+Hakeem Olajuwon
+Joel Embiid
+Letsile Tebogo
+Ons Jabeur
+Cyril Ramaphosa
+Jacob Zuma
+Julius Malema
+Desmond Tutu
+Nelson Mandela
+Bola Tinubu
+Muhammadu Buhari
+Goodluck Jonathan
+Olusegun Obasanjo
+William Ruto
+Uhuru Kenyatta
+Raila Odinga
+Yoweri Museveni
+Samia Suluhu
+Nana Akufo Addo
+Thomas Sankara
+Paul Biya
+Alassane Ouattara
+Emmerson Mnangagwa
+Robert Mugabe
+Abdel Fattah el Sisi
+Muammar Gaddafi
+Haile Selassie
+Kwame Nkrumah
+Bassirou Diomaye Faye
+Ousmane Sonko
+Kofi Annan
+
+# South and Central America
+Anitta
+Ivete Sangalo
+Caetano Veloso
+Gilberto Gil
+Gusttavo Lima
+Marilia Mendonça
+Luan Santana
+Michel Teló
+Pabllo Vittar
+Luísa Sonza
+Xuxa Meneghel
+Gisele Bündchen
+Alessandra Ambrosio
+Wagner Moura
+Fernanda Montenegro
+Fernanda Torres
+Paulo Coelho
+Whindersson Nunes
+Casimiro Miguel
+CazéTV
+Virginia Fonseca
+Gaules
+Maluma
+J Balvin
+Juanes
+Carlos Vives
+Blessd
+Sofia Vergara
+Gabriel Garcia Marquez
+La Liendra
+Westcol
+Bizarrap
+Nicki Nicole
+Tini Stoessel
+Paulo Londra
+Lali Esposito
+Gustavo Cerati
+Charly Garcia
+Mercedes Sosa
+Carlos Gardel
+Susana Gimenez
+Mirtha Legrand
+Coscu
+SpreenDMC
+Davo Xeneize
+Pedro Pascal
+Mon Laferte
+Pablo Neruda
+Isabel Allende
+Violeta Parra
+Germán Garmendia
+HolaSoyGerman
+Gian Marco Zignago
+Mario Vargas Llosa
+Nicky Jam
+Danna Paola
+Peso Pluma
+Natanael Cano
+Junior H
+Paulina Rubio
+Salma Hayek
+Gael Garcia Bernal
+Guillermo del Toro
+Eugenio Derbez
+Frida Kahlo
+Juan de Dios Pantoja
+Kimberly Loaiza
+Luis Fonsi
+Don Omar
+Ozuna
+Anuel AA
+Rauw Alejandro
+Myke Towers
+Benicio del Toro
+Celia Cruz
+Camila Cabello
+Gloria Estefan
+Romeo Santos
+Juan Luis Guerra
+El Alfa
+Bob Marley
+Damian Marley
+Vybz Kartel
+Buju Banton
+Popcaan
+Ana de Armas
+Neymar Jr
+Ronaldinho Gaucho
+Bebeto
+Rivaldo
+Dani Alves
+Philippe Coutinho
+Alisson Becker
+Ederson Moraes
+Roberto Firmino
+Endrick Felipe
+Estevao Willian
+Marta Vieira
+Ayrton Senna
+Felipe Massa
+Rubens Barrichello
+Nelson Piquet
+Gabriel Bortoleto
+Jose Aldo
+Rebeca Andrade
+Oscar Schmidt
+Leo Messi
+Angel Di Maria
+Sergio Aguero
+Kun Aguero
+Gonzalo Higuain
+Javier Mascherano
+Gabriel Batistuta
+Juan Roman Riquelme
+Dibu Martinez
+Alejandro Garnacho
+Alexis Mac Allister
+Lionel Scaloni
+Juan Martin del Potro
+Manu Ginobili
+Franco Colapinto
+Carlos Monzon
+Luciana Aymar
+James Rodriguez
+Radamel Falcao
+Rene Higuita
+Carlos Valderrama
+Linda Caicedo
+Egan Bernal
+Nairo Quintana
+Juan Pablo Montoya
+Edinson Cavani
+Darwin Nunez
+Federico Valverde
+Arturo Vidal
+Ivan Zamorano
+Paolo Guerrero
+Moises Caicedo
+Keylor Navas
+Chicharito
+Guillermo Ochoa
+Memo Ochoa
+Checo Perez
+Canelo Alvarez
+Saul Alvarez
+Julio Cesar Chavez
+Lorena Ochoa
+Shelly Ann Fraser Pryce
+Yohan Blake
+Asafa Powell
+Elaine Thompson Herah
+Chris Gayle
+Brian Lara
+Lula da Silva
+Jair Bolsonaro
+Dilma Rousseff
+Alexandre de Moraes
+Tarcisio de Freitas
+Cristina Kirchner
+Mauricio Macri
+Eva Peron
+Che Guevara
+Gustavo Petro
+Alvaro Uribe
+Pablo Escobar
+Nicolas Maduro
+Maria Corina Machado
+Juan Guaido
+Gabriel Boric
+Jose Antonio Kast
+Augusto Pinochet
+Salvador Allende
+Evo Morales
+Dina Boluarte
+Keiko Fujimori
+Daniel Noboa
+Rafael Correa
+Pepe Mujica
+Claudia Sheinbaum
+Lopez Obrador
+Fidel Castro
+Miguel Diaz Canel
+Jorge Bergoglio
+
+# North America
+Shawn Mendes
+Avril Lavigne
+Michael Bublé
+Alanis Morissette
+Shania Twain
+Leonard Cohen
+Joni Mitchell
+Tate McRae
+Carly Rae Jepsen
+Nelly Furtado
+Tory Lanez
+PartyNextDoor
+Abel Tesfaye
+Nickelback
+Ryan Reynolds
+Ryan Gosling
+Jim Carrey
+Seth Rogen
+Simu Liu
+Rachel McAdams
+Wayne Gretzky
+Connor McDavid
+Sidney Crosby
+Shai Gilgeous Alexander
+Alphonso Davies
+Georges St Pierre
+Bianca Andreescu
+Pierre Poilievre
+Miley Cyrus
+Demi Lovato
+Megan Fox
+Machine Gun Kelly
+Jelly Roll
+Morgan Wallen
+Luke Combs
+Zach Bryan
+Dolly Parton
+Willie Nelson
+Johnny Cash
+Elvis Presley
+Michael Jackson
+Janet Jackson
+Whitney Houston
+Mariah Carey
+Aretha Franklin
+Stevie Wonder
+Britney Spears
+Christina Aguilera
+Justin Timberlake
+Pharrell Williams
+Alicia Keys
+Lenny Kravitz
+Bruce Springsteen
+Jon Bon Jovi
+Kurt Cobain
+Dave Grohl
+Metallica
+James Hetfield
+Red Hot Chili Peppers
+Linkin Park
+Chester Bennington
+Green Day
+Foo Fighters
+Maroon 5
+Adam Levine
+Imagine Dragons
+Twenty One Pilots
+Jonas Brothers
+Nick Jonas
+Solana Rowe
+Doechii
+GloRilla
+Tyler the Creator
+Frank Ocean
+Childish Gambino
+Donald Glover
+Kid Cudi
+J Cole
+Lil Baby
+Lil Durk
+Lil Uzi Vert
+Playboi Carti
+Young Thug
+Quavo
+21 Savage
+Metro Boomin
+Meek Mill
+Busta Rhymes
+Dr Dre
+Ice T
+LL Cool J
+Missy Elliott
+Tupac Shakur
+2Pac
+Notorious BIG
+Biggie Smalls
+Mac Miller
+Juice WRLD
+Pop Smoke
+Nipsey Hussle
+Wiz Khalifa
+Chance the Rapper
+Lil Jon
+DJ Khaled
+Diplo
+Marshmello
+The Chainsmokers
+Lana Del Rey
+Gracie Abrams
+Benson Boone
+Teddy Swims
+Noah Kahan
+Conan Gray
+Meghan Trainor
+Kesha
+Zac Efron
+Timothée Chalamet
+Robert Downey Jr
+Robert Downey
+Chris Hemsworth
+Chris Pratt
+Mark Ruffalo
+Samuel L Jackson
+Denzel Washington
+Morgan Freeman
+Eddie Murphy
+Adam Sandler
+Ben Affleck
+Matt Damon
+George Clooney
+Meryl Streep
+Sandra Bullock
+Jennifer Aniston
+Anne Hathaway
+Natalie Portman
+Halle Berry
+Jason Momoa
+Vin Diesel
+Sylvester Stallone
+Bruce Willis
+Al Pacino
+Robert De Niro
+Joaquin Phoenix
+Matthew McConaughey
+Nicolas Cage
+Clint Eastwood
+Steven Spielberg
+Quentin Tarantino
+Martin Scorsese
+Christopher Nolan
+George Lucas
+Sydney Sweeney
+Jenna Ortega
+Millie Bobby Brown
+Jacob Elordi
+Glen Powell
+Blake Lively
+Anya Taylor Joy
+Kourtney Kardashian
+Khloe Kardashian
+Kris Jenner
+Caitlyn Jenner
+Paris Hilton
+Hailey Bieber
+Chrissy Teigen
+Jimmy Kimmel
+Stephen Colbert
+Conan O'Brien
+Kevin Costner
+Dave Chappelle
+Shaquille O'Neal
+Magic Johnson
+Larry Bird
+Scottie Pippen
+Dennis Rodman
+Charles Barkley
+Allen Iverson
+James Harden
+Russell Westbrook
+Jayson Tatum
+Damian Lillard
+Kawhi Leonard
+Draymond Green
+Ja Morant
+Caitlin Clark
+Angel Reese
+Travis Kelce
+Jason Kelce
+Aaron Rodgers
+Peyton Manning
+Eli Manning
+Rob Gronkowski
+Odell Beckham
+Saquon Barkley
+Deion Sanders
+Shedeur Sanders
+Aaron Judge
+Derek Jeter
+Babe Ruth
+Andre Agassi
+Pete Sampras
+John McEnroe
+Michael Phelps
+Katie Ledecky
+Noah Lyles
+Sha Carri Richardson
+Christian Pulisic
+Muhammad Ali
+Evander Holyfield
+Sugar Ray Leonard
+Gervonta Davis
+Sean O'Malley
+Ronda Rousey
+Nate Diaz
+Nick Diaz
+Hulk Hogan
+Roman Reigns
+The Undertaker
+Shaun White
+Lindsey Vonn
+Arnold Palmer
+Phil Mickelson
+Scottie Scheffler
+JD Vance
+Marco Rubio
+Pete Hegseth
+Robert F Kennedy
+RFK Jr
+Tulsi Gabbard
+Kash Patel
+Karoline Leavitt
+Melania Trump
+Ivanka Trump
+Donald Trump Jr
+Jared Kushner
+Michelle Obama
+Jill Biden
+Hunter Biden
+George W Bush
+Nancy Pelosi
+Alexandria Ocasio Cortez
+Gavin Newsom
+Ron DeSantis
+Ted Cruz
+Mitch McConnell
+Zohran Mamdani
+Tucker Carlson
+Ben Shapiro
+Candace Owens
+Anthony Fauci
+Jerome Powell
+Steve Jobs
+Steve Wozniak
+Larry Ellison
+Peter Thiel
+Marc Andreessen
+Sam Bankman Fried
+Gary Vaynerchuk
+Tony Robbins
+Tristan Tate
+Lex Fridman
+Andrew Huberman
+Jordan Peterson
+Dr Phil
+Martha Stewart
+Druski
+Dream WasTaken
+Tyler1
+TimTheTatman
+DrDisrespect
+Nickmercs
+Hasanabi
+Hasan Piker
+Asmongold
+Sodapoppin
+PointCrow
+CourageJD
+SypherPK
+Tfue
+FaZe Rug
+FaZe Banks
+Typical Gamer
+LazarBeam
+Mikecrack
+SSundee
+MatPat
+Safiya Nygaard
+Rhett and Link
+Good Mythical Morning
+Brent Rivera
+Lexi Rivera
+Ben Azelart
+Stokes Twins
+Alan Chikin Chow
+Michelle Khare
+Dhar Mann
+Philip DeFranco
+Ethan Klein
+H3H3
+iJustine
+Unbox Therapy
+Corridor Crew
+Graham Stephan
+Coffeezilla
+Penguinz0
+MoistCr1TiKaL
+Jschlatt
+Karl Jacobs
+Quackity
+Alix Earle
+
+# Australia and New Zealand
+Kylie Minogue
+Dannii Minogue
+Sia Furler
+Tame Impala
+The Kid Laroi
+Troye Sivan
+Tones and I
+Iggy Azalea
+Keith Urban
+AC DC
+Michael Hutchence
+INXS
+Olivia Newton John
+Natalie Imbruglia
+Delta Goodrem
+Guy Sebastian
+Vance Joy
+5 Seconds of Summer
+Flume
+Dom Dolla
+Alison Wonderland
+Will Sparks
+Timmy Trumpet
+Hugh Jackman
+Nicole Kidman
+Russell Crowe
+Cate Blanchett
+Heath Ledger
+Liam Hemsworth
+Luke Hemsworth
+Eric Bana
+Naomi Watts
+Isla Fisher
+Rose Byrne
+Baz Luhrmann
+Steve Irwin
+Bindi Irwin
+Terri Irwin
+Elle Macpherson
+Lorde Yelich
+Ella Yelich O'Connor
+Benee
+Crowded House
+Taika Waititi
+Jacinda Ardern
+Edmund Hillary
+Jonah Lomu
+Richie McCaw
+Sonny Bill Williams
+Kane Williamson
+Lydia Ko
+Shane van Gisbergen
+Ash Barty
+Nick Kyrgios
+Alex de Minaur
+Lleyton Hewitt
+Thanasi Kokkinakis
+Rod Laver
+Margaret Court
+Oscar Piastri
+Daniel Ricciardo
+Casey Stoner
+Ian Thorpe
+Ariarne Titmus
+Emma McKeon
+Kyle Chalmers
+Cathy Freeman
+Don Bradman
+Shane Warne
+Ricky Ponting
+Glenn McGrath
+Pat Cummins
+Mitchell Starc
+Glenn Maxwell
+Ellyse Perry
+Tim Cahill
+Harry Kewell
+Mark Viduka
+Caitlin Foord
+Ange Postecoglou
+Alexander Volkanovski
+Tai Tuivasa
+Jeff Horn
+Tim Tszyu
+Patty Mills
+Josh Giddey
+Buddy Franklin
+Nathan Cleary
+Johnathan Thurston
+Anthony Albanese
+Malcolm Turnbull
+Julia Gillard
+Pauline Hanson
+Peter Dutton
+Rupert Murdoch
+Lachlan Murdoch
+Gina Rinehart
+Julian Assange
+Muselk
+Loserfruit
+Lannan Eacott
+HowToBasic
+RackaRacka
+How Ridiculous
+Wengie
+Jackson O'Doherty
+Chloe Ting
+Kayla Itsines
+Sarahs Day
+The Inspired Unemployed

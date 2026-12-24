@@ -1,0 +1,35 @@
+name: Update from Wikidata
+
+on:
+  schedule:
+    # Every month, on the 3rd.
+    - cron: "17 4 3 * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/update.yml"]
+
+permissions:
+  contents: write
+
+concurrency: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run update
+      - run: npm test
+      - name: Save the new list
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add names/wikidata.txt
+          git diff --cached --quiet || git commit -m "Names from Wikidata, $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push
