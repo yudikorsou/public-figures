@@ -40,6 +40,15 @@ export function tidy(text) {
   return name;
 }
 
+/** Pen names can be anything, so only those that look like a name: "E. D. Ward" would also be everyone called Edward. */
+export const pen = (text) => (tidy(text).split(" ").every((word) => /^\p{Lu}[\p{L}\p{M}-]{2,}$/u.test(word)) ? tidy(text) : "");
+
+const common = JSON.parse(fs.readFileSync(new URL("common.json", import.meta.url), "utf8"));
+const firsts = new Set(common.first.map(fold));
+const lasts = new Set(common.last.map(fold));
+/** James Jones, Luis Garcia: too many people have that name. */
+export const ordinary = (name) => { const words = name.split(" "); return firsts.has(fold(words[0])) && lasts.has(fold(words.slice(1).join(""))); };
+
 /** Nobody under 18. now: for tests. */
 export const adult = (born, now = new Date()) => {
   const date = new Date(born);
@@ -52,10 +61,9 @@ export function build(rows, known = new Set(), now = new Date()) {
   const found = new Map();
   for (const row of rows) {
     if (!adult(row.born, now)) continue;
-    for (const text of [row.en || row.mul, row.pen]) {
-      const name = tidy(text);
+    for (const name of [tidy(row.en || row.mul), pen(row.pen)]) {
       const key = fold(name);
-      if (name && !known.has(key) && !found.has(key)) found.set(key, name);
+      if (name && !ordinary(name) && !known.has(key) && !found.has(key)) found.set(key, name);
     }
   }
   return [...found].sort(([a], [b]) => (a < b ? -1 : 1)).map(([, name]) => name);

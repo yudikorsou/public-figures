@@ -32,6 +32,7 @@ https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/wikidata.
 On the 3rd of every month GitHub runs [`scripts/update.mjs`](scripts/update.mjs). It asks [Wikidata](https://www.wikidata.org), the free database behind Wikipedia, for people with a page in at least 30 projects like Wikipedia, born since 1900. It adds the name and known pen names or stage names.
 
 - Only people of 18 and older.
+- No very common names like James Jones, because they do not point to one person ([`scripts/common.json`](scripts/common.json)).
 - Only names of two to four words, in Latin letters. One word can be an ordinary first name, so those are added by hand.
 - Only names. No birth dates, accounts, pictures or anything else are kept.
 - It writes `names/wikidata.txt` and nothing else. When the answer looks wrong, such as far fewer names than before, nothing is changed.

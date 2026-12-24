@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { adult, build, fold, read, tidy } from "../scripts/update.mjs";
+import { adult, build, fold, ordinary, pen, read, tidy } from "../scripts/update.mjs";
 
 const list = (name) => { const file = new URL(`../names/${name}.txt`, import.meta.url); return fs.existsSync(file) ? read(fs.readFileSync(file, "utf8")) : []; };
 
@@ -9,6 +9,11 @@ test("only names that belong on the list", () => {
   assert.equal(tidy("Beyoncé  Knowles"), "Beyoncé Knowles");
   assert.equal(tidy("Pelé (footballer) Silva"), "Pelé Silva");
   for (const no of ["Anna", "Elizabeth II", "Margaret of Denmark", "Лев Толстой", "A very long name with too many words", "", null, "X Y", "Bad <b>name</b>"]) assert.equal(tidy(no), "", String(no));
+});
+
+test("pen names and very common names", () => {
+  assert.deepEqual(["Star Maya", "E. D. Ward", "R. Obert", "Cain't Recall", "the Voice", "Anna"].map(pen), ["Star Maya", "", "", "", "", ""]);
+  assert.deepEqual(["James Jones", "Luis García", "Jan de Vries", "James Corden", "Xavi Simons"].map(ordinary), [true, true, true, false, false]);
 });
 
 test("nobody under 18, and no doubles", () => {
