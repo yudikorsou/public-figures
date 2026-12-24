@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/**", ".github/workflows/players.yml"]
+    paths: ["scripts/update.mjs", "scripts/common.json", ".github/workflows/players.yml"]
 
 permissions:
   contents: write
