@@ -213,6 +213,69 @@ Enya
 Ibai
 Lei Jun
 Zach King
+# Crypto developers
+Gavin Wood
+Hayden Adams
+John Newbery
+Craig Raw
+Ben Carman
+Dan Finlay
+Sean Bowe
+Jack Grigg
+Patrick McCorry
+Erik Zhang
+Jae Kwon
+Michael Egorov
+Taylor Monahan
+Sunny Aggarwal
+Joseph Poon
+Austin Griffith
+Mo Shaikh
+Terence Tsao
+Alexander Skidanov
+Robert Leshner
+Anthony Towns
+Peter Todd
+Mike Hearn
+Greg Maxwell
+Jonas Nick
+Andrew Chow
+Gloria Zhao
+Russell O'Connor
+Jeremy Rubin
+Elizabeth Stark
+Christian Decker
+Joost Jager
+Chris Belcher
+Adam Gibson
+Jimmy Song
+Mark Erhardt
+Jason Hughes
+sipa
+waxwing
+Ross Nicoll
+Charlie Lee
+David Burkett
+Howard Chu
+Luke Parker
+Daniel Kraft
+Jeremy Rand
+Vincent Durham
+Vitalik
+Danny Ryan
+Justin Drake
+Aaron Davis
+Richard Moore
+Nick Johnson
+Mudit Gupta
+Sergey Nazarov
+Roman Semenov
+Greg Fitzgerald
+Dominic Williams
+Evan Cheng
+David Schwartz
+Stefan Thomas
+Evan Shapiro
 # A line with ! is an ordinary name that only looks like a famous one. It is for everyone and never flagged:
 !Christine
 !Pauline

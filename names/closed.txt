@@ -2009,3 +2009,162 @@ Chloe Ting
 Kayla Itsines
 Sarahs Day
 The Inspired Unemployed
+
+# Crypto developers
+Wei Dai
+David Chaum
+Ralph Merkle
+Pieter Wuille
+Gregory Maxwell
+gmaxwell
+Gavin Andresen
+Wladimir van der Laan
+laanwj
+Luke Dashjr
+Luke-Jr
+Matt Corallo
+TheBlueMatt
+Jeff Garzik
+Andrew Poelstra
+Tim Ruffing
+Jonas Schnelli
+Marco Falke
+Ava Chow
+achow101
+fanquake
+Hennadii Stepanov
+hebasto
+ajtowns
+Suhas Daftuar
+Alex Morcos
+Ethan Heilman
+Eric Lombrozo
+Rusty Russell
+Olaoluwa Osuntokun
+roasbeef
+Rene Pickhardt
+Lisa Neigut
+niftynei
+Tadge Dryja
+Thaddeus Dryja
+Robin Linus
+Super Testnet
+Casey Rodarmor
+Nicolas Dorier
+Amir Taaki
+Eric Voskuil
+Ruben Somsen
+Warren Togami
+Jameson Lopp
+Stepan Snigirev
+nopara73
+Paul Sztorc
+Thomas Voegtlin
+Pavol Rusnak
+Marek Palatinus
+Rodolfo Novak
+Con Kolivas
+ckolivas
+Forrest Voight
+skot9000
+Bitcoin Mechanic
+Andreas Antonopoulos
+Bram Cohen
+instagibbs
+jonatack
+Shibetoshi Nakamoto
+Patrick Lodder
+Michi Lumin
+Timothy Stebbing
+Riccardo Spagni
+fluffypony
+Nicolas van Saberhagen
+tevador
+moneromooo
+SChernykh
+selsta
+UkoeHB
+jeffro256
+kayabaNerve
+Sarang Noether
+Zooko Wilcox
+zooko
+Daira Hopwood
+Ignotus Peverell
+Evan Duffield
+Yonatan Sompolinsky
+Colin LeMahieu
+fiatjaf
+jb55
+William Casarin
+pablof7z
+hzrd149
+Vitor Pamplona
+Martti Malmi
+Joseph Lubin
+Charles Hoskinson
+Anthony Di Iorio
+Mihai Alisie
+Jeffrey Wilcke
+Péter Szilágyi
+Martin Swende
+Tim Beiko
+Dankrad Feist
+Hsiao-Wei Wang
+Tomasz Stańczak
+Marius van der Wijden
+Preston Van Loon
+Micah Zoltu
+Hudson Jameson
+Fabian Vogelsteller
+Christian Reitwiessner
+kumavis
+ricmoo
+Georgios Konstantopoulos
+gakonst
+Andre Cronje
+Stani Kulechov
+Rune Christensen
+Kain Warwick
+banteg
+samczsun
+Karl Floersch
+Kelvin Fichter
+Eli Ben-Sasson
+Alexey Akhunov
+Virgil Griffith
+Lefteris Karapetsas
+Barry Whitehat
+Vlad Zamfir
+Phil Daian
+Ameen Soleimani
+tayvano
+Jordi Baylina
+Roman Storm
+Alexey Pertsev
+Sandeep Nailwal
+Jaynti Kanani
+Emin Gün Sirer
+Anatoly Yakovenko
+Raj Gokal
+Armani Ferrante
+Mert Mumtaz
+Silvio Micali
+Arthur Breitman
+Kathleen Breitman
+Ethan Buchman
+Zaki Manian
+Illia Polosukhin
+Sam Blackshear
+Avery Ching
+Jed McCaleb
+Arthur Britto
+Daniel Larimer
+Dan Larimer
+Juan Benet
+Sergey Ivancheglo
+David Sønstebø
+Dominik Schiener
+Da Hongfei
+Leemon Baird
+Robert Habermeier
