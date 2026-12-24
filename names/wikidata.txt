@@ -2,16 +2,12 @@
 # People born since 1900, 18 or older, with a page in at least 30 projects like Wikipedia, from Wikidata (CC0).
 # Names that are in closed.txt or famous.txt are left out here. Ordinary people can have these names too: flag, never block.
 2 Chainz
-A. A. Craig
 Aad de Mos
 Aage Bohr
 Aaron Ashmore
 Aaron Beck
 Aaron Cresswell
-Aaron Gordon
 Aaron Hickey
-Aaron Hughes
-Aaron Hunt
 Aaron Kwok
 Aaron Mooy
 Aaron Paul
@@ -58,7 +54,6 @@ Abderrahmane Sissako
 Abderrazak Hamdallah
 Abdirashid Ali Shermarke
 Abdolrahim Mousavi
-Abdou Diallo
 Abdoulaye Diallo
 Abdoulaye Doucouré
 Abdoulaye Faye
@@ -80,7 +75,6 @@ Abdullah Yusuf Azzam
 Abdul Latif Rashid
 Abdulla Yameen
 Abdul Majeed Waris
-Abdul Mu'iz
 Abdul Rahman Al-Sudais
 Abdul Rahman Arif
 Abdul Rashid Dostum
@@ -110,9 +104,7 @@ Abhay Deol
 Abhijit Banerjee
 Abhinav Bindra
 Abida Parveen
-Abigail Johnson
 Abigail Spanberger
-Abigail Spencer
 Abimael Guzmán
 Aboubacar Sangoulé Lamizana
 Abraham Joshua Heschel
@@ -144,15 +136,11 @@ Adam Baldwin
 Ádám Bogdán
 Adam Buksa
 Adam DeVine
-Adam Diaz El Jaouhary
 Adam Driver
-Adam Garcia
 Adam Goldberg
-Adam Hicks
 Adam Hložek
 Ádám Lang
 Adam Larsen Kwarasey
-Adam Malik
 Adam Matuszczyk
 Adam McKay
 Adam Michnik
@@ -160,14 +148,11 @@ Adam Michnik
 Adam Nawałka
 Adam Peaty
 Ádám Pintér
-Adam Rodríguez
 Adam Schiff
-Adam Scott
 Adam Shankman
 Ádám Szalai
 Adam Taggart
 Adam Webster
-Adam West
 Adam Wharton
 Adam Yates
 Adam Zagajewski
@@ -221,7 +206,6 @@ Adrianne Palicki
 Adrian Newey
 Adriano Panatta
 Adrian Pasdar
-Adrián Ramos
 Adrianus Johannes Simonis
 Adrienne Barbeau
 Adrienne Clarkson
@@ -231,7 +215,6 @@ Adrien Silva
 Adri van Tiggelen
 Ædwyrd Goré
 A. E. van Vogt
-A Fine Frenzy
 Afonso Alves
 Afrika Bambaataa
 Agatha Barbara
@@ -291,13 +274,11 @@ Ahmet Hamdi Tanpınar
 Ahmet Kaya
 Ahn Hyo-seop
 Ahn Jung-hwan
-A. H. Redcliff
 Ahti Karjalainen
 Aida Garifullina
 Aidan Gallagher
 Aidan Gillen
 Aidan Quinn
-Aidan Turner
 Aida Turturro
 Aija Andrejeva
 Ai Kesen
@@ -385,19 +366,14 @@ Alain Touraine
 Alan Ball Jr.
 Alan Bates
 Alan Bean
-Alan Bennett
 Alan Cumming
 Alan Dale
 Alan Dershowitz
-Alan García
 Alan G. Poindexter
 Alan Guth
-Alan Hansen
 Alan Hollinghurst
-Alan Jackson
 Alan Kay
 Alan Ladd
-Alan Lee
 Alan Lomax
 Alan Menken
 Alan Pardew
@@ -409,19 +385,16 @@ Alan Silvestri
 Alan Sokal
 Alan Stivell
 Alan Sugar
-Alan Taylor
 Alan Thicke
 Alan Tudyk
 Alan Wade
 Alan Watts
 Alan Wilder
-Alan Young
 Alar Karis
 Alasdair Gray
 Alassane Pléa
 Alba Flores
 Alban Lafont
-Al Bano
 Albano Carrisi
 Alba Rohrwacher
 Alberico Evani
@@ -478,7 +451,6 @@ Aldo Serena
 Aldrich Ames
 Alec Benjamin
 Alec Jeffreys
-Alegria do povo
 Aleix García
 Aleix Vidal
 Alejandra Pizarnik
@@ -606,11 +578,9 @@ Alexander Nevermind
 Alexander Nikolaevich Yakovlev
 Alexander Nübel
 Alexander Pascal
-Alexander Payne
 Alexander Pichushkin
 Alexander Pokryshkin
 Alexander Povetkin
-Alexander Rossi
 Alexander Rutskoy
 Alexander Schallenberg
 Alexander Schlager
@@ -669,7 +639,6 @@ Alexey Pajitnov
 Alexey Shved
 Alexey Stakhanov
 Alexey Vorobyov
-Alex Freeman
 Alex Garland
 Álex Grimaldo
 Alex Higgins
@@ -709,7 +678,6 @@ Alex Sparrow
 Alex Teixeira
 Alex Telles
 Alex Trebek
-Alex Turner
 Alex Yoong
 Alex Zanardi
 Alex Zülle
@@ -727,7 +695,6 @@ Alfred Aho
 Alfred Andersch
 Alfred Bester
 Alfred Brendel
-Alfred de Turri
 Alfred Duncan
 Alfred Enoch
 Alfreð Finnbogason
@@ -765,7 +732,6 @@ Ali Asadov
 Alia Shawkat
 Ali Babacan
 Ali Bongo Ondimba
-Ali Carter
 Alice Babs
 Alice Bradley Sheldon
 Alice Braga
@@ -784,7 +750,6 @@ Alice Schwarzer
 Alice Walton
 Alicia Alonso
 Alicia de Larrocha
-Alicia Fox
 Alicia Garza
 Alicia Molik
 Alicia Vikander
@@ -813,7 +778,6 @@ Alisha Lehmann
 Ali Shamkhani
 Ali Shariati
 Ali Sistani
-Ali Smith
 Alison Bechdel
 Alison Brie
 Alison Doody
@@ -852,7 +816,6 @@ Ally Sheedy
 Alma Deutscher
 Almaz Ayana
 Almazbek Atambaev
-Almighty So
 Almir de Souza Fraga
 Almir Turković
 Almoez Ali
@@ -907,7 +870,6 @@ Alyona Lanskaya
 Aly Raisman
 Alysa Liu
 Alyson Stoner
-Alyssa Diaz
 Alyssa Naeher
 Ama Ata Aidoo
 Amad Diallo
@@ -928,7 +890,6 @@ Amanda Crew
 Amanda Gorman
 Amanda Holden
 Amanda Lear
-Amanda Palmer
 Amanda Plummer
 Amanda Righetti
 Amandine Bourgeois
@@ -953,7 +914,6 @@ Ameenah Gurib-Fakim
 Ameesha Patel
 Amel Bent
 Amelia Vega
-Amélie de Labmineuse
 Amel Tuka
 Américo Gallego
 Amet-khan Sultan
@@ -1000,15 +960,10 @@ Amy Coney Barrett
 Amy Deasismont
 Amy Diamond
 Amy Goodman
-Amy Grant
-Amy Hunt
 Amy Irving
-Amy Jackson
-Amy Johnson
 Amy Klobuchar
 Amy Madigan
 Amyra Dastur
-Amy Ryan
 Amy Schumer
 Amy Sedaris
 Amy Silver
@@ -1069,7 +1024,6 @@ András Schiff
 Andraž Kirm
 Andraž Šporar
 Andrea Agnelli
-Andrea Arnold
 Andrea Bargnani
 Andrea Belotti
 Andrea Benetti
@@ -1088,7 +1042,6 @@ Andrea Kimi Antonelli
 Andrea Leadsom
 Andrea Libman
 André Almeida
-Andrea Martin
 Andrea Meza
 Andrea M. Ghez
 Andrea Nahles
@@ -1191,14 +1144,11 @@ Andrew Mountbatten-Windsor
 Andrew Nabbout
 Andrew Niccol
 Andrew Ridgeley
-Andrew Robinson
 Andrew Schally
-Andrew Scott
 Andrew Stanton
 Andrew Wakefield
 Andrew Wiggins
 Andrew Wyeth
-Andrew Yang
 Andrew Yao
 Andrew Y. Ng
 Andrey Kurkov
@@ -1206,7 +1156,6 @@ Andrey Lavrov
 Andrey Lunyov
 Andrey Makarevich
 Andrey Myagkov
-Andrey Santos
 Andrey Zvyagintsev
 Andries Noppert
 Andrii Parubii
@@ -1240,7 +1189,6 @@ Andy Dick
 Andy Fletcher
 Andy Gibb
 Andy Griffith
-Andy King
 Andy Murray Bartoli
 Andy Pipkin
 Andy Rubin
@@ -1253,7 +1201,6 @@ Anett Kontaveit
 Ange-Félix Patassé
 Ángela Aguilar
 Angela Bassett
-Angela Carter
 Angela Gheorghiu
 Angela Melillo
 Ángela Molina
@@ -1261,11 +1208,9 @@ Angela Mortimer
 Angela Olive Carter
 Angela Rayner
 Angela Sarafyan
-Angela White
 Ángel Bossio
 Ángel Correa
 Angel Gomes
-Angélica Rivera
 Angelina Del Mar
 Angelina Mango
 Angelina Topić
@@ -1284,7 +1229,6 @@ Angelo Domenghini
 Angelo Ogbonna
 Angelo Palombo
 Angelo Preciado
-Ángel Ortiz
 Angelo Schiavio
 Angelo Scola
 Angelo Sodano
@@ -1318,7 +1262,6 @@ Anita Włodarczyk
 Anja Andersen
 Anja Nissen
 Anja Rubik
-Anjo das pernas tortas
 Anju Bobby George
 Anke Engelke
 Anke Huber
@@ -1360,7 +1303,6 @@ Anna Sui
 Anna Tatangelo
 Anna Tatishvili
 Anna Tof
-Anna Tof de Raspail
 Anna Ushenina
 Anna van der Breggen
 Anna Veith
@@ -1403,7 +1345,6 @@ Anne Ramsey
 Anne Revere
 Anne Sexton
 Anne Shirley
-Anne T. Haney
 Annette O'Toole
 Anne Tyler
 Anne Veski
@@ -1434,7 +1375,6 @@ Ann Sophie
 Ann Sothern
 Ann Widdecombe
 Anoushka Shankar
-A. N. Roquelaure
 A. N. R. Robinson
 Ansel Elgort
 Anselm Kiefer
@@ -1442,7 +1382,6 @@ An Se-young
 Ansi Agolli
 Anson MacDonald
 Anson Mount
-ansu fairy
 Ansu Fati
 Antal Szerb
 Antar Yahia
@@ -1451,16 +1390,12 @@ Ante Ćorić
 Ante Marković
 Ante Rebić
 Anthem King
-Anthony Anderson
 Anthony Annan
 Anthony Asquith
-Anthony Bennett
 Anthony Bourdain
 Anthony Carmona
 Anthony Caro
 Anthony Curtis
-Anthony Daniels
-Anthony Davis
 Anthony de Mello
 Anthony Doerr
 Anthony Elanga
@@ -1468,7 +1403,6 @@ Anthony Franciosa
 Anthony Head
 Anthony Horowitz
 Anthony Joshua
-Anthony Kennedy
 Anthony LaPaglia
 Anthony Lopes
 Anthony Mackie
@@ -1480,14 +1414,12 @@ Anthony North
 Anthony Olubunmi Okogie
 Anthony Quayle
 Anthony Rapp
-Anthony Taylor
 Anthony Vanden Borre
 Antigoni Buxton
 Antje Traue
 Antjie Krog
 Antoaneta Stefanova
 Anto Drobnjak
-Antoine du Parc
 Antoine Fuqua
 Antoine Gizenga
 Antoine Semenyo
@@ -1506,7 +1438,6 @@ Antonio Cabrini
 Antonio Candreva
 Antonio Cañizares Llovera
 Antônio Carlos Zago
-António Costa
 António Damásio
 Antonio de la Cruz
 António de Spínola
@@ -1515,7 +1446,6 @@ Antonio Inoki
 António José Seguro
 Antonio Juliano
 António Lobo Antunes
-Antonio López
 Antonio María Rouco Varela
 Antonio Mascarenhas Monteiro
 Antonio Mateu Lahoz
@@ -1528,7 +1458,6 @@ Antônio Pizzonia
 António Ramalho Eanes
 Antonio Rukavina
 Antonio Sanabria
-António Silva
 Antonio Skármeta
 Antonio Tajani
 Antonio Tejero
@@ -1561,12 +1490,10 @@ Ao Tanaka
 Aparna Sen
 Apichatpong Weerasethakul
 Apo Lakay
-Apollo C. Vermouth
 Apolo Nsibambi
 April Bowlby
 Apriyani Rahayu
 Arab Attack
-a Rainha do Fado
 Aram Mp3
 Aras Bulut İynemli
 Arata Isozaki
@@ -1608,7 +1535,6 @@ Aritatsu Ogi
 Aritz Aduriz
 Ari Vatanen
 Arjun Erigaisi
-Arjun Kapoor
 Arjun Rampal
 Arkadiusz Milik
 Arkady Babchenko
@@ -1626,7 +1552,6 @@ Armando Broja
 Armando Manzanero
 Armando Sadiku
 Armand Tréguière
-Armand T. Ringer
 Armand Van Helden
 Armel Bella-Kotchap
 Armen Dzhigarkhanyan
@@ -1739,15 +1664,9 @@ Ashin Wirathu
 Ashkan Dejagah
 Ashleigh Ball
 Ashleigh Barty
-Ashley Barnes
 Ashley Biden
 Ashley Flair
-Ashley Graham
-Ashley Johnson
-Ashley Park
 Ashley Rickards
-Ashley Roberts
-Ashley Williams
 Ashok Kumar
 Ashraf Ghani
 Ashraf Pahlavi
@@ -1755,7 +1674,6 @@ Ashton Eaton
 Ashwini Ponnappa
 Asia Argento
 Asia Carrera
-Asia's songbird
 Asier del Horno
 Asier Illarramendi
 Asima Chatterjee
@@ -1817,7 +1735,6 @@ Aurora Snow
 Austin Abrams
 Austin Ejide
 Austin Mahone
-Austin Nichols
 Auto Goon
 Autumn Reeser
 Ava DuVernay
@@ -1827,7 +1744,6 @@ Avdullah Hoti
 Avi Arad
 Avigdor Lieberman
 Avi Wigderson
-a voz de Portugal
 Avram Grant
 Avril Haines
 Awer Mabil
@@ -2023,7 +1939,6 @@ Basile Boli
 Bassel al-Assad
 Bassel Khartabil
 Bassel Safadi
-Bastien O'Danieli
 Bauke Mollema
 BD Wong
 Bea Arthur
@@ -2071,7 +1986,6 @@ Ben Chaplin
 Ben Chilwell
 Ben Cristovao
 Ben Cross
-Ben Davies
 Benedicta Boccoli
 Benedict Wong
 Benedikt Pfaff
@@ -2080,7 +1994,6 @@ Ben Feldman
 Ben Ferencz
 Ben Feringa
 Ben Gannon-Doak
-Ben Gordon
 Bengt Holmström
 Ben Halloran
 Ben Hardy
@@ -2090,7 +2003,6 @@ Beniamino Stella
 Benik Afobe
 Benita Ferrero-Waldner
 Benito Floro
-Benjamin Black
 Benjamin Bloom
 Benjamin Bratt
 Benjamin Henrichs
@@ -2112,7 +2024,6 @@ Benjamin Zephaniah
 Ben McKenzie
 Ben Mee
 Ben Mendelsohn
-Ben Miller
 Ben Moody
 Bennett Miller
 Ben Nitay
@@ -2206,7 +2117,6 @@ Bethany Hamilton
 Bethany Joy Lenz
 Beth Behrs
 Beth Ditto
-Beth Hart
 Beto O'Rourke
 Betsy Blair
 Betsy Brandt
@@ -2318,7 +2228,6 @@ Billy West
 Billy Wright
 Binali Yıldırım
 Binyavanga Wainaina
-Birdman Jr.
 Birgit Fischer
 Birgit Nilsson
 Birgit Sarrap
@@ -2437,7 +2346,6 @@ Bonnie Aarons
 Bonnie Bedelia
 Bonnie Blair
 Bonnie J. Dunbar
-Bonnie Jo Mason
 Bonnie Raitt
 Bora Milutinović
 Borat Sagdiyev
@@ -2496,7 +2404,6 @@ Bradford Bad Boy
 Brad Garrett
 Brad Jones
 Bradley Beal
-Bradley James
 Bradley Steven Perry
 Bradley Strider
 Bradley Whitford
@@ -2517,12 +2424,9 @@ Brandon Mechele
 Brandon Roy
 Brandon Sanderson
 Brandon T. Jackson
-Brandon Williams
 Branko Ilić
 Branko Lustig
 Branko Zebec
-Bran' Nu
-Brau negre
 Braun Strowman
 Bray Wyatt
 Brec Bassinger
@@ -2537,7 +2441,6 @@ Brenda Lee
 Brenda Milner
 Brendan Behan
 Brendan Eich
-Brendan Murray
 Brenda Strong
 Brenda Vaccaro
 Brenden Aaronson
@@ -2563,7 +2466,6 @@ Brian Dennehy
 Brian Doyle-Murray
 Brian Drummond
 Brian George
-Brian Green
 Brian J. Smith
 Brian Keith
 Brian Kemp
@@ -2579,16 +2481,12 @@ Brianna Hildebrand
 Brianne Theisen-Eaton
 Brian O'Nolan
 Brian Schatz
-Brian Schmidt
-Brian Smith
 Brian Steen Nielsen
 Brian Stepanek
-Brian Thompson
 Brian Tracy
 Brian Tregaskin
 Brian Tyler
 Brian Tyree Henry
-Brian Wilson
 Brice Clotaire Oligui Nguema
 Brice Hutchens
 Brice Samba
@@ -2614,11 +2512,9 @@ Britt Ekland
 Brittney Griner
 Brittney Reese
 Britt Robertson
-B Rocka
 Brock Lesnar
 Broderick Crawford
 Bronze Bridges
-Brooke Adams
 Brook Lopez
 Brook Lynn
 Brother Barnabas
@@ -2651,15 +2547,12 @@ Bruno Petković
 Bruno Pontecorvo
 Bruno Soares
 Bruno Soriano
-Bryan Brown
 Bryan Clay
 Bryan Cristante
 Bryan Danielson
 Bryan Gil
-Bryan Green
 Bryan Greenberg
 Bryan Oviedo
-Bryan Ruiz
 Bryn Terfel
 Bubba Smith
 Buchi Emecheta
@@ -2693,9 +2586,6 @@ Caeleb Dressel
 Çağatay Ulusoy
 Çağlar Söyüncü
 Cailee Spaeny
-Cain't Ever Be President
-Cain't Recall
-Cain't Remember
 Caio Lucas
 Caitlin Moran
 Caitríona Balfe
@@ -2707,14 +2597,10 @@ Călin Georgescu
 Callum Hudson-Odoi
 Callum Keith Rennie
 Callum McGregor
-Callum Turner
-Callum Wilson
 Calum Chambers
 Calum Scott
 Calvin Jong-a-Pin
-Calvin M. Knox
 Calyampudi Radhakrishna Rao
-camarada Gonzalo
 Camarón de la Isla
 Cam Clarke
 Cameron Borthwick-Jackson
@@ -2751,7 +2637,6 @@ Candice Patton
 Candido Portinari
 Candi Milo
 Candy Dulfer
-Canhotinha de ouro
 Cañoncito Asensio
 Cansu Dere
 Can Yaman
@@ -2759,16 +2644,11 @@ Caoimhín Kelleher
 Cao Yuan
 Captain Beefheart
 Captain Cockpunch
-Capt. B.A. Northrop
-Capt. Charles Gordon
-Capt. Humbert Reynolds
-Capt. L. Ron Hubbard
 Cara Buono
 Carel Struycken
 Careu Kent
 Carey Lowell
 Cariba Heine
-''Caribbean Hurricane''
 Carice van Houten
 Carla Bley
 Carla Juri
@@ -2807,8 +2687,6 @@ Carlos Alvarado Quesada
 Carlos Arias Navarro
 Carlos Bacca
 Carlos Baleba
-Carlos Bernard
-Carlos Bianchi
 Carlos Bilardo
 Carlos Boozer
 Carlos Carmona
@@ -2825,11 +2703,9 @@ Carlos Pavón
 Carlos Peucelle
 Carlos Queiroz
 Carlos Reutemann
-Carlos Ruiz
 Carlos Sainz Jr.
 Carlos Salcedo
 Carlos Salinas de Gortari
-Carlos Sánchez
 Carlos Slim
 Carlos Soler
 Carlos Tenorio
@@ -2856,7 +2732,6 @@ Carmen Luvana
 Carmen Machi
 Carmen Maura
 Carmen McRae
-Carmen Pereira
 Carney Chukwuemeka
 Carol Ann Duffy
 Carol Burnett
@@ -2870,9 +2745,7 @@ Carolina Kostner
 Carolina Marín
 Caroline Aaron
 Caroline Criado-Perez
-Caroline Garcia
 Caroline Graham Hansen
-Caroline Kennedy
 Caroline Lucas
 Caroline Munro
 Caroline Rhea
@@ -2899,7 +2772,6 @@ Carsten Jancker
 Carsten Ramelow
 Carte Blanche
 Carter Burwell
-Carter Jenkins
 Cary Elwes
 Cary-Hiroyuki Tagawa
 Cary Joji Fukunaga
@@ -2909,7 +2781,6 @@ Casiano Delvalle
 Caspar Weinberger
 Casper Van Dien
 Cassandra Clare
-Cassandra Wilson
 Cass Elliot
 Cassie Scerbo
 Cassie Ventura
@@ -2925,15 +2796,12 @@ Caterine Ibargüen
 Catharine MacKinnon
 Catherine Ashton
 Catherine Bach
-Catherine Bell
 Catherine Breillat
-Catherine Coleman
 Catherine Colonna
 Catherine Connolly
 Catherine Cortez Masto
 Catherine Frot
 Catherine Hardwicke
-Catherine Hicks
 Catherine Keener
 Catherine McCormack
 Catherine Ndereba
@@ -2967,7 +2835,6 @@ Cecilia Roth
 Cecil Taylor
 Cedi Osman
 Cédric Bakambu
-Cédric de Gentissard
 Cédric Pioline
 Cédric Soares
 Cédric Villani
@@ -2985,7 +2852,6 @@ Cenk Tosun
 Ċensu Tabone
 Cep Herkülü
 César Aira
-Cesar Chavez
 César Cielo
 Cesare Bovo
 Cesare Zavattini
@@ -2993,10 +2859,8 @@ César Gaviria
 César Luis Menotti
 Cesar Millan
 César Montes
-Cesar Romero
 César Sampaio
 Cesár Sampson
-César Sánchez
 Cha Bum-kun
 Chad Coleman
 Chad Hurley
@@ -3045,7 +2909,6 @@ Charles Grodin
 Charles Haughey
 Charles Itandje
 Charles Kaboré
-Charles Kennedy
 Charles Koch
 Charles Konan Banny
 Charles Martinet
@@ -3080,7 +2943,6 @@ Charlotte Gainsbourg
 Charlotte Kalla
 Charlotte Le Bon
 Charlotte Perrelli
-Chase Elliott
 Chavo Guerrero Jr.
 Ché Adams
 Cheddi Jagan
@@ -3152,7 +3014,6 @@ Chiwetel Ejiofor
 Chloe Bennet
 Chloe Bridges
 Chloë Grace Moretz
-Chloe Kim
 Chloé Zhao
 Choei Sato
 Choe Ryong-hae
@@ -3172,13 +3033,10 @@ Chris Breezy
 Chris Broderick
 Chris Brunt
 Chris Carmack
-Chris Carter
 Chris Christie
-Chris Coleman
 Chris Coons
 Chris de Burgh
 Chris Dodd
-Chris Elliott
 Chris Farley
 Chris Froome
 Chris Führich
@@ -3186,10 +3044,8 @@ Chris Gaines
 Chris Gunter
 Chris Hadfield
 Chris Hani
-Chris Hansen
 Chris Hardwick
 Chris Hipkins
-Chris Hughes
 Chris Hughton
 Chris Isaak
 Chris Kaman
@@ -3197,9 +3053,7 @@ Chris Kyle
 Chris Lova Lova
 Chris Marker
 Chris Mepham
-Chris Miller
 Chris Mullin
-Chris Murphy
 Chris Norman
 Chris O'Dowd
 Chris Parnell
@@ -3221,7 +3075,6 @@ Christian Benteke
 Christian Bolaños
 Christian Brulls
 Christian Clavier
-Christian Coleman
 Christian Corrêa Dionisio
 Christian Coulson
 Christian Cueva
@@ -3246,7 +3099,6 @@ Christian Nodal
 Christian Nørgaard
 Christian Ntsay
 Christian Oliver
-Christian Schmidt
 Christian Serratos
 Christian Stocker
 Christian Träsch
@@ -3287,19 +3139,16 @@ Christopher Doyle
 Christopher Eccleston
 Christopher Gorham
 Christopher Hampton
-Christopher Hill
 Christopher Isherwood
 Christopher Judge
 Christopher Loeak
 Christopher Luxon
 Christopher McCandless
-Christopher McDonald
 Christopher McQuarrie
 Christopher Meloni
 Christopher Mintz-Plasse
 Christopher Nkunku
 Christopher Samba
-Christopher Stevens
 Christopher Trimmel
 Christophe Soglo
 Christoph Kramer
@@ -3314,7 +3163,6 @@ Chris Waddle
 Chris Webber
 Chris Wedge
 Chris Wondolowski
-Chris Wood
 Chrystia Freeland
 Chuan Leekpai
 Chuba Akpom
@@ -3369,7 +3217,6 @@ Claire Denis
 Claire Foy
 Claire Holt
 Claire McCaskill
-Claire Morgan
 Claire Trevor
 Claire Voisin
 Clancy Brown
@@ -3462,25 +3309,18 @@ Cody Cameron
 Cody Christian
 Cody Linley
 Cody Rhodes
-Cody Simpson
 Cœur de pirate
 Cole Hauser
 Coleman Hawkins
 Cole Sprouse
 Colette Besson
-Colin Bell
 Colin Chapman
-Colin Davis
 Colin Dexter
-Colin Ford
 Colin Hanks
-Colin Jackson
 Colin Jost
 Colin Kaepernick
 Colin Kâzım-Richards
-Colin Morgan
 Colin Renfrew
-Colin Wilson
 Colleen Dewhurst
 Colleen Hoover
 Colman Domingo
@@ -3500,7 +3340,6 @@ Connie Stevens
 Connie Willis
 Connor Metcalfe
 Connor Paolo
-Connor Roberts
 Connor Storrie
 Connor Swindells
 Connor Wickham
@@ -3543,7 +3382,6 @@ Cosmin Olăroiu
 Costas Mandylor
 Costel Pantilimon
 Cote de Pablo
-Countdown G.T.O.
 Count Grishnackh
 Country Joe McDonald
 Courtney Barnett
@@ -3561,7 +3399,6 @@ Craig Dawson
 Craig Ferguson
 Craig Gardner
 Craig Goodwin
-Craig J. Brolin
 Craig Robinson
 Craig T. Nelson
 Creighton Abrams
@@ -3581,9 +3418,7 @@ Cristiano da Matta
 Cristiano Doni
 Cristiano Zanetti
 Cristian Pavón
-Cristian Rodríguez
 Cristian Roldan
-Cristian Romero
 Cristian Săpunaru
 Cristian Tello
 Cristián Zapata
@@ -3591,13 +3426,8 @@ Cristina Neagu
 Cristina Scabbia
 Cristin Milioti
 Crysencio Summerville
-Crystal Dunn
-Crystal Reed
 Csokonai Lili
 C. Thomas Howell
-C.T.U Ranger Red
-cuarta espada del comunismo
-cuarta espada del marxismo
 Cuba Gooding Jr.
 Cucho Hernández
 Cuco Martina
@@ -3661,9 +3491,7 @@ Daisy Holliday
 Daisy Maze
 Daisy Ridley
 Daizen Maeda
-Da Joker
 Dakota Blue Richards
-Dakota Johnson
 Daler Kuzyayev
 Daler Mehndi
 Daley Thompson
@@ -3672,9 +3500,7 @@ Dalilah Muhammad
 Dallas Long
 Dalton Trumbo
 DaMarcus Beasley
-Dame D.O.L.L.A
 Dame N'Doye
-Damian Lewis
 Damiano Cunego
 Damiano Damiani
 Damiano Malabaila
@@ -3686,7 +3512,6 @@ Damien Rice
 Dami Im
 Damir Džumhur
 Damir Skomina
-Damita del Maillo Rojo
 Damon Galgut
 Damon Lindelof
 Damon Wayans
@@ -3725,7 +3550,6 @@ Danica McKellar
 Dani Carvajal
 Dani Ceballos
 Dani Daniels
-Daniela Bianchi
 Daniela Iraschko-Stolz
 Daniel Akaka
 Daniel Amartey
@@ -3736,7 +3560,6 @@ Daniela Ruah
 Daniela Silivaș
 Daniel Ayala
 Daniel Baldwin
-Daniel Bell
 Daniel Bertoni
 Daniel Bryan
 Daniel Caligiuri
@@ -3754,9 +3577,7 @@ Daniel Goleman
 Daniel Handler
 Daniel Henney
 Daniel Inouye
-Daniel James
 Daniel J. Boorstin
-Daniel Jensen
 Daniel Johnston
 Daniel Kablan Duncan
 Daniel Kaluuya
@@ -3764,11 +3585,7 @@ Daniel Kehlmann
 Daniel Keyes
 Daniel Kolář
 Daniella Alonso
-Danielle Brooks
-Danielle Campbell
-Danielle Collins
 Danielle Darrieux
-Danielle Harris
 Danielle Mitterrand
 Danielle Panabaker
 Daniel Majstorović
@@ -3787,7 +3604,6 @@ Daniel Pudil
 Daniel Quillen
 Daniel Risch
 Daniel Sanabria
-Daniel Schmidt
 Daniel Sharman
 Daniel Ståhl
 Daniel Stern
@@ -3849,11 +3665,7 @@ Danny Ward
 Dan O'Herlihy
 Dan Petrescu
 Dan Rather
-Dan Reynolds
 Dan Savio
-Dan Schneider
-Dan Stevens
-Dan Sullivan
 Dante Basco
 Dante Exum
 Dany Boon
@@ -3909,13 +3721,11 @@ David A. Granger
 David Albahar
 David Amess
 David Andersen
-David Arnold
 David A. R. White
 David A. Stewart
 David Axton
 David Ayer
 David Babunski
-David Baker
 David Baldacci
 David Barney
 David Baron
@@ -3926,10 +3736,8 @@ David Bentley
 David Berkowitz
 David Bisconti
 David Blaine
-David Bradley
 David Brin
 David Bronstein
-David Brooks
 David Burtka
 David Byrne
 David Card
@@ -3943,7 +3751,6 @@ David Crosby
 David Cross
 David Crystal
 David Dastmalchian
-David Davis
 David de Gea
 David DeLuise
 David Dennison
@@ -3955,13 +3762,11 @@ David Duke
 David Easton
 Davide Astori
 Davide Calabria
-David Edwards
 Davide Frattesi
 David Elazar
 David Ellefson
 Davide Zappacosta
 David Filo
-David Foster
 David Foster Wallace
 David Frost
 David Gallagher
@@ -4007,20 +3812,17 @@ David Lammy
 David Lange
 David Lee Roth
 David Leitch
-David Lewis
 David Limberský
 David Lodge
 David López Silva
 David Luiz
 David MacMillan
 David Mamet
-David Marshall
 David Mazouz
 David M. Brown
 David McCallum
 David McClelland
 David Meyler
-David Mitchell
 David Møller Wolfe
 David Morrissey
 David Mumford
@@ -4051,13 +3853,10 @@ David Stanfill
 David Stern
 David Storey
 David Storl
-David Suzuki
-David Thompson
 David Vaughan
 David Walliams
 David Yates
 David Zayas
-Davina Rose
 Da'Vine Joy Randolph
 Dávinson Sánchez
 Davit Mujiri
@@ -4074,7 +3873,6 @@ Dayana Yastremska
 Dayot Upamecano
 DBC Pierre
 D. B. Weiss
-D D Ramone
 Dean Ambrose
 Dean Ashton
 Dean Barrow
@@ -4113,7 +3911,6 @@ Dee Bradley Baker
 Dee Dee Bridgewater
 Dee Dee King
 Dee Dee Ramone
-Deepak Chopra
 Deepa Mehta
 Deepika Kumari
 Deep Throat
@@ -4173,16 +3970,12 @@ Dennis Gansel
 Dennis Hadžikadunić
 Dennis Hastert
 Dennis Haysbert
-Dennis Johnson
 Dennis Kucinich
 Dennis Lehane
 Dennis M. Ritchie
 Dennis Praet
 Dennis Rader
 Dennis Schröder
-Dennis Sullivan
-Dennis Weaver
-Dennis Wilson
 Dennis Wise
 Denny Laine
 Denny Landzaat
@@ -4291,18 +4084,14 @@ Diego Buonanotte
 Diego Capel
 Diego Carlos
 Diego Demme
-Diego Gómez
 Diego Laxalt
 Diego Llorente
-Diego López
 Diego Moreira
 Diego Perotti
 Diego Placente
-Diego Reyes
 Diego Schwartzman
 Diego Simeone
 Diego Tristán
-Die kleine Cornelia
 Dieter Eilts
 Dieter Hoeneß
 Dieter Rams
@@ -4363,21 +4152,12 @@ Dixie Dean
 Diyora Keldiyorova
 Djamel Mesbah
 Djamolidine Abdoujaparov
-DJ Cake
-DJ Diesel
 Djed Spence
-DJ Frankie
 Djibril Sidibé
 Djibril Sow
 Djivan Gasparyan
 DJ Kool Herc
-DJ Malik
 DJ Qualls
-DJ Snoopadelic
-DJ Stank Daddy
-DJ Tiësto
-DJ Timmy Tim
-DJ Walkzz
 Dmitri Alenichev
 Dmitri Bulykin
 Dmitri Kombarov
@@ -4396,7 +4176,6 @@ Dmitry Yakovenko
 Dmitry Yazov
 Dmytro Chyhrynskyi
 Dmytro Kuleba
-Doble ample
 Dobrica Ćosić
 Doc Rivers
 Dodi Fayed
@@ -4423,12 +4202,10 @@ Domhnall Gleeson
 Dominic Adiyiah
 Dominic Calvert-Lewin
 Dominic Chianese
-Dominic Cooper
 Dominic Fike
 Dominic Raab
 Dominic Sherwood
 Dominic Solanke
-Dominic West
 Dominik Duka
 Dominik Hašek
 Dominik Kotarski
@@ -4467,7 +4244,6 @@ Donald Tsang
 Donald Wuerl
 Donal Logue
 Don Ameche
-Don A. Stuart
 Donatas Banionis
 Donatas Montvydas
 Donatella Versace
@@ -4497,8 +4273,6 @@ Donn F. Eisele
 Donnie Wahlberg
 Donny Osmond
 Donny van de Beek
-Donovan Bailey
-Donovan Mitchell
 Don Pablo
 Don Revie
 Don Schollander
@@ -4520,7 +4294,6 @@ Doris Hart
 Doris Roberts
 Doro Pesch
 Dorothea Tanning
-Dorothea van Male
 Dorothea Wierer
 Dorothy Allison
 Dorothy Arzner
@@ -4563,7 +4336,6 @@ Drake Bell
 Drashti Dhami
 Dražan Jerković
 Dražen Dalipagić
-Dr. Azpilikoeta
 Drea de Matteo
 Drench God
 Drew Carey
@@ -4573,20 +4345,14 @@ Drew Gilpin Faust
 Drew McIntyre
 Drew Seeley
 Drew Weissman
-Dr. Gonzo
 Dries van Agt
 Driss Jettou
 Dritan Abazović
 Dritëro Agolli
 Dr. John
-Dr. John Creaux
 D. R. Kaprekar
-Dr. Love
 Droupadi Murmu
 Dr. Puneeth Rajkumar
-Dr. Winston O'Boogie
-Dr. Wolf
-D. Segal
 Duane Allman
 Dubravka Ugrešić
 Duckens Nazon
@@ -4629,7 +4395,6 @@ Dwight Phillips
 Dwight Schultz
 Dwight Yoakam
 Dyan Cannon
-Dylan Baker
 Dylan Bronn
 Dylan McDermott
 Dylan Minnette
@@ -4638,7 +4403,6 @@ Dylan O'Brien
 Dylan Sprayberry
 Dylan Sprouse
 Dylan Walsh
-Dylan Wang
 Dzhano Ananidze
 Dzinara Smolskaya
 Dzsenifer Marozsán
@@ -4659,7 +4423,6 @@ Ecaterina Szabo
 E. C. George Sudarshan
 Ed Begley
 Ed Bradley
-Edda van Heemstra
 Eddie Adams
 Eddie Albert
 Eddie Cahill
@@ -4684,12 +4447,9 @@ Edgar Box
 Edgar Faure
 Edgar Froese
 Edgar Lungu
-Edgar Mitchell
 Edgar Morin
-Édgar Ramírez
 Edgar Savisaar
 Edgars Rinkēvičs
-Edgar Wright
 Ed Helms
 Edie Adams
 Edie McClurg
@@ -4748,11 +4508,9 @@ Eduardo Gonçalves de Oliveira
 Eduardo Mendoza Garriga
 Eduardo Noriega
 Eduardo Riedel
-Eduardo Rodríguez
 Eduardo Salvio
 Eduardo Saverin
 Eduardo Souto de Moura
-Eduardo Vargas
 Eduard Streltsov
 Eduard Uspensky
 Edu Coimbra
@@ -4765,7 +4523,6 @@ Edvard Kardelj
 Edvard Kocbek
 Edvard Moser
 Edvin Kanka Ćudić
-E. D. Ward
 Edward Abbey
 Edward Akufo-Addo
 Edward Bloody
@@ -4773,7 +4530,6 @@ Edward Brooke
 Edward de Bono
 Edward Dmytryk
 Edward Feigenbaum
-Edward Fox
 Edward Gierek
 Edward Gorey
 Edward Herrmann
@@ -4783,7 +4539,6 @@ Edward Maya
 Edward Moss
 Edward Ochab
 Edward O. Wilson
-Edward P. Bradbury
 Edward R. Murrow
 Edward Schillebeeckx
 Edward Snowden
@@ -4809,7 +4564,6 @@ E. F. Schumacher
 Egidio Arévalo Rios
 Egidio Miragoli
 Egils Levits
-E.G. O'Brien
 Egon Bahr
 Egor Gajdar
 Ehsan Hadadi
@@ -4842,42 +4596,17 @@ Ela Bhatt
 Elaine Chao
 Elaine May
 Elaine Paige
-El Amauta
-El ángel de Madrid
-El Arquitecto
-El Arrimador de pinguinos
-El Asesino Cerebral
-El Baron
-El Bicho
-El Bocha fiestero
-El Bombardero
-El Boxeador
-El Buitre
-El Burrito
-El Cabezón
-El Canario
-El Cañoncito Pum
-el Chacal
-El Chino
-El Comandante
-El Comandante Galopante
 Eldar Qasımov
 Eldar Ryazanov
-El Diablo
 Eldin Jakupović
-El diví
-El Doctor
 E. L. Doctorow
 Eldor Shomurodov
-El Duro
 Eleanor Catton
 Eleanor F. Helin
 Eleanor Parker
 Eleanor Patterson
 Eleanor Tomlinson
 Eleftheria Eleftheriou
-El Elvis Presley Argentino
-el emental
 Elem Klimov
 Elena Anaya
 Elena Baltacha
@@ -4889,27 +4618,17 @@ Elena Podkaminskaya
 Elena Poniatowska
 Elena Risteska
 Elena Rybakina
-El encantador de perros
 Eleni Daniilidou
 Eleonora Giorgi
 Elfrida Rivers
 Elfrieda Rivers
-El Gallego
-El Gallo de Oro
-El gat de Maracanà
-El gat de Praga
-El General
-El Generico
 Elgin Baylor
-El Gran Mariscal
-El Guaje
 El Hadji Malick Diouf
 Elhaida Dani
 Eliaquim Mangala
 Elías Figueroa
 Elias Hrawi
 Elias Koteas
-Elias Smith
 Elia Viviani
 Eli Cohen
 Elijah Just
@@ -4917,7 +4636,6 @@ Elina Born
 Elina Danielian
 Elīna Garanča
 Elina Nechayeva
-El Increíble Llull
 Elio de Angelis
 Elio Petri
 Eliot Vassamillet
@@ -4943,10 +4661,8 @@ Elizabeth Debicki
 Elizabeth Dole
 Elizabeth Gilbert
 Elizabeth Gillies
-Elizabeth Gutiérrez
 Elizabeth Hartman
 Elizabeth Henstridge
-Elizabeth Holmes
 Elizabeth Lail
 Elizabeth Loftus
 Elizabeth McGovern
@@ -4956,7 +4672,6 @@ Elizabeth Perkins
 Elizabeth Reaser
 Elizabeth Strout
 Elizabeth Tulloch
-Elizabeth Warren
 Eliza Scanlen
 Eliza Taylor
 Elizaveta Boyarskaya
@@ -4965,7 +4680,6 @@ E. L. James
 Eljif Elmas
 Elke Sommer
 Ella Balinska
-Ella Chen
 Ella Josephine Baker
 Ella Purnell
 Ellen Corby
@@ -4980,65 +4694,28 @@ Elliot Goldenthal
 Elliot Page
 Elliott Gould
 Ellison Onizuka
-El Loco
 Ellsworth Kelly
 Ellyes Skhiri
-El Maestro
-El Mágico
-El Matador Del Siglo
-El Messías
-El Mirlo
 Elmo Lewis
-El Mono
-El monstre de Colombes
-El Monstruo de Génova
 Elmore Leonard
-El Mortero de Cañete
-El Mossèn
-El Nano
-El Negreeto
-El Negro Jefe
-El Nene
-El niño
-El Noi del Poble-Sec
-El noi de Pedralbes
 Elnur Hüseynov
 Élodie Bouchez
 Élodie Yung
 Elon Lindenstrauss
-El Padrino
-El pato
-El Patrón
-el Pelos
-El Pibe
-el Pirata
-El Presidente
-El Primer Millonario
-El Príncep
-El Príncep Igor
-El Principito
-El Puma
 El Risitas
 Elsa Hosk
 Elsa Lanchester
 Elsa Martinelli
 Elsa Pataky
 Elseid Hysaj
-El Sol de México
 Elton Brand
-El Toro Negro
-El Tro de Cervera
-El Tutur
 Elvan Abeylegesse
-El Vasquito
 Elvin Jones
 Elvira Nabiullina
 Elżbieta Krzesińska
-El Zorro
 Emam Ashour
 Emanuel Pogatetz
 Embeth Davidtz
-Emeka Okafor
 Emerald Fennell
 Emerse Faé
 Émerson Carvalho da Silva
@@ -5086,7 +4763,6 @@ Emily Kinney
 Emily Mortimer
 Emily Procter
 Emily Ratajkowski
-Emily Watson
 Emi Nakajima
 Emine Erdoğan
 Emir Spahić
@@ -5099,10 +4775,8 @@ Emma Corrin
 Emma D'Arcy
 Emma de Caunes
 Emma Donoghue
-Emma Green
 Emma Mackey
 Emma Muscat
-Emma Myers
 Emmanouíl Karalís
 Emmanuel Agyemang-Badu
 Emmanuel Amunike
@@ -5123,7 +4797,6 @@ Emmanuel Mayuka
 Emmanuel Mounier
 Emmanuel Wanyonyi
 Emma Raducanu
-Emma Thomas
 Emmelie de Forest
 Emmett Till
 Emmylou Harris
@@ -5168,7 +4841,6 @@ Eray Cömert
 Erdoğan Atalay
 Eren Albayrak
 Ergys Kaçe
-Eric Adams
 Eric Addo
 Eric Affabee
 Erica Jong
@@ -5183,16 +4855,13 @@ Eric Carle
 Eric Carmen
 Eric Carr
 Eric Christian Olsen
-Eric Davis
 Eric Dier
 Éric Djemba-Djemba
 Eric Dolphy
 Éric Dumesnil
 Éric-Emmanuel Schmitt
 Eric F. Wieschaus
-Eric García
 Eric Gerets
-Eric Gordon
 Eric Heiden
 Erich Fried
 Erich Mielke
@@ -5201,10 +4870,8 @@ Eric Holder
 Erich Priebke
 Erich Segal
 Erich Siewert
-Eric Johnson
 Eric Kandel
 Erick Fromm
-Erick Gutiérrez
 Eric Kripke
 Éric Lecendreux
 Eric Liddell
@@ -5212,7 +4879,6 @@ Eric Mabius
 Éric Maxim Choupo-Moting
 Eric McCormack
 Éric Saint-Léger
-Eric Schmidt
 Eric Singer
 Eric Stoltz
 Eric Stonestreet
@@ -5275,7 +4941,6 @@ Ernst Schwartz
 Ernst vom Rath
 Ernst Wilimowski
 Eros Riccio
-er Pupone
 Ersan İlyasova
 Ersin Tatar
 Erskine Hamilton Childers
@@ -5373,18 +5038,13 @@ Eva LaRue
 Evald Aav
 Evan Bayh
 Evan Bourne
-Evan Ferguson
 Evan Fournier
 Evangelos Venizelos
-Evan Hunter
 Evan Ndicka
-Evan Peters
 Evan Spiegel
-Evan Williams
 Évariste Ndayishimiye
 Evaristo Carvalho
 Éva Székely
-E. V. Cunningham
 Eve Angelica
 Eve Angelina
 Eve Arden
@@ -5411,7 +5071,6 @@ Evonne Goolagong Cawley
 Ewa Farna
 Ewa Kłobukowska
 Ewa Kopacz
-E. Waldo Hunter
 Ewa Pajor
 Exequiel Palacios
 Eyal Zamir
@@ -5460,7 +5119,6 @@ Fadwa Tuqan
 Fahad Al-Muwallad
 Fahriye Evcen
 Fairuza Balk
-Faith Evans
 Faiz Ahmad Faiz
 Faizon Love
 Fang Lizhi
@@ -5487,7 +5145,6 @@ Fatih Birol
 Fatima Ezzahra El Mansouri
 Fatima Sana Shaikh
 Fatima Whitbread
-Fat Joe da Gangsta
 Fatma Aït Sabah
 Fatou Bensouda
 Fatou Diome
@@ -5586,7 +5243,6 @@ Fernando Picun
 Fernando Reges
 Fernando Rey
 Fernando Sacamuelas
-Fernando Santos
 Fernando Savater
 Fernando Solanas
 Fernando Tambroni
@@ -5633,11 +5289,9 @@ Fjodor Klondyke
 FKA twigs
 Flake Lorenz
 Flannery O'Connor
-Flann O'Brien
 Flávio Bolsonaro
 Flavio Briatore
 Flavor Flav
-Floor gang chief
 Flora Brovina
 Flora Nwapa
 Flora Robson
@@ -5664,25 +5318,9 @@ Flux Light
 Fodé Ballo-Touré
 Folarin Balogun
 Folco Ferrasco
-Fong Si Lung
 Fons Rademakers
-for Alberto Pincherle
-for Arthur Adamian
 Forbes Burnham
-for Brian O'Nolan
 Ford Davies
-for Eduard Venjaminovitsj Savenko
-for Edward Hamilton Waldo
-for Elisabet Lepik
-for Françoise Quoirez
-for Grigorij Sjalvovitsj Tsjkhartisjvili
-for Harry Patterson
-for Jean Bruller
-for Juvatsjov
-for Lev Tarassov
-for Louis Poirier
-for Netty Radvanyi
-for Secondo Tranquilli
 Forugh Farrokhzad
 Fosco Sinibaldi
 Fox Ryder
@@ -5720,7 +5358,6 @@ Francisco Calvo
 Francisco Conceição
 Francisco da Costa Gomes
 Francisco de Sá Carneiro
-Francisco Fernández
 Francisco Guterres
 Francisco J. Ayala
 Francis Collins
@@ -5729,7 +5366,6 @@ Francisco Morales Bermúdez
 Francisco Pinto Balsemão
 Francis Coquelin
 Francisco Rabal
-Francisco Silva
 Francisco Trincão
 Francisco Varela
 Francis Gary Powers
@@ -5738,7 +5374,6 @@ Francis Halzen
 Francis Lai
 Francis Lawrence
 Francis Obikwelu
-Francis Sinatra Jr.
 Francis Uzoho
 Francis Veber
 Franck Kessié
@@ -5784,7 +5419,6 @@ Franc Rode
 Fran García
 Franjo von Allmen
 Franka Batelić
-Frank Adams
 Frank Arnesen
 Frank Auerbach
 Frank Bainimarama
@@ -5804,14 +5438,12 @@ Frankie Knuckles
 Frankie Laine
 Frank Iero
 Frankie Valli
-Frank Jackson
 Frank Langella
 Frank Lautenberg
 Frank Leboeuf
 Franklin Chang-Díaz
 Franklin Hamilton
 Franklin J. Schaffner
-Frank Marshall
 Frank Mill
 Frank Ordenewitz
 Frank Rost
@@ -5821,7 +5453,6 @@ Frank Stella
 Frank Talk
 Frank Vincent
 Frank Whittle
-Frank Williams
 Franky Van der Elst
 Fran Lebowitz
 Fran Mérida
@@ -5966,7 +5597,6 @@ Gabriel Mercado
 Gabriel Osmonde
 Gabriel Paletta
 Gabriel Paulista
-Gabriel Popescu
 Gabriel Ramanantsoa
 Gabriel Swann
 Gabriel Tamaș
@@ -5992,7 +5622,6 @@ Galina Prozumenshchikova
 Galina Ulanova
 Galina Voskoboeva
 Galina Zybina
-Galinho de Quintino
 Gamba Adisa
 Gara Garayev
 Garba Lawal
@@ -6008,9 +5637,7 @@ Garry Mendes Rodrigues
 Garry Shandling
 Gary Busey
 Gary Caldwell
-Gary Cole
 Gary Gygax
-Gary Johnson
 Gary Kildall
 Gary McAllister
 Gary Medel
@@ -6020,10 +5647,8 @@ Gary Pallister
 Gary Payton
 Gary Player
 Gary Ridgway
-Gary Ross
 Gary Ruvkun
 Gary S. Becker
-Gary Snyder
 Gaspar Noé
 Gaston Browne
 Gaston Eyskens
@@ -6069,7 +5694,6 @@ Gene Krupa
 Genelia D'Souza
 Gene Sharp
 Gene Siskel
-Genesis Rodriguez
 Gene Tierney
 Geneviève Bujold
 Genevieve Padalecki
@@ -6096,7 +5720,6 @@ Geoffrey Lewis
 Georg Baselitz
 Georg Bednorz
 George Alencherry
-George Allen
 George Antheil
 George Armitage Miller
 George Balanchine
@@ -6107,18 +5730,14 @@ George Cadle Price
 George Chakiris
 George Cohen
 George Fernandes
-George Fisher
 George Floyd
 George F. Smoot
 George Galloway
 George Gallup
 George Gaynes
 George Gervin
-George Graham
-George Hamilton
 George Harryson
 George J. Mitchell
-George Jones
 George Kellogg
 George Knowall
 George Kobayashi
@@ -6128,9 +5747,7 @@ Georg Elser
 George MacKay
 George McGovern
 George Mikan
-George Miller
 George O. Abell
-George O'Hara-Smith
 George Osborne
 George Ostrogorsky
 George Pataki
@@ -6139,12 +5756,9 @@ George Pell
 George Raft
 George Reeves
 George Roy Hill
-George Russell
-George Sanders
 George Saunders
 Georges Caraman
 Georges Delerue
-Georges d'Isly
 Georges Duby
 George Segal
 George Shearing
@@ -6152,7 +5766,6 @@ George Shultz
 George Simion
 Georges Lautner
 Georges Mikautadze
-George Smith
 Georges Moustaki
 Georges Servet
 Georges Sim
@@ -6166,7 +5779,6 @@ George Tenet
 Georgette Heyer
 George Uhlenbeck
 George Voinovich
-George Wallace
 George Wendt
 George William Vella
 George Yonashiro
@@ -6180,7 +5792,6 @@ Georgi Gospodinov
 Georgi Ivanov
 Georgi Markov
 Georgina Rodríguez
-Georgios Papadopoulos
 Georgios Rallis
 Georgios Roubanis
 Georgios Tzavellas
@@ -6228,7 +5839,6 @@ Gerhard Barkhorn
 Gerhard Hanappi
 Gerhard Ludwig Müller
 Gerhard Richter
-Germain d'Antibes
 Germán Burgos
 Germán Lux
 Germán Pezzella
@@ -6326,7 +5936,6 @@ Gina Haspel
 Gina Raimondo
 Gina Rodriguez
 Gina Torres
-Ginés de Buitrago
 Ginger Baker
 Ginger Lynn
 Ginni Rometty
@@ -6367,7 +5976,6 @@ Giovanna Mezzogiorno
 Giovanni Angelo Becciu
 Giovanni Battista Re
 Giovanni Di Lorenzo
-Giovanni Ferrari
 Giovanni Galli
 Giovanni Goria
 Giovanni Lajolo
@@ -6406,7 +6014,6 @@ Gladys West
 Glafcos Clerides
 Glauber Rocha
 Gleb Panfilov
-G. Legros Jaques
 Glen Campbell
 Glen Hansard
 Glen Kamara
@@ -6478,10 +6085,7 @@ Gōtoku Sakai
 Gottfried Böhm
 Gottfried Helnwein
 Graça Machel
-Grace Jones
-Grace Mendoza
 Grace Mugabe
-Grace Park
 Grace Slick
 Grace VanderWaal
 Grace Van Patten
@@ -6499,7 +6103,6 @@ Graham Swift
 Graham Zusi
 Grant Gustin
 Grant Hanley
-Grant Hill
 Grant Holloway
 Grant Imahara
 Grant Shapps
@@ -6530,7 +6133,6 @@ Gregory Corso
 Gregory Hines
 Gregory Itzin
 Gregory Jarvis
-Gregory Rogers
 Greg Rutherford
 Greg Van Avermaet
 Greg Winter
@@ -6625,9 +6227,6 @@ Guy Parmelin
 Guy Scott
 Guzal Sitdikova
 Güzäl Yäxinä
-G. van Grijnen
-G. Vialio
-G. Violis
 G. W. Bailey
 Gwendoline Christie
 Gwendolyn Brooks
@@ -6646,8 +6245,6 @@ Gyula Lóránt
 Habiba Ghribi
 Habib Beye
 Habib Diarra
-Hạ Cẩm Lệ
-Hạ Cẩm Ly
 Hachim Mastour
 Hadia Tajik
 Hadi Choopan
@@ -6673,7 +6270,6 @@ Hakeem Jeffries
 Hal Ashby
 Hal Clement
 Halet Çambel
-Haley Bennett
 Haley Lu Richardson
 Halie Jackson
 Halil Altıntop
@@ -6711,7 +6307,6 @@ Han Kang
 Han Myeong-sook
 Hannah John-Kamen
 Hannah Mancini
-Hannah Murray
 Hannah Szenes
 Hannah Waddingham
 Hanna Öberg
@@ -6796,17 +6391,14 @@ Harry Harlow
 Harry Kroto
 Harry Lloyd
 Harry Melling
-Harry Morgan
 Harry Nilsson
 Harry Partch
-Harry Patterson
 Harry Potter
 Harry Reid
 Harry Shearer
 Harry Shum Jr.
 Harry Souttar
 Harry Turtledove
-Harry Wilson
 Harue Sato
 Haruhisa Hasegawa
 Haruka Kitaguchi
@@ -6840,7 +6432,6 @@ Håvard Nordtveit
 Hawa Abdi
 Haxhi Lleshi
 Hayden Foxe
-Hayden White
 Hayley Atwell
 Hayley Kiyoko
 Hayley Mills
@@ -6857,12 +6448,9 @@ Heath Slater
 Hebe Tien
 Héctor Babenco
 Héctor Bellerín
-Héctor Castro
 Héctor Cúper
 Héctor Elizondo
-Héctor Herrera
 Héctor José Cámpora
-Héctor Moreno
 Héctor Rial
 Héctor Yazalde
 Heidemarie Stefanyshyn-Piper
@@ -6951,7 +6539,6 @@ Henryk Kasperczak
 Henryk Mikolaj Górecki
 Henry Koster
 Henryk Szeryng
-Henry Martín
 Henry Mintzberg Storch
 Henry Paulson
 Henry Rollins
@@ -7084,7 +6671,6 @@ Hisui Haza
 Hitoshi Sogahata
 Hjörtur Hermannsson
 H. L. A. Hart
-H. N. Turteltaub
 Ho Jong-suk
 Hokuto Nakamura
 Holland Roden
@@ -7104,7 +6690,6 @@ Hong Myung-bo
 Hong Yong-jo
 Honoka Hayashi
 Honor Blackman
-Hope Davis
 Hope Lange
 Horace Silver
 Horacio Cartes
@@ -7197,13 +6782,11 @@ Iago Falque
 Iain Armitage
 Iain Duncan Smith
 Iain Glen
-Iain M. Banks
 Ian Bannen
 Ian Bohen
 Ian Callaghan
 Ian Douglas Smith
 Ian Harding
-Ian Hill
 Ian Holloway
 Ianis Hagi
 Ian Kershaw
@@ -7212,8 +6795,6 @@ Ian McDiarmid
 Ian Murdock
 Ian Nepomniachtchi
 Ian Rankin
-Ian Richardson
-Ian Stewart
 Ian Stuart
 Ian Wilmut
 Ian Ziering
@@ -7257,7 +6838,6 @@ Igor Cvitanović
 Igor Dobrovolski
 Igor Dodon
 Igor Girkin
-Igor Ivanov
 Igor Lediakhov
 Igor Lukšić
 Igor Matovič
@@ -7280,15 +6860,10 @@ Ikuo Takahara
 Ila Arun
 Ilaix Moriba
 Ilan Pappé
-Il Balilla
-Il Barone
 İlber Ortaylı
-Il bomber
-Il Corsaro Nero
 Ildefons Lima
 Ildikó Enyedi
 Ileana D'Cruz
-Il Gigante Buono
 Ilham Tohti
 İlhan Mansız
 Ilhan Omar
@@ -7306,8 +6881,6 @@ Illya Zabarnyi
 Ilona Elek
 Ilona Slupianek
 Ilon Wikland
-Il papa vuole
-Il Principino
 Ilse Aichinger
 Ilse Aigner
 Ilse Koch
@@ -7422,8 +6995,6 @@ Isabel Sarli
 Isack Hadjar
 Isadore Singer
 Isaiah Firebrace
-Isaiah Thomas
-Isaiah Washington
 Isaias Afwerki
 Isa Miranda
 Isamu Akasaki
@@ -7542,7 +7113,6 @@ Jack Bruce
 Jack Cardiff
 Jack Charlton
 Jack Colback
-Jack Coleman
 Jack Collison
 Jack Cork
 Jack Curtiss
@@ -7551,13 +7121,11 @@ Jack Doohan
 Jack Dowland
 Jack Dylan Grazer
 Jack Elam
-Jack el decorador
 Jack Falahee
 Jack Gleeson
 Jack Griffo
 Jack Harlow
 Jack Harvey
-Jack Hawkins
 Jack Higgins
 Jack Hisbach
 Jack Huston
@@ -7583,13 +7151,11 @@ Jack Nance
 Jack Nicklaus
 Jack O'Connell
 Jack Quaid
-Jack Reed
 Jack R. Lousma
 Jack Sharp
 Jack Sock
 Jackson Browne
 Jackson Irvine
-Jackson Martínez
 Jack Straw
 Jack Swagger
 Jack Swigert
@@ -7615,9 +7181,7 @@ Jacoby Shaddix
 Jacque Fresco
 Jacqueline Boyer
 Jacqueline Cochran
-Jacqueline Fernandez
 Jacqueline Susann
-Jacqueline Wilson
 Jacques Attali
 Jacques Audiard
 Jacques Becker
@@ -7669,13 +7233,10 @@ Jakaya Mrisho Kikwete
 Jake Abel
 Jake Bugg
 Jake Hager
-Jake Johnson
 Jake LaMotta
 Jake Livermore
 Jake Lloyd
-Jake Roberts
 Jake Short
-Jake Sullivan
 Jake T. Austin
 Jake Wesley Rogers
 Jake Zyrus
@@ -7708,14 +7269,12 @@ James Aston
 James A. Van Allen
 James Avery
 James Badge Dale
-James Black
 James Blish
 James Bond
 James Brolin
 James Chester
 James Clavell
 James Cleverly
-James Collins
 James Colvin
 James Comey
 James Corden
@@ -7724,17 +7283,14 @@ James D'Arcy
 James Dashner
 James Deen
 James Doohan
-James Dunn
 James E. Hansen
 James Ellroy
 James E. Webb
 James Foley
 James Forrest
-James Fox
 James Frain
 James Franklin
 James Galway
-James Graham
 James Gunn
 James Hadley Chase
 James Hilton
@@ -7743,7 +7299,6 @@ James H. Wilkinson
 James Ingram
 James Ivory
 James J. Braddock
-James Jones
 James Justin
 James Karen
 James Lafferty
@@ -7757,7 +7312,6 @@ James Marape
 James Marsters
 James Maslow
 James May
-James M. Brolin
 James McCarthy
 James McClean
 James McDivitt
@@ -7779,8 +7333,6 @@ James R. Schlesinger
 James Sie
 James Talarico
 James Tarkowski
-James Taylor
-James Tiptree Jr.
 James Tolkan
 James Tomkins
 James Trafford
@@ -7789,10 +7341,8 @@ James Van Der Beek
 James Vaughan
 James Wan
 James Ward-Prowse
-James Watson
 James W. Christy
 James Whitmore
-James Wilson
 James Worthy
 Jamie Anderson
 Jamie Bamber
@@ -7816,7 +7366,6 @@ Jan Bednarek
 Jan Brewer
 Jan Bugaj
 Jan de Bont
-Jan du qu
 Ján Ďurica
 Jane Alexander
 Jane Campion
@@ -7896,7 +7445,6 @@ Jan Veselý
 Jan Wouters
 Jared Borgetti
 Jared Fogle
-Jared Harris
 Jared Isaacman
 Jared Polis
 Jarell Quansah
@@ -7911,14 +7459,11 @@ Jasmine Camacho-Quinn
 Jasmine Crockett
 Jasmine Guy
 Jasmine Paolini
-Jasmine Thompson
 Jasmin Moghbeli
 Jason Acuña
-Jason Alexander
 Jason Becker
 Jason Beghe
 Jason Biggs
-Jason Clarke
 Jason David Frank
 Jason Denayer
 Jason Dolley
@@ -7932,7 +7477,6 @@ Jason Mewes
 Jason Patric
 Jason Priestley
 Jason Reitman
-Jason Richardson
 Jason Schwartzman
 Jason Scott Lee
 Jason Terry
@@ -7944,10 +7488,8 @@ Javad Nekounam
 JaVale McGee
 Javed Akhtar
 Javier Aquino
-Javier Cámara
 Javier Cercas
 Javier Clemente
-Javier Fernández
 Javier Garrido
 Javier Manquillo
 Javi García
@@ -7961,7 +7503,6 @@ Jayaprakash Narayan
 Jayaram Jayalalithaa
 Jay Baruchel
 Jay Bothroyd
-Jayden Adams
 Jaye Davidson
 Jay Goppingen
 Jay Hernandez
@@ -7978,8 +7519,6 @@ JB Pritzker
 J. B. Smoove
 JC Gonzalez
 J. C. R. Licklider
-J.D. Robb
-J. Dubufe
 Jean Améry
 Jean Arthur
 Jean Asselborn
@@ -8008,7 +7547,6 @@ Jean-Dominique Bauby
 Jean d'Ormesson
 Jean Dorsage
 Jean Dossage
-Jean du Perry
 Jean Echenoz
 Jeane Kirkpatrick
 Jeanette Biedermann
@@ -8043,7 +7581,6 @@ Jean-Marie Lustiger
 Jean Marsh
 Jean M. Auel
 Jean-Michel Sama Lukonde Kyenge
-Jean M. Untinen-Auel
 Jeanna Friske
 Jeanna Jameson
 Jeanne Balibar
@@ -8056,7 +7593,6 @@ Jean-Noël Barrot
 Jean-Paul Lévesque
 Jean-Paul Rappeneau
 Jean-Paul Vonderburg
-Jean Peters
 Jean-Philippe Mateta
 Jean-Philippe Toussaint
 Jean-Pierre Aumont
@@ -8086,7 +7622,6 @@ Jean Tirole
 Jean Vanier
 Jean-Yves Le Drian
 Jean Ziegler
-Jefe de Jefes
 Jeff Bergman
 Jeff Chandler
 Jeff Conaway
@@ -8114,15 +7649,11 @@ Jeffrey Dean Morgan
 Jeffrey DeMunn
 Jeffrey Donovan
 Jeffrey Epstein
-Jeffrey Hunter
-Jeffrey Jones
 Jeffrey Katzenberg
 Jeffrey Kent Eugenides
 Jeffrey Sachs
 Jeffrey Schlupp
 Jeffrey Tambor
-Jeffrey Williams
-Jeffrey Wright
 Jeff Sessions
 Jeff Starship
 Jeff Wall
@@ -8139,7 +7670,6 @@ Jemima Sumgong
 Jena Malone
 Jendrik Sigwart
 Jenifer Lewis
-Jenna Coleman
 Jenna Haze
 Jenna Nikol
 Jennifer Blake
@@ -8151,14 +7681,11 @@ Jennifer Esposito
 Jennifer Geerlings-Simons
 Jennifer Granholm
 Jennifer Hale
-Jennifer Hawkins
 Jennifer Jason Leigh
 Jennifer Kline
-Jennifer Lee
 Jennifer Lien
 Jennifer Rush
 Jennifer Saunders
-Jennifer Stone
 Jennifer Suhr
 Jennifer Tisdale
 Jennifer Warnes
@@ -8187,9 +7714,6 @@ Jérémie Aliadière
 Jérémie Renier
 Jeremy Allen White
 Jérémy Chardy
-Jeremy Davies
-Jeremy Hansen
-Jeremy Hunt
 Jeremy Irvine
 Jérémy Mathieu
 Jeremy Northam
@@ -8273,7 +7797,6 @@ Jessie Ware
 Jess Wade
 Jessye Norman
 Jessy Matador
-Jesús Castillo
 Jesús de Miguel
 Jesús Fernández Collado
 Jesús Franco
@@ -8286,7 +7809,6 @@ Jeton Kelmendi
 Jetsun Pema
 Jetty Paerl
 Jewel Staite
-J. F. Pavlov
 Jhala Nath Khanal
 Jhené Aiko
 Jhilmar Lora
@@ -8308,8 +7830,6 @@ Jihadi John
 Jill Clayburgh
 Jill Hennessy
 Jill Ireland
-Jill Johnson
-Jill Kelly
 Jill March
 Jill Stein
 Jill St. John
@@ -8372,12 +7892,10 @@ Jiro Miyake
 Jishnu Raghavan
 J.J. Cale
 JJ Redick
-J.-K. Charles
 J. K. Simmons
 J. Lee Thompson
 J. M. Coetzee
 J. Michael Kosterlitz
-J. Mnata
 Joachim Andersen
 Joachim Fest
 Joachim Fest-Herrendoerfer
@@ -8459,32 +7977,23 @@ Jodi Lyn O'Keefe
 Jodi Picoult
 Joe Abercrombie
 Joe Alaskey
-Joe Allen
 Joe Alwyn
 Joe Bonamassa
-Joe Clark
 Joe D'Amato
 Joe Dante
-Joe Davis
 Joe Dempsie
 Joe Don Baker
 Joe Dumars
 Joe Engle
 Joe Flaherty
 Joe Flanigan
-Joe Gomez
 Joe Haldeman
-Joe Hill
 Joe Hisaishi
 Joe Ingles
-Joe Jackson
-Joe Johnson
 Joe Johnston
-Joe Jordan
 Joe Keery
 Joe Kovacs
 Joël Bats
-Joel Campbell
 Joel Chima Fujita
 Joel Courtney
 Joel David Moore
@@ -8494,11 +8003,9 @@ Joe Ledley
 Joel Grey
 Joel Griffiths
 Joel Kinnaman
-Joëlle Du Beausset
 Joël Matip
 Joel McCrea
 Joel Mokyr
-Joel Obi
 Joe Locke
 Joe Lo Truglio
 Joel Pohjanpalo
@@ -8511,7 +8018,6 @@ Joe Manchin
 Joe Montana
 Joe Morton
 Joe Orton
-Joe Perry
 Joe Rodon
 Joe Rosenthal
 Joe Sacco
@@ -8520,7 +8026,6 @@ Joe Scally
 Joe Shuster
 Joe Walsh
 Joe Willock
-Joe Wright
 Joey Coco
 Joey King
 Joey Lauren Adams
@@ -8559,7 +8064,6 @@ John Ashbery
 John Ashcroft
 John Astin
 John Banville
-John Barnes
 John Barrasso
 John Barron
 John Barrowman
@@ -8578,9 +8082,7 @@ John Bowlby
 John Boye
 John Boyega
 John Boyne
-John Bradley
 John Bradshaw Layfield
-John Brooks
 John Brunner
 John Bruton
 John Calcagne
@@ -8589,7 +8091,6 @@ John Carroll Lynch
 John Charles
 John Cheever
 John Cho
-John Clarke
 John Clauser
 John C. McGinley
 John Connally
@@ -8618,7 +8119,6 @@ John Fogerty
 John Forsythe
 John Francis Daley
 John Frankenheimer
-John Freeman
 John Garfield
 John G. Avildsen
 John Gavin
@@ -8626,7 +8126,6 @@ John George Kemeny
 John Glover
 John Gorton
 John Gotti
-John Green
 John G. Thompson
 John Guidetti
 John Havlicek
@@ -8634,10 +8133,8 @@ John Hawkes
 John Heard
 John Hersey
 John Hickenlooper
-John Hill
 John Hillerman
 John Hoeven
-John Holmes
 John Hopfield
 John Horton Conway
 John Houseman
@@ -8651,7 +8148,6 @@ John Langshaw Austin
 John Larroquette
 John Lasseter
 John Layfield
-John Lewis
 John Lithgow
 John Lundvik
 John Lyng
@@ -8666,11 +8162,8 @@ John McEwen
 John McGinn
 John McTiernan
 John Mearsheimer
-John Mensah
 John M. Grunsfeld
 John Michael Jumper
-John Miller
-John Mills
 John M. Martinis
 John Money
 John Morrison
@@ -8709,11 +8202,9 @@ John Paintsil
 John Paul Stevens
 John Peel
 John Perry Barlow
-John Phillips
 John Pilger
 John Polanyi
 John Polkinghorne
-John Powell
 John Prescott
 John Quinn
 John Ratcliffe
@@ -8721,12 +8212,10 @@ John Ratzenberger
 John Richard Hicks
 John Ritter
 John Riverside
-John Romero
 John Ruddy
 John Savage
 John Saxon
 John Scalzi
-John Schneider
 John Seabrook
 John Shepherd-Barron
 John Singleton
@@ -8734,7 +8223,6 @@ John Sivebæk
 John Slattery
 Johnson Aguiyi-Ironsi
 Johnson Toribiong
-John Spencer
 John Stewart Bell
 John Stossel
 John Sturges
@@ -8752,7 +8240,6 @@ John Tuzo Wilson
 John Utaka
 John Vane
 John van Loen
-John van See
 John van 't Schip
 John Vincent Atanasoff
 John Wall
@@ -8763,7 +8250,6 @@ John Wendell
 John Wooden
 John Wyndham
 John Yeboah
-John Young
 John Zorn
 Jo Hyeon-woo
 Jojo Moyes
@@ -8792,9 +8278,6 @@ Jonas Mekas
 Jonas Olsson
 Jonas Valančiūnas
 Jonas Wind
-jonatan leandoer127
-jonatan leandoer96
-Jonathan Bailey
 Jonathan Banks
 Jonathan Brandis
 Jonathan Castro Otto
@@ -8813,7 +8296,6 @@ Jonathan Lethem
 Jonathan Littell
 Jonathan Lovelett
 Jonathan Majors
-Jonathan Mensah
 Jonathan Nolan
 Jonathan Pitroipa
 Jonathan Pryce
@@ -8881,7 +8363,6 @@ Jorge Arias
 Jorge Burruchaga
 Jorge Campos
 Jorge Carlos Fonseca
-Jorge Costa
 Jorge Dely Valdés
 Jorge Eliécer Gaitán Ayala
 Jorge Fucile
@@ -8912,7 +8393,6 @@ José Calderón
 José Callejón
 José Cardozo
 José Chamot
-José Costa
 José de Jesús Corona
 José Donoso
 José Eduardo Agualusa
@@ -8985,11 +8465,9 @@ Joseph Luns
 Joseph M. Acaba
 Joseph Mazzello
 Joseph Michel Martelly
-Joseph Morgan
 Joseph Muscat
 Joseph Needham
 Joseph Ngute
-Joseph Novak
 Joseph Nye
 Joseph Quinn
 Joseph Schooling
@@ -9022,13 +8500,9 @@ Josh Peck
 Josh Ryan Evans
 Josh Sargent
 Josh Shapiro
-Josh Smith
 Joshua Angrist
 Joshua Bassett
-Joshua Bell
 Joshua Cheptegei
-Joshua Kennedy
-Joshua King
 Joshua Logan
 Joshua Nkomo
 Joshua Wong
@@ -9065,10 +8539,7 @@ Jozef Vengloš
 József Antall
 József Bozsik
 J. Presper Eckert
-Jr. Dibbs
 JRD Tata
-J.-R.-G. du Parc
-J.R.G Le Camus
 J. Robert Oppenheimer
 Jrue Holiday
 J. T. Walsh
@@ -9088,7 +8559,6 @@ Juan Carlos Villamayor
 Juan Carlos Wasmosy
 Juan Cena
 Juan Cuadrado
-Juan de la Cosa
 Juande Ramos
 Juan Diego Flórez
 Juan Esnáider
@@ -9144,7 +8614,6 @@ Julia Ann
 Julia Butterfly Hill
 Julia Ducournau
 Julia Efimova
-Julia Fischer
 Julia Garner
 Julia Hall Bowman Robinson
 Julia Jentsch
@@ -9157,7 +8626,6 @@ Juliana Pasha
 Julian Baumgartlinger
 Julian Brandt
 Julian Bream
-Julián Castro
 Julian Draxler
 Juliane Koepcke
 Juliane Köhler
@@ -9166,7 +8634,6 @@ Julian Fellowes
 Julian Fernando Casablancas Christiansen
 Julian Gil
 Julian Glover
-Julian Green
 Julian Holloway
 Julian Lennon
 Julian Nagelsmann
@@ -9181,7 +8648,6 @@ Julian Seymour Schwinger
 Julian Weigl
 Julia Quinn
 Julia Sanina
-Julia Volkova
 Julie Adams
 Julie Benz
 Julie Bishop
@@ -9253,7 +8719,6 @@ Junko Ozawa
 Junko Tabei
 Junot Díaz
 Juno Temple
-Jun Suzuki
 Junya Itō
 Junya Tanaka
 Jupp Derwall
@@ -9297,8 +8762,6 @@ Jusuf Nurkić
 Jutta Leerdam
 Jutta Urpilainen
 Ju Wenjun
-J. Wellington
-J. Wellington Wells
 J. William Fulbright
 Jyoti Amge
 Jyoti Basu
@@ -9382,12 +8845,9 @@ Karel De Gucht
 Karel Gott
 Karel Reisz
 Karel Schwarzenberg
-Karel van Vlaanderen
 Karel Zeman
-Karen Allen
 Karen Armstrong
 Karen Bass
-Karen Black
 Karen Carpenter
 Karen Fukuhara
 Karen Gillan
@@ -9444,7 +8904,6 @@ Karl Ove Knausgård
 Karl Rahner
 Karl Rove
 Karl Toko Ekambi
-Karl van Campen
 Karl von Habsburg
 Karl Wolff
 Karol Dobiaš
@@ -9473,7 +8932,6 @@ Kate Capshaw
 Kate del Castillo
 Kate DiCamillo
 Katee Sackhoff
-Kate Jackson
 Kate Mara
 Kate McKinnon
 Kate Miller-Heidke
@@ -9494,7 +8952,6 @@ Katharine Kent
 Katharine Ross
 Katherine Dunham
 Katherine Helmond
-Katherine Johnson
 Katherine Langford
 Katherine Maher
 Katherine McNamara
@@ -9516,7 +8973,6 @@ Kathryn D. Sullivan
 Kathryn Grayson
 Kathryn Hahn
 Kathryn Joosten
-Kathryn Morris
 Kathryn Newton
 Kathryn P. Hire
 Kathryn Stockett
@@ -9530,7 +8986,6 @@ Katie Bouman
 Katie Douglas
 Katie McGrath
 Katie Moon
-Katie Price
 Katina Paxinou
 Katinka Hosszú
 Kati Wilhelm
@@ -9559,7 +9014,6 @@ Kay Ivey
 Kay Kendall
 Kayla Barron
 Kayla Ewell
-Kayla Harrison
 Kaylee Hottle
 Kaylee McKeown
 Kayleigh McEnany
@@ -9623,7 +9077,6 @@ Keita Suzuki
 Keith Andrews
 Keith Carradine
 Keith David
-Keith E. Hakim
 Keith Ellison
 Keith Emerson
 Keith Ferguson
@@ -9642,7 +9095,6 @@ Kellyanne Conway
 Kelly Ayotte
 Kelly Bishop
 Kelly Brook
-Kelly Holmes
 Kelly Hu
 Kelly Le Brock
 Kelly Loeffler
@@ -9664,7 +9116,6 @@ Kenan Thompson
 Ken Berry
 Ken Block
 Ken Burns
-Kendall Schmidt
 Kendall Waston
 Kendji Girac
 Ken Doherty
@@ -9686,13 +9137,11 @@ Ken Mattingly
 Ken Naganuma
 Kennet Andersson
 Kenneth Anger
-Kenneth Clark
 Kenneth E. Boulding
 Kenneth E. Iverson
 Kenneth Lonergan
 Kenneth Noland
 Kenneth Omeruo
-Kenneth Taylor
 Kenneth Waltz
 Ken Noritake
 Ken Norton
@@ -9740,9 +9189,7 @@ Kevin Clash
 Kevin Conroy
 Kévin Constant
 Kevin Danso
-Kevin Davies
 Kevin Dillon
-Kevin Durand
 Kevin Farrell
 Kevin Feige
 Kevin Gameiro
@@ -9757,12 +9204,9 @@ Kevin McNally
 Kevin Mirallas
 Kevin Nash
 Kevin Nealon
-Kevin Owens
 Kevin Peter Hall
 Kevin Pollak
-Kevin Richardson
 Kevin Roche
-Kevin Rodríguez
 Kevin Schon
 Kevin Sorbo
 Kevin Steen
@@ -9773,7 +9217,6 @@ Kevin Trapp
 Kevin Volland
 Kevin Williamson
 Kevin Wimmer
-Kevin Young
 Kevin Zegers
 Kew Jaliens
 Kgalema Motlanthe
@@ -9786,7 +9229,6 @@ Khalil al-Hayya
 Khaltmaagiin Battulga
 Khamtai Siphandone
 Khandi Alexander
-K. Hardesh
 Khary Payton
 Khatia Buniatishvili
 Khéphren Thuram
@@ -9803,7 +9245,6 @@ Kiara Advani
 Ki Bo-bae
 Kicki Håkansson
 Kid Gangsta
-kidzu lover
 Kieffer Moore
 Kiele Sanchez
 Kieran Culkin
@@ -10018,7 +9459,6 @@ Kozue Ando
 K. P. Sharma Oli
 Kral Arthur
 Krasimir Balakov
-K. R. Dwyer
 Krepin Diatta
 Krešimir Ćosić
 Krishan Kant
@@ -10085,7 +9525,6 @@ Kumar Sanu
 Kumba Ialá
 Kumi Yokoyama
 Kunal Nayyar
-Kung Fu Kenny
 Kuniharu Nakamoto
 Kunihiko Kodaira
 Kunimitsu Sekiguchi
@@ -10101,7 +9540,6 @@ Kurt Koch
 Kurt Masur
 Kurt Meyer
 Kurt Vile
-Kurt von Rachen
 Kurt Westergaard
 Kurtwood Smith
 Kurt Zouma
@@ -10127,25 +9565,12 @@ Kyriakos Papadopoulos
 Kyrsten Sinema
 Kyrylo Budanov
 Kyū Sakamoto
-La Bestia
-La bombita
 Lacey Chabert
 Lacey Duvalle
-La Chica
 Lacina Traoré
-La Déshabilleuse
-L.A. de Witt
 Ladislav Krejčí
-La Doña
-la dueña
-Lady Di
 Lady Louise Mountbatten-Windsor
 Lady Tullo
-La Faraona
-La fiera
-La Galerna del Cantábrico
-La Gaviota
-La Hiena
 Laila Ali
 Laima Vaikule
 Laimdota Straujuma
@@ -10159,7 +9584,6 @@ Lale Andersen
 Lalo Schifrin
 Lalu Prasad Yadav
 Lamar Alexander
-La Maravilla Negra
 LaMarcus Aldridge
 Lambert Wilson
 Lamecha Girma
@@ -10179,12 +9603,6 @@ Lance Stroll
 Landolf Ladig
 Lando Norris
 Landry Nguémo
-L'Angelo Misterioso
-La novia de américa
-La pantera de Gavà
-La pantera de l'Alcúdia
-La Pantera di Goro
-La Pulga
 Lara Gut-Behrami
 Laraine Day
 Lara Stone
@@ -10192,8 +9610,6 @@ Larisa Latynina
 Larisa Oleynik
 Larisa Shepitko
 Larissa Riquelme
-la Rosalía
-La Rossa
 Larry Craig
 Larry Fink
 Larry Fisherman
@@ -10217,7 +9633,6 @@ Lars Riedel
 Lars Saabye Christensen
 Lars Stindl
 Lars Vilks
-La Saeta Rubia
 Lasha Bekauri
 Lashana Lynch
 Lasha Shavdatuashvili
@@ -10238,12 +9653,10 @@ László Nemes
 László Rajk
 László Szabó
 László Tőkés
-la Tigre di Cremona
 La Toya Jackson
 Laura Alonso Padín
 Laura Antonelli
 Laura Asadauskaitė
-Laura Bailey
 Laura Benanti
 Laura Dahlmeier
 Laura Esquivel
@@ -10257,7 +9670,6 @@ Laura Haddock
 Laura Harrier
 Laura Harring
 Laura Ingraham
-Laura Kelly
 Laura Loomer
 Laura Mancinelli
 Laura Marano
@@ -10282,12 +9694,10 @@ Lauren Boebert
 Laurence Harvey
 Laurence J. Peter
 Lauren Cohan
-Lauren Davis
 Laurene Powell Jobs
 Lauren German
 Lauren Hutton
 Lauren Jauregui
-Lauren Kelly
 Lauren Ridloff
 Laurent Cantet
 Laurent Ciman
@@ -10323,7 +9733,6 @@ Lazar Marković
 Lazaros Christodoulopoulos
 La Zarra
 Lazarus Chakwera
-L. Boogie
 Leaf Rafael Phoenix
 Leah Goldberg
 Leah Remini
@@ -10341,8 +9750,6 @@ Leandro Trossard
 Lea Schüller
 Léa Seydoux
 Lea Thompson
-Le boulanger d'Abidjan
-Le Castor
 Lê Công Vinh
 Ledian Memushaj
 Le Duan
@@ -10402,8 +9809,6 @@ Lee Young-ae
 Lee Young-pyo
 Lee Zeldin
 Left Eye
-le géant du nord
-Le Grand
 Lei Feng
 Leigh-Allyn Baker
 Leigh Bardugo
@@ -10424,8 +9829,6 @@ Leinier Domínguez
 Lei Tingjie
 Lele Pons
 Lella Lombardi
-Le Lutin d'Ardooie
-Le mime Marceau
 Lê Minh Hưng
 Lemony Snicket
 Lena Belkina
@@ -10451,9 +9854,7 @@ Leny Yoro
 Leo Arne
 Leo Beenhakker
 Leo Buscaglia
-Léo Dubois
 Léo Ferré
-Leo Howard
 Leonard Adleman
 Leonard Kleinrock
 Leonardo Bittencourt
@@ -10471,7 +9872,6 @@ Leonel Sánchez
 León Febres-Cordero
 Leon Festinger
 Leon Goretzka
-Leo Nichols
 Leonid Kadeniuk
 Leonid Kizim
 Leonid Kogan
@@ -10507,11 +9907,9 @@ Lesley Roy
 Leslie Bibb
 Leslie Caron
 Leslie Chow
-Leslie Jordan
 Leslie Lamport
 Leslie Manigat
 Leslie Mann
-Leslie Phillips
 Leslie Uggams
 Lester Young
 Leszek Balcerowicz
@@ -10525,35 +9923,25 @@ Lev Artsimovich
 Lev Dyomin
 Leven Rambin
 Lev Gumilev
-Le Vieux Suiveur
 Levi Leipheimer
 Levin Öztunalı
 Levon Helm
 Levon Ter-Petrosyan
 Lev Pontryagin
 Lew Ayres
-Lewis Baker
-Lewis Cook
 Lewis Dunk
-Lewis Ferguson
 Lewis Gilbert
 Lewis Holtby
 Lewis Pullman
-Le Woody de Mama
 Lex Barker
 Leylah Fernandez
 Leyla Mammadbeyova
 Leyla Zana
-L'home de marbre
-L'home llagosta
 Liam Aiken
 Lia Manoliu
 Liam Brady
-Liam Cooper
 Liam Cosgrave
-Liam Cunningham
 Liam Delap
-Liam Fox
 Liamine Zéroual
 Liam Lawson
 Liam McIntyre
@@ -10579,7 +9967,6 @@ Li Keqiang
 Lila Kedrova
 Lila Tretikov
 Lil Bow Wow
-Lil' Chico
 Liliana Cavani
 Liliane Bettencourt
 Lilia Podkopayeva
@@ -10593,10 +9980,8 @@ Lilli Palmer
 Lil Peep
 Lil Pump
 Lil Yachty
-Lily Cole
 Lily Deslys
 Lily Gladstone
-Lily James
 Lily Rabe
 Lily-Rose Depp
 Lily Seslys
@@ -10609,17 +9994,12 @@ Linda Blair
 Linda Brava
 Linda Cardellini
 Linda Darnell
-Linda Evans
 Linda Fiorentino
-Linda Gray
-Linda Hunt
 Linda Kozlowski
 Linda Lampenius
 Linda Lingle
-Linda Martin
 Linda McMahon
 Linda Nosková
-Linda Perry
 Linda Quilt
 Linda Ronstadt
 Linda Sembrant
@@ -10630,9 +10010,7 @@ Lindsay Duncan
 Lindsay Hoyle
 Lindsay Wagner
 Lindsey Buckingham
-Lindsey Graham
 Lindsey Heaps
-Lindsey Morgan
 Lindsey Stirling
 Linet Masai
 Linford Christie
@@ -10654,7 +10032,6 @@ Lisa Leslie
 Lisa Lopes
 Lisa Murkowski
 Lisandro Martínez
-Lisa Nowak
 Lisa Randall
 Lisa Ray
 Lisa Raymond
@@ -10700,7 +10077,6 @@ Lluís Llach
 Lluís Martínez i Sistach
 Lobo Carrasco
 Logan Browning
-Logan Henderson
 Logan Marshall-Green
 Logan Sargeant
 Logan Swanson
@@ -10806,8 +10182,6 @@ Lovre Kalinić
 Lovro Majer
 Low Down
 L. Sprague de Camp
-Lt. Jonathan Daly
-Lt. Scott Morgan
 Ľubomír Luhový
 Ľubomír Moravčík
 Lubomír Štrougal
@@ -10823,24 +10197,20 @@ Lucas Alario
 Lucas Beraldo
 Lucas Bergvall
 Lucas Biglia
-Lucas Black
 Lucas Cruikshank
 Lucas Digne
 Lucas Hedges
-Lucas Hernandez
 Lucas Martínez Quarta
 Lucas Mendes
 Lucas Moura
 Lucas Ocampos
 Lucas Paquetá
 Lucas Parkes
-Lucas Pérez
 Lucas Piazon
 Lucas Pouille
 Lucas Radebe
 Lucas Rijneveld
 Lucas Severino
-Lucas Silva
 Lucas Till
 Lucas Torreira
 Lucas Vázquez
@@ -10905,18 +10275,14 @@ Luís Cabral
 Luis Caffarelli
 Luis Carrero Blanco
 Luis Cernuda
-Luis Chávez
 Luis Cubilla
 Luis de la Fuente
 Luis del Sol
 Luis Echeverría
 Luis Enrique
-Luis Fernandez
 Luis Galván
-Luis García
 Luis García Berlanga
 Luis García Meza Tejada
-Luis Gómez
 Luis Guillermo Solís
 Luís Hernández Gálvez
 Luis Herrera Campins
@@ -10955,13 +10321,9 @@ Luka Sučić
 Łukasz Teodorczyk
 Luka Vušković
 Luke Benward
-Luke Black
 Luke Bracey
-Luke Evans
 Luke Grimes
 Luke Macfarlane
-Luke Mitchell
-Luke Perry
 Luke Wilkshire
 Lương Cường
 Lupe Fiasco
@@ -10970,17 +10332,14 @@ Lusiana Lopilato
 Lusine Zakaryan
 Luther Vandross
 Lutsharel Geertruida
-Luuk de Jong
 Luvsannamsrain Oyun-Erdene
 Luz Long
-Lydia Davis
 Lydia Litvyak
 Lydio Sincrazi
 Lykke Li
 Lyle Foster
 Lyle Monroe
 Lyman Spitzer
-Lymen R. Lyon
 Lynda Carter
 Lyndsy Fonseca
 Lynn Anderson
@@ -11005,9 +10364,7 @@ Mac DeMarco
 Maceo Parker
 Machiko Kyō
 Maciej Rybus
-Mackenzie Davis
 Mackenzie Foy
-MacKenzie Scott
 Macy Gray
 Madalyn Murray O'Hair
 Madame Villeret
@@ -11019,7 +10376,6 @@ Madeleine Carroll
 Madeleine L'Engle
 Madeline Carroll
 Madeline Kahn
-Madeline Miller
 Madeline Zima
 Madelyn Cline
 Madhavi Kutty
@@ -11149,7 +10505,6 @@ Mamoru Oshii
 Mamo Wolde
 Mamta Kulkarni
 Mamuka Bakhtadze
-Mam' Winnie
 Manabu Saito
 Mana Iwabuchi
 Manal al-Sharif
@@ -11293,10 +10648,8 @@ Marco Motta
 Marco Odermatt
 Marco Parolo
 Marco Pašalić
-Marco Rose
 Marcos Acuña
 Marcos Alonso Mendoza
-Marco Silva
 Marco Simone
 Marcos Llorente
 Marcos Lopes
@@ -11322,7 +10675,6 @@ Marcus Ericsson
 Marcus Hahnemann
 Marcus Hellner
 Marcus Holmgren Pedersen
-Marcus Miller
 Marcus Paus
 Marcus Rohdén
 Marcus Smart
@@ -11351,7 +10703,6 @@ Margaret Chan
 Margaret Cho
 Margaret Drabble
 Margaret Geller
-Margaret Hamilton
 Margarethe von Trotta
 Margaret Keane
 Margaret Leighton
@@ -11429,7 +10780,6 @@ Mariano Rumor
 Marians Pahars
 Maria Ozawa
 María Pedraza
-María Pérez
 Maria Prymachenko
 Maria Reiche
 Maria Ressa
@@ -11444,7 +10794,6 @@ Maribel Verdú
 Marie Avgeropoulos
 Marie-Christine Barrault
 Marie Colvin
-Marie Dubois
 Marie-France Pisier
 Marie Fredriksson
 Marie Gillain
@@ -11459,7 +10808,6 @@ Marie-Louise Coleiro Preca
 Marie-Louise von Franz
 Mariel Zagunis
 Marie Myriam
-Marie NDiaye
 Marien Ngouabi
 Marie Tharp
 Marie Trintignant
@@ -11528,7 +10876,6 @@ Mário Rui
 Mario Scelba
 Mario Soldati
 Mario Stanić
-Mario Suárez
 Mario Van Peebles
 Mário Zagallo
 Marisa Berenson
@@ -11559,7 +10906,6 @@ Marjorie Estiano
 Marjorie Jackson-Nelson
 Marjorie Taylor Greene
 Mark Addy
-Mark Allen
 Mark A. Milley
 Mark Bernes
 Mark Blundell
@@ -11573,13 +10919,10 @@ Markéta Irglová
 Markéta Vondroušová
 Mark Eyskens
 Mark Felt
-Mark Fisher
 Mark Flekken
 Mark Gatiss
 Mark Harvey
-Mark Henry
 Mark Iuliano
-Mark Kelly
 Mark Lanegan
 Mark Margolis
 Mark McKenzie
@@ -11601,7 +10944,6 @@ Mark Paston
 Mark-Paul Gosselaar
 Mark Pellegrino
 Mark Philippoussis
-Mark Phillips
 Mark Ronson
 Mark Rydell
 Mark Rylance
@@ -11618,7 +10960,6 @@ Markus Winkelhock
 Markus Zusak
 Mark Warner
 Markwayne Mullin
-Mark Williams
 Mark Woodforde
 Marla Maples
 Marlene Dumas
@@ -11663,9 +11004,6 @@ Martin Braithwaite
 Martin Brest
 Martin Brodeur
 Martin Brundle
-Martin Campbell
-Martin Collins
-Martin Cooper
 Martin Dahlin
 Martin Donovan
 Martin Dúbravka
@@ -11692,14 +11030,12 @@ Martín Montoya
 Martin Olsson
 Martin O'Malley
 Martin Parr
-Martin Peters
 Martin Rees
 Martin Reim
 Martin Ritt
 Martin Schmitt
 Martin Seligman
 Martin Short
-Martín Silva
 Martin Starr
 Martín Vizcarra
 Martin Walser
@@ -11738,7 +11074,6 @@ Mary Ellen Weber
 Mary Fallin
 Mary Higgins Clark
 Mary Hopkin
-Mary Jackson
 Maryja Kaleśnikava
 Mary Joe Fernández
 Mary Kay Place
@@ -11748,13 +11083,11 @@ Mary L. Cleave
 Mary Lou McDonald
 Mary Lou Retton
 Mary Lou Williams
-Mary Martin
 Mary McCarthy
 Mary Midgley
 Mary Morrissey
 Maryna Bekh-Romanchuk
 Maryna Viazovska
-Mary Novak
 Mary Oliver
 Mary Peltola
 Mary Quant
@@ -11882,12 +11215,10 @@ Matthew Amoah
 Matthew Bingley
 Matthew Booth
 Matthew Daddario
-Matthew Davis
 Matthew Dellavedova
 Matthew Etherington
 Matthew Goode
 Matthew Gray Gubler
-Matthew Lewis
 Matthew Lillard
 Matthew Macfadyen
 Matthew McGrory
@@ -11896,7 +11227,6 @@ Matthew Modine
 Matthew Rhys
 Matthew Shepard
 Matthew Spiranovic
-Matthew Taylor
 Matthew Vaughn
 Matthias Ettrich
 Matthias Ginter
@@ -11992,9 +11322,7 @@ Maxine Waters
 Maxi Pereira
 Maxi Rodriguez
 Max Kruse
-Max Martin
 Max Messer
-Max Meyer
 Max Minghella
 Max Morlock
 Max Mosley
@@ -12027,22 +11355,15 @@ Mayumi Kaji
 Mayumi Omatsu
 Mayu Sasaki
 Mazie Hirono
-Mazinho Jr.
 Mazinho Oliveira
 Mbark Boussoufa
 Mbaye Niang
-MC Bones
 McCoy Tyner
-M. C. Curly
-MC CWest
-MC Dharius
 McDonald Mariga
 MC Eiht
-MC Face
 M.C. Gainey
 McKayla Maroney
 Mckenna Grace
-MC New York
 Meagan Good
 Meaghan Jette Martin
 Meat Loaf Aday
@@ -12058,7 +11379,6 @@ Megan Follows
 Megan Lindholm
 Megan McArthur
 Megan Mullally
-Megan Young
 Megawati Soekarnoputri
 Meg Cabot
 Meggin Cabot
@@ -12079,7 +11399,6 @@ Mehdi Bazargan
 Mehdi Karroubi
 Mehdi Mahdavikia
 Mehdi Taremi
-Mehmet Ali Sel.
 Mehmet Okur
 Mehmet Öz
 Mehmet Shehu
@@ -12093,7 +11412,6 @@ Mekhi Phifer
 Melaine Walker
 Melanie Leupolz
 Melanie Lynskey
-Melanie Martinez
 Melanie Oudin
 Mélanie Thierry
 Melanie Thornton
@@ -12117,7 +11435,6 @@ Melissa McBride
 Melissa Rauch
 Melissa Roxburgh
 Melissa Sue Anderson
-Melissa Vargas
 Meliton Kantaria
 Melody Gardot
 Melody Thornton
@@ -12172,7 +11489,6 @@ Mia Sara
 Michaela Coel
 Michaela Conlin
 Michael Amir Murillo
-Michael Anderson
 Michael Angarano
 Michael Ansara
 Michael Apted
@@ -12190,7 +11506,6 @@ Michael Connelly
 Michael Cretu
 Michael Cudlitz
 Michaël Cuisance
-Michael Cunningham
 Michael Dean Woodford
 Michael Dell
 Michael Dorn
@@ -12209,13 +11524,11 @@ Michael Freedman
 Michael Giacchino
 Michael Gove
 Michael Graves
-Michael Green
 Michael Gregoritsch
 Michaël Guigou
 Michael Halliday
 Michael Heseltine
 Michael Houghton
-Michael Howard
 Michael Ignatieff
 Michael Imperioli
 Michael Ironside
@@ -12227,7 +11540,6 @@ Michael Kamen
 Michael Keane
 Michael Keaton Douglas
 Michael Keith
-Michael Kelly
 Michael Kiske
 Michael Kors
 Michael Kremer
@@ -12236,7 +11548,6 @@ Michael Landon
 Michael Landonn
 Michael Lang
 Michael Levitt
-Michael Lewis
 Michael Lonsdale
 Michael López-Alegría
 Michael Lucas
@@ -12249,7 +11560,6 @@ Michael McKean
 Michael Michai Kitbunchu
 Michael Mohr
 Michael Moorcock
-Michael Müller
 Michael Nesmith
 Michael Nyman
 Michael Nyqvist
@@ -12264,8 +11574,6 @@ Michael Parenti
 Michael Parks
 Michael Peña
 Michael Pitt
-Michael Porter
-Michael Powell
 Michael Randrianirina
 Michael Rapaport
 Michael Redd
@@ -12283,7 +11591,6 @@ Michael S. Hart
 Michael Shepherd
 Michael Shermer
 Michael Somare
-Michael Stevens
 Michael Stuhlbarg
 Michael Trevino
 Michael Umaña
@@ -12330,7 +11637,6 @@ Michel Hidalgo
 Micheline Presle
 Michel Kafando
 Michelle Akers
-Michelle Carter
 Michelle Creber
 Michelle Dockery
 Michelle Fairley
@@ -12340,12 +11646,10 @@ Michelle Hunziker
 Michel Leiris
 Michelle Jenneke
 Michelle Keegan
-Michelle Khan
 Michelle Kwan
 Michelle Lujan Grisham
 Michelle McCool
 Michelle O'Neill
-Michelle Phillips
 Michel Lonsdale
 Michel Mayor
 Michel Micombero
@@ -12395,7 +11699,6 @@ Miguel Bosé
 Miguel de Icaza
 Miguel Delibes
 Miguel Ferrer
-Miguel Hernández
 Miguel Herrán
 Miguel Layún
 Miguel Lopes
@@ -12513,7 +11816,6 @@ Miles Teller
 Mile Svilar
 Mili Avital
 Milica Mandić
-Milionário criador de programas
 Milka Planinc
 Milkha Singh
 Millie Hughes-Fulford
@@ -12565,7 +11867,6 @@ Miralem Sulejmani
 Mira Marković
 Mira Murati
 Mira Nair
-Miranda Hart
 Miranda July
 Miranda Otto
 Mircea Cărtărescu
@@ -12730,8 +12031,6 @@ Mónica Puig
 Monika Kuszyńska
 Monika Linkytė
 Monika Liu
-Monique Alexander
-Monique Coleman
 Monique Wittig
 Monkhaen Kaenkoon
 Monsieur Dakar
@@ -12746,10 +12045,8 @@ Morena Baccarin
 Moreno Torricelli
 Morfydd Clark
 Morgan Fairchild
-Morgan Freeman's son
 Morgan Gibbs-White
 Morgan Ives
-Morgan Rogers
 Morgan Schneiderlin
 Morihiro Hosokawa
 Moritz Leitner
@@ -12786,29 +12083,13 @@ Moussa Diaby
 Moussa Faki
 Moussa Niakhaté
 Moussa Sissoko
-Moussa Sow
-Moussa Traoré
 Moussa Wagué
 Moya Brennan
 Mozart Timadeas
 Mpule Kwelagobe
-Mr. America
-Mr. Doublefaced
-Mr. Excitement
-Mr. Hahn
-Mr. Heck
 Mrinal Sen
-M. Ritvala
 Mr Lordi
-Mr. Morale
-Mr. Rogers
-Mr. Spectator
-Mr. Steal Yo Girl
-Mr. Turkey
 Mrunal Thakur
-Mr. Worldwide
-Ms. Charlotte
-Ms. Lauryn Hill
 M. S. Subbulakshmi
 M. Stanley Whittingham
 Mstislav Keldysh
@@ -12890,8 +12171,6 @@ Mykola Shaparenko
 Mylène Demongeot
 Myles Kennedy
 Myles Lewis-Skelly
-Myles na gCopaleen
-Myles na Gopaleen
 Myriam Spiteri Debono
 Myrna Loy
 Myroslav Skoryk
@@ -12994,7 +12273,6 @@ Naoko Yamazaki
 Naomichi Ueda
 Naomi Kawase
 Naomi Novik
-Naomi Scott
 Naomi Wolf
 Nao Shikata
 Naoshi Nakamura
@@ -13027,7 +12305,6 @@ Natalia Gherman
 Natalia Ginzburg
 Natalia Gordienko
 Natalia Ishchenko
-Natália Kelly
 Natalia Lafourcade
 Natalia Lavrova
 Natalia Makarova
@@ -13036,13 +12313,11 @@ Natalia Pogonina
 Natalia Tena
 Natalia Vodianova
 Natalie Alyn Lind
-Natalie Cole
 Natalie Coughlin
 Natalie Dormer
 Natalie Geisenberger
 Natalie Glebova
 Natalie Horler
-Natalie Martinez
 Nataliya Dobrynska
 Natalya Antyukh
 Natalya Estemirova
@@ -13072,16 +12347,12 @@ Nathalie Emmanuel
 Nathalie Tauziat
 Nathan Adrian
 Nathanael West
-Nathan Burns
-Nathan Chen
 Nathan Delfouneso
 Nathan Dyer
-Nathaniel Brown
 Nathaniel Chalobah
 Nathaniel Clyne
 Nathan Kress
 Nathan Ngoy
-Nathan Patterson
 Nathan Redmond
 Nathan Rosen
 Nathan Trent
@@ -13128,7 +12399,6 @@ Neerja Bhanot
 Neetu Singh
 Negasso Gidada
 Neha Dhupia
-Neha Sharma
 Neil Abercrombie
 Neil El Aynaoui
 Neil Etheridge
@@ -13182,7 +12452,6 @@ Netumbo Nandi-Ndaitwah
 Nevena Božović
 Neville Marriner
 Nexhmije Hoxha
-N'Garta Tombalbaye
 Ngozi Okonjo-Iweala
 Nguyễn Công Phượng
 Nguyễn Phú Trọng
@@ -13254,7 +12523,6 @@ Nicolas Batum
 Nicolás de la Cruz
 Nicolás Gaitán
 Nicolás Gómez Dávila
-Nicolás González
 Nicolás González Iglesias
 Nicolas Grunitzky
 Nicolás Guillén
@@ -13271,10 +12539,8 @@ Nicolás Tagliafico
 Nicola Sturgeon
 Nicolas Winding Refn
 Nicola Zalewski
-Nicole Anderson
 Nicole Faria
 Nicole Fontaine
-Nicole Garcia
 Nicole Hosp
 Nicole Krauss
 Nicole Stott
@@ -13361,7 +12627,6 @@ Niloofar Rahmani
 Nils-Aslak Valkeapää
 Nils Liedholm
 Nilson Angulo
-Nils O. Sonderlund
 Nils Petersen
 Nils Sjöberg
 Nimr al-Nimr
@@ -13403,9 +12668,7 @@ Noah Baumbach
 Noah Centineo
 Noah Cyrus
 Noah Emmerich
-Noah Gordon
 Noah Jupe
-Noah Okafor
 Noah Sadiki
 Noah Schnapp
 Noah Wyle
@@ -13480,7 +12743,6 @@ Norman Whiteside
 Norman Wisdom
 Norm Macdonald
 Northrop Frye
-Notorious R.B.G.
 Noureddine Morceli
 Noureddine Naybet
 Nour Eriqa
@@ -13509,7 +12771,6 @@ Nyck de Vries
 Nyomi Banxxx
 Obafemi Awolowo
 Obdulio Varela
-O Bruxo
 Octavia E. Butler
 Octavia Spencer
 Oded Fehr
@@ -13523,8 +12784,6 @@ Odise Roshi
 Ödön von Horváth
 Odsonne Édouard
 Odvar Nordli
-O Fabuloso
-''O fenômeno''
 Ogden Nash
 Ogdred Weary
 Ogenyi Onazi
@@ -13554,14 +12813,12 @@ Oleg Antonov
 Oleg Deripaska
 Oleg Gordievsky
 Oleg Grigoryevich Makarov
-Oleg Ivanov
 Oleg Kononenko
 Oleg Kotov
 Oleg Menshikov
 Oleg Novitskiy
 Oleg Pashinin
 Oleg Penkovsky
-Oleg Popov
 Oleg Romantsev
 Oleg Shatov
 Oleg Tabakov
@@ -13611,16 +12868,13 @@ Oliver Bearman
 Oliver Bozanic
 Oliver Burke
 Oliver Glasner
-Oliver Hart
 Oliver Hirschbiegel
 Oliver Hudson
 Oliver Platt
-Oliver Reed
 Oliver Sacks
 Oliver Skipp
 Oliver Sykes
 Oliver Tambo
-Óliver Torres
 Oliver Tree
 Olivia Colman
 Olivia Cooke
@@ -13628,9 +12882,7 @@ Olivia Culpo
 Olivia Dean
 Olivia Holt
 Olivia Hussey
-Olivia Olson
 Olivia Thirlby
-Olivia Williams
 Olivier Assayas
 Olivier Boumal
 Olivier Dacourt
@@ -13644,7 +12896,6 @@ Olta Boka
 Olympia Dukakis
 Olympia Snowe
 Olzhas Bektenov
-O Mágico
 Omar Alderete
 Omar Bravo
 Omar Dokka
@@ -13668,7 +12919,6 @@ Ong Teng Cheong
 Onuphre Hirondelle
 Oona Castilla Chaplin
 Oona O'Neill
-O Pelé branco
 Oqil Oqilov
 Orathai Dabkham
 Orbelín Pineda
@@ -13752,15 +13002,12 @@ Ovadia Joseph
 Ove Kindvall
 Owain Yeoman
 Owen Arthur
-Owen Hart
 Owen K. Garriott
-Owen West
 Owusu Benson
 Ozan Kabak
 Ozan Tufan
 Özgür Özel
 Özlem Türeci
-O. Z. Livaneli
 Paavo Haavikko
 Pablo Alborán
 Pablo Armero
@@ -13873,7 +13120,6 @@ Pat Boone
 Pat Buchanan
 Pat Carroll
 Pat Cox
-Pater Anastase Prudhomme S.J.
 Pat Fraley
 Pathé Ciss
 Pat Hingle
@@ -13909,17 +13155,14 @@ Patrick Friesacher
 Patrick Fugit
 Patrick Helmes
 Patrick Herrmann
-Patrick Howard
 Patrick J. Adams
 Patrick Leahy
 Patrick Mac Conaire
 Patrick Macnee
 Patrick Mboma
 Patrick Modiano
-Patrick Müller
 Patrick O'Brian
 Patrick Pentz
-Patrick Roberts
 Patrick Rothfuss
 Patrick Stump
 Patrick Tambay
@@ -13927,8 +13170,6 @@ Patrick Troughton
 Patrick van Aanholt
 Patrick Vaughn Stump
 Patrick Warburton
-Patrick Williams
-Patrick Wilson
 Patrick Wimmer
 Patrik Andersson
 Patrik Berger
@@ -13955,9 +13196,7 @@ Pau Cubarsí
 Paula Badosa
 Paul Adelstein
 Paul Aguilar
-Paula Hawkins
 Paula Ivan
-Paul Alexander
 Paula-Mae Weekes
 Paula Pareto
 Paula Patton
@@ -13977,13 +13216,10 @@ Paul Bowles
 Paul Bremer
 Paul Cardan
 Paul Dano
-Paul Davies
 Paul Desmond
 Paul Di'Anno
 Paul Dooley
 Paul Dummett
-Paul E. Dangerously
-Paul E. Heyman
 Paul Ekman
 Paul Elvstrøm
 Pauley Perrette
@@ -13991,7 +13227,6 @@ Paul French
 Paul F. Tompkins
 Paul George
 Paul Gilbert
-Paul Gray
 Paul Greengrass
 Paul Grice
 Paul Guilfoyle
@@ -14001,14 +13236,12 @@ Paul Henreid
 Paul-Henri Sandaogo Damiba
 Paul Heyman
 Paul Hollander
-Paul Hunter
 Paulina Chávez
 Paulina Porizkova
 Paulina Vega
 Pauline Collins
 Pauline Kael
 Pauline Réage
-Paul Johnson
 Paul J. Weitz
 Paul Kane
 Paul Kantner
@@ -14060,12 +13293,10 @@ Paul Virilio
 Paul Volcker
 Paul Walter Hauser
 Paul Wanner
-Paul Watson
 Paul Watzlawick
 Paul Winchell
 Paul Winfield
 Paul W. S. Anderson
-Paul Young
 Pau Torres
 Pavel Badea
 Pavel Batitsky
@@ -14092,12 +13323,10 @@ Paweł Brożek
 Paweł Fajdek
 Paweł Pawlikowski
 Paz de la Huerta
-P. B. Yuill
 P. D. James
 Pearl Bailey
 Pedro Alonso
 Pedro Armendáriz
-Pedro Castillo
 Pedro Cea
 Pedro Delgado
 Pedro Diniz
@@ -14125,7 +13354,6 @@ Pegasus Kid
 Peggy Fleming
 Peggy Lipton
 Peggy Whitson
-Peito de Aço
 Peja Stojaković
 Pekka Haavisto
 Pekka Peitsi
@@ -14184,13 +13412,11 @@ Peter Bonetti
 Peter Bosz
 Peter Boyle
 Peter Brook
-Peter Brown
 Peter Buck
 Peter Capaldi
 Peter Carey
 Peter C. Doherty
 Peter Cetera
-Peter Cook
 Peter Cosgrove
 Peter Coyote
 Peter Cullen
@@ -14209,7 +13435,6 @@ Peter Forsberg
 Peter Frampton
 Peter Gade
 Peter Gallagher
-Peter Green
 Peter Greene
 Péter Gulácsi
 Peter Hammill
@@ -14231,9 +13456,7 @@ Peter Maxwell Davies
 Peter Mayhew
 Peter M. Christian
 Péter Medgyessy
-Peter Mensah
 Peter Morelli
-Peter M.Tosh
 Peter Mutharika
 Péter Nádas
 Peter New
@@ -14244,7 +13467,6 @@ Peter Odemwingie
 Peter O'Neill
 Peter Pekarík
 Peter Pellegrini
-Peter Phillips
 Peter Prevc
 Peter Sarsgaard
 Peter Scholze
@@ -14284,7 +13506,6 @@ Petter Hansson
 Petteri Orpo
 Petter Northug Jr.
 Peyton List
-Peyton Reed
 P. F. Strawson
 Phai Phongsathon
 Phạm Minh Chính
@@ -14296,7 +13517,6 @@ Phil Anselmo
 Phil Bardsley
 Phil Beldone
 Philboyd Sludge
-Phil Campbell
 Philémon Yang
 Phil Hartman
 Philibert Tsiranana
@@ -14336,15 +13556,12 @@ Philip Reeve
 Philip Selway
 Philip W. Anderson
 Phil Ivey
-Phil Jackson
-Phil Knight
 Phil LaMarr
 Phillip Hughes
 Phillipp Mwene
 Phillip Sharp
 Phill Lewis
 Phil McGraw
-Phil Murphy
 Phil Neal
 Phil Neville
 Phil Ochs
@@ -14381,8 +13598,6 @@ Pierre Buyoya
 Pierre Carlet
 Pïerre Chaulieu
 Pierre Deligne
-Pierre de Ruynes
-Pierre de Ruysnes
 Pierre Dolabella
 Pierre Gamarra
 Pierre Gasly
@@ -14410,7 +13625,6 @@ Pierre Webó
 Pierre Werner
 Piers Morgan
 Piers Sellers
-Piet de Jong
 Pieter Huistra
 Piet Hein
 Piet Keizer
@@ -14443,7 +13657,6 @@ Pita Taufatofua
 P. J. O'Rourke
 P. K. Koshevoĭ
 Plamen Oresharski
-Plick et Plock
 Poli Genova
 Polina Osipenko
 Polina Zherebtsova
@@ -14467,10 +13680,7 @@ Portia Doubleday
 Posh Spice
 Poul Hartling
 Poul Schlüter
-Poum et Zette
-pour Fabienne Claire Nothomb
 Powers Boothe
-P. Q. Gump
 Prabhu Deva
 Prachi Desai
 Prakash Raj
@@ -14492,7 +13702,6 @@ Primož Gliha
 Primož Kozmus
 Prince Carter
 Prince Devitt
-Príncep de Mónaco
 Príncep Etíop
 Prince Tagoe
 Priscah Jeptoo
@@ -14502,13 +13711,11 @@ Prithviraj Kapoor
 Prithvirajsing Roopun
 Priti Patel
 Priyanka Vadra
-Prof. Dr. B.J.O. Zomerplaag
 Prokopis Pavlopoulos
 Prunella Scales
 Prvoslav Vujcic
 Przemysław Frankowski
 Przemysław Tytoń
-P'tit Lulu
 P. T. Usha
 Puffy Combs
 Puma Swede
@@ -14520,7 +13727,6 @@ Pushpa Kamal Dahal
 Puskás Öcsi
 Pyotr Bolotnikov
 Qandeel Baloch
-Qardaş nömrə iki
 Qasem Soleimani
 Qian Xuesen
 Qian Zhongshu
@@ -14557,12 +13763,9 @@ Rachel de Queiroz
 Rachel Griffiths
 Rachelle Lefevre
 Rachel Maddow
-Rachel Nichols
 Rachel Platten
 Rachel Reeves
-Rachel Roberts
 Rachel Sennott
-Rachel Ward
 Rachel Zegler
 Rachida Dati
 Rachid Taha
@@ -14641,7 +13844,6 @@ Rajesh Khanna
 Rajko Mitić
 Rajkumar Hirani
 Rajnath Singh
-Raj Reddy
 Rakesh Roshan
 Rakesh Sharma
 Rakhee Gulzar
@@ -14717,14 +13919,12 @@ Raoni Metuktire
 Raoul Bellanova
 Raoul Bova
 Raoul Duke
-Raoul Ruiz
 Raphael Gualazzi
 Raphaël Guerreiro
 Raphael Lemkin
 Raphael Warnock
 Raphaël Wicky
 R. A. Salvatore
-Rasca cazuelas
 Rashad al-Alimi
 Rashami Desai
 Rashard Lewis
@@ -14744,12 +13944,9 @@ Raúl Amarilla
 Raúl Asencio
 Raúl Bravo
 Raúl de Tomás
-Raúl García
-Raúl Jiménez
 Raul Julia
 Raul Khadjimba
 Raúl Ruidíaz
-Raúl Ruiz
 Raúl Tamudo
 Raveena Tandon
 Ravi Kumar Dahiya
@@ -14764,10 +13961,8 @@ Ray Dolby
 Ray Fisher
 Ray Harryhausen
 Ray Kroc
-Raymond Bell
 Raymond Burr
 Raymond Cattell
-Raymond Cruz
 Raymond Doom
 Raymond Goethals
 Raymond Leo Burke
@@ -14776,7 +13971,6 @@ Raymond Radiguet
 Raymond Smullyan
 Raymond Tomlinson
 Raymond Vahan Damadian
-Raymond Williams
 Ray Park
 Ray Reardon
 Rayssa Leal
@@ -14798,15 +13992,12 @@ Rebeca Linares
 Rebecca Adlington
 Rebecca Cheptegei
 Rebecca De Mornay
-Rebecca Ferguson
-Rebecca Hall
 Rebecca Knox
 Rebecca Mader
 Rebecca Schaeffer
 Rebecca Shoichet
 Rebecca Solnit
 Rebecca Sugar
-Rebecca Walker
 Rebeka Dremelj
 Red Auerbach
 Red Buttons
@@ -14904,10 +14095,8 @@ Ricardo Klement
 Ricardo La Volpe
 Ricardo Maduro
 Ricardo Montalbán
-Ricardo Oliveira
 Ricardo Osorio
 Ricardo Pepi
-Ricardo Rodriguez
 Ricardo Zonta
 Riccardo Calafiori
 Riccardo Ferri
@@ -14917,7 +14106,6 @@ Riccardo Patrese
 Riccardo Saponara
 Riccardo Scamarcio
 Ricco Groß
-Richard Adams
 Richard Armitage
 Richard Avedon
 Richard Ayoade
@@ -14931,7 +14119,6 @@ Richard Blumenthal
 Richard Bohringer
 Richard Borcherds
 Richard Brautigan
-Richard Brooks
 Richard Burr
 Richard Carapaz
 Richard Crenna
@@ -14944,23 +14131,18 @@ Richard Farnsworth
 Richard F. Gordon
 Richard Flanagan
 Richard Fleischer
-Richard Ford
 Richard Garriott
 Richard Grenell
 Richard Griffiths
-Richard Hamilton
 Richard Hamming
 Richard Harmon
-Richard Henderson
 Richard H. Truly
 Richard Jefferson
-Richard Jenkins
 Richard Kiel
 Richard Kind
 Richard Kruspe
 Richard Leakey
 Richard Lester
-Richard Lewis
 Richard Linklater
 Richard Lugar
 Richard Madden
@@ -14975,9 +14157,7 @@ Richard Petty
 Richard Phillipps
 Richard Pipes
 Richard Powers
-Richard Ramirez
 Richárd Rapport
-Richard Roberts
 Richard Robson
 Richard Roundtree
 Richard Roxburgh
@@ -15075,7 +14255,6 @@ Riz Ortolani
 RJ Mitte
 R. K. Narayan
 R. Lee Ermey
-R. L. Stine
 R. Madhavan
 R. M. Hare
 Robbie Amell
@@ -15083,12 +14262,10 @@ Robbie Brady
 Robbie Kay
 Robbie Kruse
 Robbie McEwen
-Robbie Robertson
 Rob Bourdon
 Robby Ginepri
 Robby Krieger
 Rob Cohen
-R. Obert
 Robert Abela
 Roberta Bondar
 Robert A. Dahl
@@ -15105,7 +14282,6 @@ Robert Badinter
 Robert Ballard
 Robert Beltran
 Robert Benton
-Robert Black
 Robert Blake
 Robert Bloch
 Robert Bly
@@ -15125,29 +14301,23 @@ Robert Culp
 Robert Cummings
 Robert da Silva Almeida
 Robert Davi
-Robert de Herte
 Robert Desnos
 Robert Donat
 Robert Downey Sr.
 Robert D. Putnam
 Robert Eggers
-Robert F. Conrad
 Robert F. Kennedy Jr.
 Robert Forster
 Robert Frank
 Robert Galbraith
 Robert Gallo
 Robert Golob
-Robert Graham
 Robert Guéï
 Robert Guillaume
-Robert Hall
 Robert Hanssen
 Robert Hardy
-Robert Harris
 Robert Harting
 Robert H. Dicke
-Robert Hoffman
 Robert Horry
 Robert Hossein
 Robert Huart
@@ -15200,32 +14370,24 @@ Roberto Hilbert
 Roberto Merhi
 Roberto Micheletti
 Roberto Milani
-Roberto Moreno
 Roberto Orci
 Roberto Pereyra
 Roberto Pruzzo
 Roberto Rosato
 Roberto Salgado
 Roberto Sensini
-Roberto Torres
 Roberto Trashorras
 Roberto Vittori
-Robert Palmer
 Robert Parish
 Robert Penn Warren
 Robert Picardo
-Robert Powell
 Robert Preston
 Robert Randall
 Robert Reich
-Robert Richardson
 Robert Rossen
-Robert Ryan
-Robert Sánchez
 Robert Sapolsky
 Robert Sarah
 Roberts Blossom
-Robert Shaw
 Robert Sheckley
 Robert Sheehan
 Robert Silverberg
@@ -15236,18 +14398,14 @@ Robert Snodgrass
 Robertson Davies
 Robert Stack
 Robert Sternberg
-Robert Taylor
 Robert T. Bakker
 Robert Thirsk
 Robert Towne
 Robert Urich
 Robert Vaughn
-Robert Walker
 Robert W. Floyd
-Robert Wilson
 Robert Wisdom
 Robert Wyatt
-Robert Young
 Robert Zoellick
 Rob Garrison
 Rob Holding
@@ -15259,18 +14417,14 @@ Robin Hobb
 Robin Knoche
 Robin Koch
 Robin Le Normand
-Robin Li
 Robin Milner
-Robin Morgan
 Robin Olsen
 Robin Quaison
 Robin Risser
 Robin Roefs
-Robin Sharma
 Robin Shou
 Robin Stjernberg
 Rob Mac
-Rob Marshall
 Rob McElhenney
 Rob Morrow
 Rob Paulsen
@@ -15278,7 +14432,6 @@ Rob Portman
 Rob Reiner
 Rob Riggle
 Robson Ponte
-Rob Thomas
 Rocco Siffredi
 Rochelle Aytes
 Roch Marc Christian Kaboré
@@ -15374,7 +14527,6 @@ Romola Garai
 Rómulo Betancourt
 Ronald Araújo
 Ronald Dworkin
-Ronald Evans
 Ronald Lauder
 Ronald McNair
 Ronaldo Rodrigues de Jesus
@@ -15442,7 +14594,6 @@ Rose Ladson
 Rose Lavelle
 Rose Leslie
 Roselyn Sánchez
-Rose Marie
 Rosemarie Ackermann
 Rosemarie DeWitt
 Rosemary Clooney
@@ -15481,7 +14632,6 @@ Roy Regal
 Roy Rogers
 Roy Smith
 Roza Shanina
-R. T. Fishall
 Ruan Lingyu
 Ruben Amorim
 Rubén Ávila
@@ -15501,7 +14651,6 @@ Ruby Bridges
 Ruby Dee
 Ruby Lin
 Ruby Payne-Scott
-Ruby Rose
 Rudi Dutschke
 Rudi Garcia
 Rudi Vata
@@ -15581,23 +14730,17 @@ Ryan Bel Air
 Ryan Christie
 Ryan Coogler
 Ryan Crouser
-Ryan De Vries
 Ryan Dolan
 Ryan Eggold
 Ryan Fraser
 Ryan Guzman
-Ryan Harrison
 Ryan Hurst
-Ryan Mason
 Ryan Mendes
-Ryan Murphy
 Ryan Newman
 Ryan Potter
 Ryan Sessegnon
 Ryan Shawcross
-Ryan Simmons
 Ryan Tedder
-Ryan White
 Ry Cooder
 Ryder Hesjedal
 Ryohei Suzuki
@@ -15719,14 +14862,12 @@ Samad Behrangi
 Samad Vurgun
 Samaire Armstrong
 Sam Allardyce
-Sam Anderson
 Saman Ghoddos
 Samanta Tīna
 Samantha Barks
 Samantha Bee
 Samantha Cristoforetti
 Samantha Eggar
-Samantha Fox
 Samantha Mathis
 Samantha Morton
 Samantha Power
@@ -15736,7 +14877,6 @@ Sam Brownback
 Sam Claflin
 Sameera Moussa
 Sameera Reddy
-Sam Elliott
 Sam Heughan
 Sam Hinds
 Sam Huntington
@@ -15760,7 +14900,6 @@ Sammy Bossut
 Sammy Davis Jr.
 Samoa Joe
 Samora Moisés Machel
-Sam Phillips
 Samra Rahimli
 Sam Riley
 Sam Rivers
@@ -15813,7 +14952,6 @@ Sandra Perković
 Sandra Roelofs
 Sandrine Bonnaire
 Sandrine Kiberlain
-Sandro de América
 Sandro Mazzola
 Sandro Ramírez
 Sandro Rosell
@@ -15851,7 +14989,6 @@ Saori Ariyoshi
 Saori Takarada
 Saori Yoshida
 Saphir Taïder
-Sara Ahmed
 Sara Ali Khan
 Sara Bareilles
 Sara Blakely
@@ -15862,10 +14999,8 @@ Sara Gilbert
 Sarah Bolger
 Sarah Chalke
 Sarah Chang
-Sarah Clarke
 Sarah Drew
 Sarah Engels
-Sarah Ferguson
 Sarah Gadon
 Sarah Gilbert
 Sarah Hardesty
@@ -15891,7 +15026,6 @@ Sara Kolak
 Sara Lidman
 Sara Montiel
 Sara Paxton
-Sara Ramirez
 Sara Sampaio
 Sara Seager
 Sara Simeoni
@@ -15976,25 +15110,18 @@ Scott Walker
 Scott Weiland
 Scott Wilson
 Screamin' Jay Hawkins
-S. Culape
 Sead Kolašinac
 Sealab Vertical
 Séamus Coleman
-Sean Baker
 Seán Brady
 Sean Dyche
 Sean Faris
 Sean Gunn
-Sean Kelly
-Sean Murray
-Sean Parker
 Sean Parnell
 Sean Patrick Flanery
 Seán Patrick O'Malley
 Sean Pertwee
 Sean Spicer
-Sean Stone
-Sean Young
 Sebastian Bach
 Sebastian Berhalter
 Sebastian Bieniek
@@ -16002,7 +15129,6 @@ Sebastián Coates
 Sebastian Coe
 Sebastian Deisler
 Sebastián Eguren
-Sebastián Fernández
 Sebastian Haffner
 Sebastian Jung
 Sebastian Koch
@@ -16061,7 +15187,6 @@ Sepp Piontek
 Sepp van den Berg
 Serdar Berdimuhamedow
 Serena M. Auñón-Chancellor
-Serenus M. Brezengang
 Seretse Khama Ian Khama
 Serge Aurier
 Serge Dassault
@@ -16102,7 +15227,6 @@ Sergey Lukyanenko
 Sergey Obraztsov
 Sergey Sirotkin
 Sergey Sobyanin
-Sergey Sokolov
 Sergi Barjuan
 Sergi Bruguera
 Sergi Gómez
@@ -16118,18 +15242,15 @@ Sergio Corbucci
 Sergio Escudero
 Sergio Escudero Palomo
 Sergio García Fernández
-Sergio Gómez
 Sergio González Soriano
 Sergio Goycochea
 Sergio Llull
 Sérgio Manoel
 Sergio Mattarella
 Sérgio Mendes
-Sergio Ramírez
 Sergio Reguilón
 Sergio Rico
 Sergio Rochet
-Sergio Rodríguez
 Sergio Vázquez
 Sérgio Vieira de Mello
 Sergi Roberto
@@ -16165,7 +15286,6 @@ Seymour Martin Lipset
 Seymour Papert
 Seyni Kountché
 Sezen Seley
-S. Galois
 Shabana Azmi
 Shabana Mahmood
 Shabani Nonda
@@ -16173,7 +15293,6 @@ Shafrira Goldwasser
 Shahab Hosseini
 Shahabuddin Ahmed
 Shahbaz Bhatti
-Shahid Kapoor
 Shahid Khaqan Abbasi
 Shahnaz Pahlavi
 Shaka Hislop
@@ -16183,12 +15302,10 @@ Shakuntala Devi
 Shamita Shetty
 Shammi Kapoor
 Shane Battier
-Shane Black
 Shane Duffy
 Shane Kimbrough
 Shane MacGowan
 Shane McMahon
-Shane West
 Shankar Dayal Sharma
 Shannon Elizabeth
 Shannon Lee
@@ -16218,9 +15335,7 @@ Shaun Murphy
 Shaun Toub
 Shavkat Mirziyoyev
 Shawn Ashmore
-Shawn Bradley
 Shawn Crahan
-Shawn Crawford
 Shawnee Smith
 Shawn Johnson East
 Shawn Kemp
@@ -16403,7 +15518,6 @@ Simin Behbahani
 Simin Daneshvar
 Simon Adingra
 Simon Aspelin
-Simon Davies
 Simon Donaldson
 Simone Ashley
 Simone Bolelli
@@ -16413,9 +15527,7 @@ Simone Padoin
 Simone Simon
 Simonetta Sommaruga
 Simone Zaza
-Simon Harris
 Simon Helberg
-Simon Johnson
 Simon Le Bon
 Simon Mignolet
 Simon Poulsen
@@ -16424,7 +15536,6 @@ Simon Rex
 Simon Sebag Montefiore
 Simon Shelton
 Simon Ther
-Simon van het Reve
 Simon Yates
 Simon York
 Simo Sakari
@@ -16436,7 +15547,6 @@ Sisavang Vatthana
 Sissel Kyrkjebø
 Sister Lúcia
 Sister Rosetta Tharpe
-Sita van de Wissel
 Siti Hasmah Mohamad Ali
 Sitiveni Rabuka
 Siv Jensen
@@ -16445,7 +15555,6 @@ Sixto Cámara
 Sixto Durán-Ballén
 Sixto Rodriguez
 Siyabonga Nomvethe
-S. Josi Alvers Aspiazu
 Skai Jackson
 Ska Keller
 Skeet Ulrich
@@ -16536,7 +15645,6 @@ Sophie Kinsella
 Sophie Nélisse
 Sophie Okonedo
 Sophie Thatcher
-Sophie Turner
 Sophie Wilmès
 Sopho Khalvashi
 Sopho Nizharadze
@@ -16558,13 +15666,11 @@ Soufiane Rahimi
 Souleymane Cissé
 Soulja Boy
 Soumya Swaminathan
-Souris blanche
 Sourou-Migan Apithy
 Souvanna Phouma
 Soviet Queen
 Space Ace
 S. P. Balasubrahmanyam
-Spermin' Herman
 Spike Jonze
 Spike Milligan
 Spike Wilbury
@@ -16678,33 +15784,24 @@ Stephanie Graf
 Stephanie L. Kwolek
 Stephanie McMahon
 Stephanie Seymour
-Stephanie Wilson
 Stephen Baldwin
 Stephen Baxter
 Stephen Bowen
-Stephen Boyd
 Stephen Breyer
 Stephen Bury
 Stephen Cole Kleene
-Stephen Collins
-Stephen Cook
 Stephen Covey
 Stephen Daldry
 Stephen Dillane
 Stephen E. Ambrose
 Stephen Eustáquio
 Stephen Frears
-Stephen Graham
 Stephen Hillenburg
-Stephen Hunt
-Stephen Kelly
 Stephen Keshi
 Stephen Kiprotich
 Stephen Lang
 Stephen Laybutt
-Stephen Miller
 Stephen Rea
-Stephen Robinson
 Stephen Root
 Stephen Schwartz
 Stephen Smale
@@ -16712,7 +15809,6 @@ Stephen Sondheim
 Stephen Spender
 Stephen Stills
 Stephen Tobolowsky
-Stephen Ward
 Stephon Marbury
 Sterling Blake
 Sterling Golden
@@ -16720,22 +15816,18 @@ Sterling Hayden
 Sterling K. Brown
 Sterling Morrison
 Steve Albini
-Steve Allen
 Steve Aoki
 Steve Austin
 Steve Bannon
 Steve Benson
 Steve Bruce
-Steve Chen
 Steve Cherundolo
-Steve Clarke
 Steve Coogan
 Steve Coppell
 Steve Corica
 Steve Costigan
 Steve Daines
 Steve Darcis
-Steve Davis
 Steve Ditko
 Steve Gohouri
 Steve Guttenberg
@@ -16746,25 +15838,19 @@ Steve Hooker
 Steve Howe
 Steve Howey
 Steve Jablonsky
-Steve Johnson
-Steve Jones
 Steve Kerr
 Steve Kloves
 Steve Lukather
 Steve McCurry
-Steven Adams
 Steven Adler
 Steven Bauer
 Steven Berghuis
 Steven Bochco
 Steven Caulker
-Steven Davis
 Steven Defour
 Steven Erikson
 Steven Fletcher
 Steven Gardiner
-Steven Hill
-Steven Knight
 Steven Lindsey
 Steven Mnuchin
 Steven Moffat
@@ -16777,10 +15863,7 @@ Steven R. McQueen
 Steven Runciman
 Steven Strait
 Steven Swanson
-Steven Taylor
 Steven Van Zandt
-Steven Wilson
-Steven Wright
 Steven Yeun
 Steven Zaillian
 Steven Zuber
@@ -17164,11 +16247,9 @@ Taylor Dayne
 Taylor Dent
 Taylor Fritz
 Taylor Hackford
-Taylor Hawkins
 Taylor Kinney
 Taylor Kitsch
 Taylor Marie Hill
-Taylor Russell
 Taylor Schilling
 Taylor Townsend
 Tayta Arguedas
@@ -17227,7 +16308,6 @@ Teresa Ribera
 Teresa Wright
 Teri Garr
 Teri Polo
-Terra Risin'
 Terra Ryzing
 Terri Garr
 Terror Rising
@@ -17283,8 +16363,6 @@ Theodore Roethke
 Theodore Sturgeon
 Theodor Gebre Selassie
 Theodosius Dobzhansky
-Théo Hernandez
-Theo James
 Théophile Delaporte
 Theophilus Ezekiel Pain
 Theresa Russell
@@ -17328,10 +16406,8 @@ Thomas Fabian
 Thomas Frank
 Thomas Friedman
 Thomas F. Wilson
-Thomas Gibson
 Thomas Gold
 Thomas Haden Church
-Thomas Harris
 Thomas Helmer
 Thomas Hitzlsperger
 Thomas Ian Nicholas
@@ -17390,7 +16466,6 @@ Tiemoué Bakayoko
 Tiffany Haddish
 Tiffany Thornton
 Tiffany Trump
-Tiffany Young
 Tiger Shroff
 Tigran Keosayan
 Tigst Assefa
@@ -17433,14 +16508,11 @@ Timothy Hutton
 Timothy Kopra
 Timothy M. Dolan
 Timothy Olyphant
-Timothy Snyder
 Timothy Spall
 Timothy Weah
 Timo Werner
-Tim Payne
 Tim Ream
 Tim Russ
-Tim Scott
 Tim Sparv
 Timur Bekmambetov
 Timur Safin
@@ -17494,7 +16566,6 @@ Tokizo Ichihashi
 Toktar Aubakirov
 Tokutaro Ukon
 Tom Araya
-Tom Arnold
 Tomás Araújo
 Tomas Brolin
 Tomas Danilevičius
@@ -17513,7 +16584,6 @@ Tomáš Vaclík
 Tomasz Frankowski
 Tomasz Kędziora
 Tomasz Majewski
-Tom Baker
 Tom Brokaw
 Tom Carper
 Tom Carroll
@@ -17521,17 +16591,13 @@ Tom Conti
 Tom Cotton
 Tom Courtenay
 Tom Daschle
-Tom Davies
 Tom Dice
 Tom Dumoulin
-Tom Ellis
 Tom Esterbrook
 Tom Everett Scott
 Tom Ewell
 Tom Finney
-Tom Ford
 Tom Gehrels
-Tom Green
 Tom Heaton
 Tom Hollander
 Tom Hulce
@@ -17550,7 +16616,6 @@ Tommaso Rocchi
 Tom McCarthy
 Tom McGrath
 Tommie Smith
-Tom Moore
 Tom Morello
 Tommy Bolin
 Tommy Cash
@@ -17589,7 +16654,6 @@ Tom Regan
 Tom Robbins
 Tom Rogic
 Tom Sharpe
-Tom Simpson
 Tom Sizemore
 Tom Skerritt
 Tom Starke
@@ -17677,7 +16741,6 @@ Toshiya Fujita
 Tosin Adarabioyo
 Toto Wolff
 Toumani Diabaté
-Toussaint St. Jean
 Toyohiro Akiyama
 Toyohito Mochizuki
 Toyo Ito
@@ -17693,7 +16756,6 @@ Trae Young
 Traianos Dellas
 Trần Đại Quang
 Trần Đức Lương
-trap goose
 Traudl Junge
 Travis Fimmel
 Treat Williams
@@ -17706,7 +16768,6 @@ Trevor Ariza
 Trevor Brooking
 Trevor Francis
 Trevor Horn
-Trevor Howard
 Trevor Taheim Smith
 Trey Songz
 Tricia Helfer
@@ -17760,14 +16821,11 @@ Txiki Begiristain
 Ty Dolla Sign
 Tye Sheridan
 Tyias Browning
-Tyler Adams
-Tyler Black
 Tyler Blackburn
 Tyler Blackett
 Tyler Haley
 Tyler Hoechlin
 Tyler Joseph
-Tyler Perry
 Tyler Robert Joseph
 Tyne Daly
 Tyrell Malacia
@@ -17868,7 +16926,6 @@ Valentyn Sylvestrov
 Valeria Bruni-Tedeschi
 Valeria Golino
 Valeri Bojinov
-Valerie Adams
 Valérie Benguigui
 Valerie Bertinelli
 Valerie Graves
@@ -17904,7 +16961,6 @@ Valon Berisha
 Vampiro Americano
 Vance D. Brand
 Van Cliburn
-Van den Budenmayer
 Vanderlei Cordeiro de Lima
 Vanderlei Luxemburgo
 Vanessa Carlton
@@ -17913,7 +16969,6 @@ Vanessa Kirby
 Vanessa Lachey
 Vanessa Marano
 Vanessa Marcil
-Vanessa Morgan
 Vanessa Nakate
 Vanessa Valladares
 Vangelis Pavlidis
@@ -17921,7 +16976,6 @@ Van Heflin
 Vania King
 Vanilla Ice
 Vanja Milinković-Savić
-Van Johnson
 Vano Merabishvili
 Varun Dhawan
 Varvara Lepchenko
@@ -17978,7 +17032,6 @@ Vernor Vinge
 Verónica Boquete
 Veronica Campbell-Brown
 Veronica Cartwright
-Verónica Castro
 Verónica Echegui
 Veronica Electronica
 Veronica Ferres
@@ -18014,7 +17067,6 @@ Victor Crone
 Victor Ferreyra
 Victor Glover
 Victoria Amelina
-Victoria Crawford
 Victoria de los Ángeles
 Victoria Georgieva
 Victoria Kjær Theilvig
@@ -18090,7 +17142,6 @@ Vincent Gallo
 Vincent Janssen
 Vincent Lindon
 Vincent Pastore
-Vincent Perez
 Vincent Schiavelli
 Vincenzo Nibali
 Vinesh Phogat
@@ -18298,7 +17349,6 @@ Wayne Tracker
 W. D. Hamilton
 W. Edwards Deming
 Wee Kim Wee
-Weezy F. Baby
 Wei Jingsheng
 Wellington Rocha
 Wendelin Werner
@@ -18317,9 +17367,7 @@ Werner Liebrich
 Werner von Haeften
 Wes Bentley
 Wes Borland
-Wes C. Addle
 Wes Hoolahan
-Wesley Clark
 Wesley Fofana
 Wesley So
 Wesley Sonck
@@ -18327,7 +17375,6 @@ Wes Morgan
 Wes Studi
 Weston McKennie
 Wes Unseld
-W.F. Hermans-Bernards
 W. G. Sebald
 Whitey Bulger
 Whitfield Diffie
@@ -18357,14 +17404,11 @@ William Auld
 William Baldwin
 William Barr
 William Bowery
-William Boyd
 William Carvalho
 William C. Campbell
 William C. McCool
 William Cohen
 William Conrad
-William Daniels
-William Davis
 William Devane
 William Elliot
 William E. Moerner
@@ -18388,9 +17432,7 @@ William Levy
 William L. Shirer
 William Mapother
 William McMahon
-William M. Patrick
 William Nordhaus
-William Perry
 William Peter Blatty
 William Petersen
 William P. Rogers
@@ -18423,9 +17465,6 @@ Will Keane
 Willow Shields
 Will Patton
 Will Poulter
-Will Stevens
-Will Stewart
-Willy a William Lee
 Willy Boly
 Willy Caballero
 Willy Hernangómez
@@ -18456,7 +17495,6 @@ Władysław Żmuda
 Włodzimierz Cimoszewicz
 Włodzimierz Lubański
 Włodzimierz Smolarek
-W. Morgan Thomas
 Wojciech Jerzy Has
 Wojciech Kilar
 Wojciech Nowicki
@@ -18476,11 +17514,9 @@ Woody Herman
 Woody Strode
 Wor Bobby
 Wout Faes
-W.R. Colt
 Wu Bangguo
 Wu Minxia
 Wunmi Mosaku
-Wyatt Russell
 Wynton Rufer
 Wyomia Tyus
 Xabier Azkargorta
@@ -18490,7 +17526,6 @@ Xander Berkeley
 Xaver Schlager
 Xavier Becerra
 Xavier Bettel
-Xavier Clarke
 Xavier Dolan
 Xavier Espot Zamora
 Xavier Samuel
@@ -18691,7 +17726,6 @@ You Xie
 Yozo Aoki
 Yuan Longping
 Yuen Biao
-Yuen Lo No
 Yugo Tatsuta
 Yuhei Tokunaga
 Yūichi Komano
@@ -18826,7 +17860,6 @@ Yvon Mvogo
 Yvonne De Carlo
 Yvonne Strahovski
 Zac Goldsmith
-Zachary Gordon
 Zach LaVine
 Zach Roerig
 Zack de la Rocha
@@ -18849,7 +17882,6 @@ Zarah Leander
 Zar Amir-Ebrahimi
 Zara Rutherford
 Zara Tindall
-zar de la droga
 Zarifa Ghafari
 Zarine Khan
 Zaza Pachulia
