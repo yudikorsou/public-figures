@@ -17,7 +17,7 @@ Triodos
 Van Lanschot
 iDEAL
 Tikkie
-Mollie
+!Mollie
 Adyen
 Klarna
 Afterpay
@@ -46,7 +46,7 @@ Apple Pay
 Google Pay
 JPMorgan
 JPMorgan Chase
-?Chase
+!Chase
 Bank of America
 Wells Fargo
 Citibank
@@ -203,7 +203,7 @@ LinkedIn
 GitHub
 ?Amazon
 Amazon Prime
-?Alexa
+!Alexa
 AWS
 ?Meta
 Facebook
@@ -251,7 +251,7 @@ Videoland
 OpenAI
 ChatGPT
 Anthropic
-?Claude
+!Claude
 Midjourney
 Nvidia
 Intel
@@ -268,12 +268,12 @@ Nintendo
 Panasonic
 Toshiba
 Lenovo
-Dell
+?Dell
 Hewlett Packard
 Asus
 Acer
 Logitech
-Philips
+?Philips
 ASML
 Siemens
 IBM
@@ -291,7 +291,7 @@ WordPress
 Shopify
 Wix
 Squarespace
-Norton
+?Norton
 McAfee
 Kaspersky
 Avast
@@ -301,7 +301,7 @@ NordVPN
 Proton Mail
 ?Proton
 Yahoo
-Bing
+?Bing
 DuckDuckGo
 Wikipedia
 Mozilla
@@ -342,7 +342,7 @@ Xfinity
 ?Sprint
 ?Three
 BT Group
-?Sky
+!Sky
 Virgin Media
 TalkTalk
 Swisscom
@@ -442,13 +442,13 @@ Carrefour
 ?Auchan
 Decathlon
 Fnac
-?Otto
+!Otto
 Rakuten
 Flipkart
 Mercado Libre
 Allegro pl
 OLX
-Zara
+!Zara
 Primark
 Uniqlo
 Nike
@@ -477,7 +477,7 @@ Rolex
 ?Cartier
 !Tiffany
 Swarovski
-?Pandora
+!Pandora
 L'Oréal
 Sephora
 Nivea
@@ -500,7 +500,7 @@ Dominos
 Pizza Hut
 ?Lego
 Mattel
-Barbie
+?Barbie
 Hasbro
 ?Pokemon
 
@@ -513,7 +513,7 @@ BMW
 Mercedes Benz
 Audi
 Porsche
-Ferrari
+?Ferrari
 Lamborghini
 ?Ford
 Chevrolet
@@ -522,7 +522,7 @@ Nissan
 Hyundai
 ?Kia
 Volvo
-Renault
+?Renault
 Peugeot
 Citroën
 ?Fiat
@@ -659,7 +659,7 @@ Al Jazeera
 Le Monde
 Der Spiegel
 Euronews
-Forbes
+?Forbes
 National Geographic
 FIFA
 UEFA
