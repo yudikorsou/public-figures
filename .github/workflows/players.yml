@@ -1,0 +1,36 @@
+name: Update football players
+
+on:
+  schedule:
+    # Every month, on the 4th.
+    - cron: "17 4 4 * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/players.yml"]
+
+permissions:
+  contents: write
+
+# One at a time, so Wikidata never gets two questions at once.
+concurrency: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npm run update:players
+      - run: npm test
+      - name: Save the new list
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add names/footballers.txt names/footballers-all.txt
+          git diff --cached --quiet || git commit -m "Football players from Wikidata, $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push

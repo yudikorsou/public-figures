@@ -10,10 +10,12 @@ Being on this list says only one thing: this name is well known. It says nothing
 |---|---|---|
 | [`names/closed.txt`](names/closed.txt) | Names that nearly everyone connects to one person: Beyoncé, Lionel Messi, Shah Rukh Khan. Made by hand. | Do not give out such a user name, unless someone shows who they are |
 | [`names/famous.txt`](names/famous.txt) | Famous names that ordinary people have too: Sam Smith, Jan Smit, Luis Suárez. Thousands. | Allow it, but let a person look |
-| [`names/wikidata.txt`](names/wikidata.txt) | More of those, made by a script every month from Wikidata. The file is there after the first run. | Allow it, but let a person look |
+| [`names/wikidata.txt`](names/wikidata.txt) | More of those, made by a script every month from Wikidata. | Allow it, but let a person look |
 | [`names/companies.txt`](names/companies.txt) | Banks, crypto exchanges, shops, delivery, governments, news and more. Made by hand. A sign in front says whether the name is also an ordinary word (`?`) or a first name (`!`). | See the top of the file |
 | [`names/official-words.txt`](names/official-words.txt) | Words like `support`, `helpdesk` and `giveaway`, in several languages | A known name plus such a word, like `binance_support`, is nearly always a scam |
 | [`names/wikidata-companies.txt`](names/wikidata-companies.txt) | Thousands more companies and organisations, made by a script every month | Only together with an official word, and then let a person look |
+| [`names/footballers.txt`](names/footballers.txt) | Football players from the whole world with a page in at least 10 projects like Wikipedia, made by a script every month | Allow it, but let a person look |
+| [`names/footballers-all.txt`](names/footballers-all.txt) | All other football players in Wikidata, also from small clubs | Only together with a word like `official` or `real`, and then let a person look |
 
 One name per line. Empty lines and lines with `#` are not names. A line with `!` in `famous.txt` is an ordinary name that only looks like a famous one, such as `!Christine`: never flag it.
 
@@ -24,11 +26,13 @@ https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/wikidata.
 https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/companies.txt
 https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/official-words.txt
 https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/wikidata-companies.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/footballers.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/footballers-all.txt
 ```
 
 ## How to use it well
 
-- **Never block or remove someone because of `famous.txt` or `wikidata.txt`.** Many ordinary people share a name with someone famous. Let a person decide.
+- **Never block or remove someone because of `famous.txt`, `wikidata.txt` or the football lists.** Many ordinary people share a name with someone famous. Let a person decide.
 - Compare names without accents, spaces and capitals: "Beyoncé" and `beyonce` are the same. People also change letters (`t0mcruise`), add words (`realtomcruise`) and make small mistakes on purpose (`tomcruize`).
 - Give the real person a way in. A closed name should open for someone who shows who they are.
 - Keep first names free. `anna` and `tom` are for everyone.
@@ -42,15 +46,16 @@ On the 3rd of every month GitHub runs [`scripts/update.mjs`](scripts/update.mjs)
 - Only names of two to four words, in Latin letters. One word can be an ordinary first name, so those are added by hand.
 - Only names. No birth dates, accounts, pictures or anything else are kept.
 - Companies and organisations with a page in at least 20 projects go in `names/wikidata-companies.txt`.
+- On the 4th, football players go in `names/footballers.txt` and `names/footballers-all.txt`. New players are added when they are in Wikidata and 18 or older.
 - The lists made by hand are never changed by the script. When the answer looks wrong, such as far fewer names than before, nothing is changed.
 
-To run it yourself: `npm run update`, with Node.js 20 or newer. To check the lists: `npm test`.
+To run it yourself: `npm run update` and `npm run update:players`, with Node.js 20 or newer. To check the lists: `npm test`.
 
 ## Add or remove a name
 
 Open an issue or a pull request. For `closed.txt`, the question is: would nearly everyone think of this one person? If many ordinary people have the name, it belongs in `famous.txt`.
 
-Is your own name on a list, and do you want it removed? Open an issue. Names in `wikidata.txt` come back every month, so for those we put it in [`names/removed.txt`](names/removed.txt), and the update leaves it out.
+Is your own name on a list, and do you want it removed? Open an issue. Names in `wikidata.txt` and the football lists come back every month, so for those we put it in [`names/removed.txt`](names/removed.txt), and the update leaves it out.
 
 The lists made by hand were written with the help of AI, so there can be mistakes and gaps. Corrections are welcome.
 

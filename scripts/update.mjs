@@ -1,12 +1,15 @@
 // Makes names/wikidata.txt: people with a page in many language editions of Wikipedia, from Wikidata (CC0).
-// And names/wikidata-companies.txt, the same for companies. The lists made by hand are never changed by a script.
+// And names/wikidata-companies.txt, the same for companies. With the word "players": names/footballers.txt and names/footballers-all.txt. The lists made by hand are never changed by a script.
 import fs from "node:fs";
 import { pathToFileURL } from "node:url";
 
 const FILE = new URL("../names/wikidata.txt", import.meta.url);
 const COMPANIES = new URL("../names/wikidata-companies.txt", import.meta.url);
+const PLAYERS = new URL("../names/footballers.txt", import.meta.url);
+const ALL_PLAYERS = new URL("../names/footballers-all.txt", import.meta.url);
 const MIN = Number(process.env.MIN_PAGES || 30);
 const MIN_COMPANY = Number(process.env.MIN_COMPANY_PAGES || 20);
+const MIN_PLAYER = Number(process.env.MIN_PLAYER_PAGES || 10);
 const OLDEST = 1900;
 const ENDPOINT = "https://query.wikidata.org/sparql";
 // Wikimedia asks scripts to say who they are and where to find who runs them.
@@ -33,6 +36,18 @@ export const companyQuery = (from, to) => `SELECT DISTINCT ?p ?en ?mul WHERE {
   FILTER(?n >= ${from} && ?n < ${to})
   ?p wdt:P31 ?kind.
   FILTER(?kind IN (${KINDS.map((id) => `wd:${id}`).join(", ")}))
+  OPTIONAL { ?p rdfs:label ?en. FILTER(LANG(?en) = "en") }
+  OPTIONAL { ?p rdfs:label ?mul. FILTER(LANG(?mul) = "mul") }
+}`;
+
+/** Football players (Q937857) by the month they were born, counted from January 1900. pages: how many projects like Wikipedia have a page. */
+const month = (n) => new Date(Date.UTC(OLDEST, n, 1)).toISOString().slice(0, 10);
+export const playerQuery = (from, to) => `SELECT ?p ?born ?pages ?en ?mul WHERE {
+  hint:Query hint:optimizer "None".
+  ?p wdt:P569 ?born. hint:Prior hint:rangeSafe true.
+  FILTER(?born >= "${month(from)}T00:00:00Z"^^xsd:dateTime && ?born < "${month(to)}T00:00:00Z"^^xsd:dateTime)
+  ?p wdt:P106 wd:Q937857.
+  ?p wikibase:sitelinks ?pages.
   OPTIONAL { ?p rdfs:label ?en. FILTER(LANG(?en) = "en") }
   OPTIONAL { ?p rdfs:label ?mul. FILTER(LANG(?mul) = "mul") }
 }`;
@@ -79,7 +94,8 @@ export function buildCompanies(rows, known = new Set()) {
 
 /** Nobody under 18. now: for tests. */
 export const adult = (born, now = new Date()) => {
-  const date = new Date(born);
+  // When only the year is known Wikidata says January 1, so then wait until the end of that year.
+  const date = new Date(String(born).replace(/-01-01T.*$/, "-12-31T00:00:00Z"));
   if (Number.isNaN(date.getTime())) return false;
   return Date.UTC(date.getUTCFullYear() + 18, date.getUTCMonth(), date.getUTCDate()) <= now.getTime();
 };
@@ -95,6 +111,12 @@ export function build(rows, known = new Set(), now = new Date()) {
     }
   }
   return [...found].sort(([a], [b]) => (a < b ? -1 : 1)).map(([, name]) => name);
+}
+
+/** Two lists: players with a page in at least `pages` projects, and everyone else. */
+export function buildPlayers(rows, known = new Set(), pages = MIN_PLAYER, now = new Date()) {
+  const top = build(rows.filter((row) => Number(row.pages) >= pages), known, now);
+  return { top, rest: build(rows.filter((row) => Number(row.pages) < pages), new Set([...known, ...top.map(fold)]), now) };
 }
 
 export const read = (text) => text.split(/\r?\n/).map((line) => line.replace(/#.*/, "").trim()).filter(Boolean);
@@ -124,12 +146,12 @@ async function ask(make, from, to, tries = 4) {
 }
 
 /** One question at a time, and smaller ones when a question is too big. */
-async function collect(make, from, to) {
+async function collect(make, from, to, what = "pages") {
   const rows = await ask(make, from, to);
   await sleep(3000);
-  if (rows) { console.log(`${from} to ${to - 1} pages: ${rows.length} rows`); return rows; }
+  if (rows) { console.log(`${from} to ${to - 1} ${what}: ${rows.length} rows`); return rows; }
   const half = Math.floor((from + to) / 2);
-  return [...await collect(make, from, half), ...await collect(make, half, to)];
+  return [...await collect(make, from, half, what), ...await collect(make, half, to, what)];
 }
 
 const listed = (names) => new Set(names.flatMap((name) => read(fs.readFileSync(new URL(`../names/${name}.txt`, import.meta.url), "utf8"))).map(fold));
@@ -154,4 +176,19 @@ async function main() {
   save(COMPANIES, buildCompanies(found, listed(["companies", "removed"])), 1000, `# Companies and organisations with a page in at least ${MIN_COMPANY} projects like Wikipedia, from Wikidata (CC0).
 # Many of these are ordinary words too. Only suspicious together with a word from official-words.txt, and then: flag, never block.`);
 }
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();
+async function players() {
+  const rows = [];
+  // Nobody younger than 18 is asked for.
+  const end = (new Date().getUTCFullYear() - 18 - OLDEST) * 12 + new Date().getUTCMonth() + 1;
+  for (let from = 0; from < end;) {
+    const to = Math.min(from + (from < 480 ? 120 : from < 720 ? 24 : 6), end);
+    for (const row of await collect(playerQuery, from, to, "months")) rows.push(row);
+    from = to;
+  }
+  const { top, rest } = buildPlayers(rows, listed(["closed", "famous", "removed"]));
+  save(PLAYERS, top, 5000, `# Football players of 18 or older, born since ${OLDEST}, with a page in at least ${MIN_PLAYER} projects like Wikipedia, from Wikidata (CC0).
+# Ordinary people can have these names too: flag, never block.`);
+  save(ALL_PLAYERS, rest, 20000, `# All other football players of 18 or older in Wikidata (CC0), born since ${OLDEST}, also from small clubs.
+# So many ordinary people have these names that a name alone says nothing. Only suspicious together with a word like "official" or "real", and then: flag, never block.`);
+}
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await (process.argv[2] === "players" ? players() : main());
