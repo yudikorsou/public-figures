@@ -1,0 +1,707 @@
+# Companies, brands and organisations that others might try to impersonate, for example as a helpdesk.
+# One name per line. A line with # is not read. The sign in front says what the name is on its own:
+#   Binance     only the company. Close it.
+#   ?Apple      also an ordinary word or name. Let people have it, but let a person look.
+#   !Mercedes   also a first name. It is for everyone.
+# Together with a word from official-words.txt (binance_support, apple_help) it is suspicious. Close it, or flag it when the name has a ! in front.
+
+# Banks and payments
+ING
+ABN AMRO
+Rabobank
+bunq
+?Knab
+ASN Bank
+SNS Bank
+Triodos
+Van Lanschot
+iDEAL
+Tikkie
+Mollie
+Adyen
+Klarna
+Afterpay
+Riverty
+PayPal
+?Stripe
+Venmo
+Zelle
+Cash App
+?Wise
+Revolut
+?N26
+Monzo
+?Starling
+Payoneer
+Western Union
+MoneyGram
+Skrill
+Neteller
+?Visa
+Mastercard
+Maestro
+American Express
+Amex
+Apple Pay
+Google Pay
+JPMorgan
+JPMorgan Chase
+?Chase
+Bank of America
+Wells Fargo
+Citibank
+Citigroup
+Goldman Sachs
+Morgan Stanley
+Capital One
+HSBC
+Barclays
+Lloyds Bank
+NatWest
+Santander
+?Halifax
+Nationwide
+Deutsche Bank
+Commerzbank
+Sparkasse
+BNP Paribas
+Société Générale
+Crédit Agricole
+ING Bank
+KBC
+Belfius
+Argenta
+UniCredit
+Intesa Sanpaolo
+BBVA
+CaixaBank
+UBS
+Credit Suisse
+Nordea
+Swedbank
+Danske Bank
+Sberbank
+Tinkoff
+Alipay
+WeChat Pay
+Paytm
+PhonePe
+HDFC Bank
+ICICI Bank
+State Bank of India
+Nubank
+Itaú
+Bradesco
+Mercado Pago
+?Pix
+M Pesa
+Standard Chartered
+Commonwealth Bank
+Westpac
+ANZ Bank
+DBS Bank
+Charles Schwab
+BlackRock
+Vanguard Group
+DEGIRO
+eToro
+Robinhood App
+Trading 212
+Interactive Brokers
+?Plus500
+
+# Crypto
+Binance
+Coinbase
+Kraken Exchange
+?Kraken
+Bitvavo
+Bitpanda
+Bitstamp
+Bitfinex
+Bybit
+OKX
+KuCoin
+Gate io
+Huobi
+HTX Exchange
+Crypto com
+?Gemini
+Gemini Exchange
+BitMEX
+Bittrex
+Poloniex
+Upbit
+Bithumb
+Coincheck
+bitFlyer
+MEXC
+Bitget
+Deribit
+MetaMask
+Trust Wallet
+?Phantom
+Phantom Wallet
+?Ledger
+Ledger Wallet
+Trezor
+Exodus Wallet
+?Exodus
+Electrum
+BlueWallet
+Blockchain com
+OpenSea
+Uniswap
+PancakeSwap
+?Aave
+?Lido
+Tether
+USDT
+USDC
+?Circle
+Ripple Labs
+?Ripple
+Ethereum
+?Solana
+Cardano
+Polkadot Network
+Dogecoin
+Litecoin
+Chainlink
+Avalanche Network
+CoinMarketCap
+CoinGecko
+Etherscan
+Chainalysis
+BitPay
+BTCPay
+Blockstream
+Wasabi Wallet
+Umbrel
+Bitcoin
+Bitcoin Core
+?Satoshi
+
+# Technology and social media
+Google
+Gmail
+YouTube
+?Android
+?Alphabet
+?Apple
+iCloud
+iTunes
+App Store
+?Siri
+Microsoft
+?Windows
+Outlook
+Hotmail
+Xbox
+OneDrive
+LinkedIn
+GitHub
+?Amazon
+Amazon Prime
+?Alexa
+AWS
+?Meta
+Facebook
+Instagram
+WhatsApp
+?Threads
+Messenger
+Twitter
+X Corp
+TikTok
+ByteDance
+Snapchat
+Telegram
+?Signal
+Discord
+Reddit
+Pinterest
+Twitch
+Bluesky
+Mastodon
+WeChat
+Weibo
+VKontakte
+Tumblr
+Quora
+OnlyFans
+Patreon
+Substack
+Tinder
+Bumble App
+?Hinge
+Grindr
+Badoo
+Netflix
+Spotify
+Deezer
+SoundCloud
+Disney
+Disney Plus
+HBO
+HBO Max
+Hulu
+Paramount
+Videoland
+OpenAI
+ChatGPT
+Anthropic
+?Claude
+Midjourney
+Nvidia
+Intel
+AMD
+Qualcomm
+Samsung
+Huawei
+Xiaomi
+Oppo Mobile
+OnePlus
+Sony
+PlayStation
+Nintendo
+Panasonic
+Toshiba
+Lenovo
+Dell
+Hewlett Packard
+Asus
+Acer
+Logitech
+Philips
+ASML
+Siemens
+IBM
+?Oracle
+SAP
+Salesforce
+Adobe
+Zoom Video
+?Slack
+Dropbox
+Cloudflare
+GoDaddy
+Namecheap
+WordPress
+Shopify
+Wix
+Squarespace
+Norton
+McAfee
+Kaspersky
+Avast
+LastPass
+1Password
+NordVPN
+Proton Mail
+?Proton
+Yahoo
+Bing
+DuckDuckGo
+Wikipedia
+Mozilla
+Firefox
+?Opera
+?Steam
+Valve
+Epic Games
+Roblox
+Minecraft
+Fortnite
+Electronic Arts
+Ubisoft
+Rockstar Games
+Activision
+Blizzard Entertainment
+Riot Games
+
+# Phone, internet and energy
+KPN
+Ziggo
+Odido
+T Mobile
+Vodafone
+Tele2
+Simyo
+Lebara
+Proximus
+Telenet
+?Orange
+Telefónica
+Movistar
+Deutsche Telekom
+Verizon
+AT&T
+Comcast
+Xfinity
+?Sprint
+?Three
+BT Group
+?Sky
+Virgin Media
+TalkTalk
+Swisscom
+Telenor
+?Telia
+Airtel
+?Jio
+MTN Group
+Vodacom
+Telstra
+?Optus
+Eneco
+Vattenfall
+Essent
+Greenchoice
+Budget Energie
+?Engie
+Iberdrola
+British Gas
+?Shell
+ExxonMobil
+Chevron
+TotalEnergies
+Gazprom
+
+# Post and delivery
+PostNL
+DHL
+UPS
+FedEx
+DPD
+GLS
+USPS
+Royal Mail
+?Hermes
+Evri
+bpost
+Deutsche Post
+La Poste
+Colissimo
+Correos
+Poste Italiane
+Australia Post
+Canada Post
+Mondial Relay
+InPost
+Thuisbezorgd
+Uber
+Uber Eats
+Deliveroo
+Just Eat
+DoorDash
+Glovo
+Foodpanda
+Bolt App
+Lyft
+Grab App
+?Gojek
+Flink
+Getir
+Picnic Supermarkt
+
+# Shops and brands
+bol com
+Coolblue
+MediaMarkt
+Albert Heijn
+?Jumbo
+Lidl
+Aldi
+?Plus Supermarkt
+Kruidvat
+Etos
+HEMA
+Wehkamp
+Zalando
+Marktplaats
+Vinted
+eBay
+Etsy
+AliExpress
+Alibaba
+?Temu
+Shein
+Wish com
+Walmart
+?Target
+Costco
+Best Buy
+Home Depot
+IKEA
+Tesco
+Sainsburys
+?Argos
+Asda
+Carrefour
+?Auchan
+Decathlon
+Fnac
+?Otto
+Rakuten
+Flipkart
+Mercado Libre
+Allegro pl
+OLX
+Zara
+Primark
+Uniqlo
+Nike
+Adidas
+?Puma
+Reebok
+New Balance
+Converse
+?Vans
+Gucci
+Prada
+Louis Vuitton
+!Chanel
+?Dior
+Versace
+Balenciaga
+Burberry
+Hugo Boss
+Tommy Hilfiger
+Calvin Klein
+Ralph Lauren
+Lacoste
+?Supreme
+Rolex
+?Omega
+?Cartier
+!Tiffany
+Swarovski
+?Pandora
+L'Oréal
+Sephora
+Nivea
+?Dove
+Unilever
+Procter Gamble
+Nestlé
+Coca Cola
+Pepsi
+Red Bull
+Monster Energy
+Heineken
+?Corona
+Starbucks
+McDonalds
+Burger King
+KFC
+Subway Restaurants
+Dominos
+Pizza Hut
+?Lego
+Mattel
+Barbie
+Hasbro
+?Pokemon
+
+# Cars and travel
+Tesla
+Toyota
+Volkswagen
+BMW
+!Mercedes
+Mercedes Benz
+Audi
+Porsche
+Ferrari
+Lamborghini
+?Ford
+Chevrolet
+Honda
+Nissan
+Hyundai
+?Kia
+Volvo
+Renault
+Peugeot
+Citroën
+?Fiat
+?Jaguar
+Land Rover
+Rolls Royce
+Bentley Motors
+Bugatti
+SpaceX
+Starlink
+Boeing
+Airbus
+KLM
+Transavia
+Ryanair
+easyJet
+Lufthansa
+Air France
+British Airways
+Emirates Airline
+Qatar Airways
+Turkish Airlines
+Delta Air Lines
+American Airlines
+United Airlines
+Schiphol
+Booking com
+Airbnb
+Expedia
+Tripadvisor
+Skyscanner
+TUI
+?Corendon
+Hilton Hotels
+Marriott
+NS Reizigers
+Eurostar
+Flixbus
+ANWB
+
+# Government, police and health
+Belastingdienst
+DigiD
+Politie
+Rijksoverheid
+UWV
+SVB
+DUO Onderwijs
+CJIB
+Koninklijke Marechaussee
+Openbaar Ministerie
+?Cruks
+Kansspelautoriteit
+Toeslagen
+Interpol
+Europol
+FBI
+CIA
+NSA
+IRS
+NASA
+HMRC
+NHS
+DVLA
+Gov UK
+Scotland Yard
+Medicare
+FEMA
+Homeland Security
+White House
+Pentagon
+European Union
+Europese Unie
+European Commission
+United Nations
+UNICEF
+UNESCO
+UNHCR
+World Health Organization
+NATO
+IMF
+World Bank
+Red Cross
+Rode Kruis
+Amnesty International
+Greenpeace
+Oxfam
+Save the Children
+Artsen zonder Grenzen
+Doctors Without Borders
+WNF
+Wereld Natuur Fonds
+KWF
+Leger des Heils
+Salvation Army
+Stichting Dierenbescherming
+Zilveren Kruis
+VGZ
+CZ Zorgverzekeringen
+Menzis
+Pfizer
+AstraZeneca
+Moderna
+?Bayer
+Novo Nordisk
+
+# News, television and sport
+NOS Nieuws
+RTL Nieuws
+NU nl
+Telegraaf
+Volkskrant
+NRC Handelsblad
+BBC
+BBC News
+CNN
+Fox News
+MSNBC
+NBC News
+ABC News
+CBS News
+Sky News
+ITV News
+The Guardian
+New York Times
+Washington Post
+Wall Street Journal
+Reuters
+Associated Press
+Bloomberg
+Financial Times
+The Economist
+Al Jazeera
+Le Monde
+Der Spiegel
+Euronews
+Forbes
+National Geographic
+FIFA
+UEFA
+KNVB
+Premier League
+Champions League
+?Ajax
+Feyenoord
+PSV Eindhoven
+Real Madrid
+FC Barcelona
+Atletico Madrid
+Manchester United
+Manchester City
+Liverpool FC
+Chelsea FC
+Arsenal FC
+Tottenham Hotspur
+Bayern Munich
+FC Bayern
+Borussia Dortmund
+Paris Saint Germain
+PSG
+Juventus
+Inter Milan
+AC Milan
+Formula 1
+NBA
+NFL
+MLB
+NHL
+UFC
+WWE
+Olympics
+IOC
+Red Bull Racing
+Scuderia Ferrari
+Holland Casino
+Staatsloterij
+Postcode Loterij
+TOTO Sport
+Unibet
+Bet365
+BetCity
+Stake com

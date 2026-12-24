@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { adult, build, fold, ordinary, pen, read, tidy } from "../scripts/update.mjs";
+import { adult, build, buildCompanies, company, fold, ordinary, pen, read, tidy } from "../scripts/update.mjs";
 
 const list = (name) => { const file = new URL(`../names/${name}.txt`, import.meta.url); return fs.existsSync(file) ? read(fs.readFileSync(file, "utf8")) : []; };
 
@@ -14,6 +14,17 @@ test("only names that belong on the list", () => {
 test("pen names and very common names", () => {
   assert.deepEqual(["Star Maya", "E. D. Ward", "R. Obert", "Cain't Recall", "the Voice", "Anna"].map(pen), ["Star Maya", "", "", "", "", ""]);
   assert.deepEqual(["James Jones", "Luis García", "Jan de Vries", "James Corden", "Xavi Simons"].map(ordinary), [true, true, true, false, false]);
+});
+
+test("companies", () => {
+  assert.deepEqual(["Binance", "AT&T", "Yahoo!", "Honda (company)", "Газпром", "BP", "Anna", "Smith", "7777"].map(company), ["Binance", "", "Yahoo", "Honda", "", "", "", "", ""]);
+  assert.deepEqual(buildCompanies([{ en: "Acme Corp" }, { mul: "acme corp" }, { en: "Known" }], new Set(["known"])), ["Acme Corp"]);
+  const lines = list("companies");
+  assert.ok(lines.length > 500);
+  const keys = lines.map((line) => fold(line));
+  assert.equal(new Set(keys).size, keys.length);
+  for (const line of lines) assert.ok(/^[!?]?[\p{L}\p{M}\d .'&-]+$/u.test(line) && fold(line).length >= 3, line);
+  for (const word of list("official-words")) assert.match(word, /^[a-z]{2,20}$/);
 });
 
 test("nobody under 18, and no doubles", () => {

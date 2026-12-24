@@ -1,6 +1,6 @@
 # public-figures
 
-Names of famous people that others might try to impersonate. For websites and apps where people choose a user name. Free to use for anything, and updated every month.
+Names of famous people and companies that others might try to impersonate. For websites and apps where people choose a user name. Free to use for anything, and updated every month.
 
 Being on this list says only one thing: this name is well known. It says nothing about the person, and nothing about someone who happens to have the same name.
 
@@ -11,6 +11,9 @@ Being on this list says only one thing: this name is well known. It says nothing
 | [`names/closed.txt`](names/closed.txt) | Names that nearly everyone connects to one person: Beyoncé, Lionel Messi, Shah Rukh Khan. Made by hand. | Do not give out such a user name, unless someone shows who they are |
 | [`names/famous.txt`](names/famous.txt) | Famous names that ordinary people have too: Sam Smith, Jan Smit, Luis Suárez. Thousands. | Allow it, but let a person look |
 | [`names/wikidata.txt`](names/wikidata.txt) | More of those, made by a script every month from Wikidata. The file is there after the first run. | Allow it, but let a person look |
+| [`names/companies.txt`](names/companies.txt) | Banks, crypto exchanges, shops, delivery, governments, news and more. Made by hand. A sign in front says whether the name is also an ordinary word (`?`) or a first name (`!`). | See the top of the file |
+| [`names/official-words.txt`](names/official-words.txt) | Words like `support`, `helpdesk` and `giveaway`, in several languages | A known name plus such a word, like `binance_support`, is nearly always a scam |
+| [`names/wikidata-companies.txt`](names/wikidata-companies.txt) | Thousands more companies and organisations, made by a script every month | Only together with an official word, and then let a person look |
 
 One name per line. Empty lines and lines with `#` are not names. A line with `!` in `famous.txt` is an ordinary name that only looks like a famous one, such as `!Christine`: never flag it.
 
@@ -18,6 +21,9 @@ One name per line. Empty lines and lines with `#` are not names. A line with `!`
 https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/closed.txt
 https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/famous.txt
 https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/wikidata.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/companies.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/official-words.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/wikidata-companies.txt
 ```
 
 ## How to use it well
@@ -35,7 +41,8 @@ On the 3rd of every month GitHub runs [`scripts/update.mjs`](scripts/update.mjs)
 - No very common names like James Jones, because they do not point to one person ([`scripts/common.json`](scripts/common.json)).
 - Only names of two to four words, in Latin letters. One word can be an ordinary first name, so those are added by hand.
 - Only names. No birth dates, accounts, pictures or anything else are kept.
-- It writes `names/wikidata.txt` and nothing else. When the answer looks wrong, such as far fewer names than before, nothing is changed.
+- Companies and organisations with a page in at least 20 projects go in `names/wikidata-companies.txt`.
+- The lists made by hand are never changed by the script. When the answer looks wrong, such as far fewer names than before, nothing is changed.
 
 To run it yourself: `npm run update`, with Node.js 20 or newer. To check the lists: `npm test`.
 

@@ -1,10 +1,12 @@
 // Makes names/wikidata.txt: people with a page in many language editions of Wikipedia, from Wikidata (CC0).
-// It only writes that one file. The lists made by hand, closed.txt and famous.txt, are never changed by a script.
+// And names/wikidata-companies.txt, the same for companies. The lists made by hand are never changed by a script.
 import fs from "node:fs";
 import { pathToFileURL } from "node:url";
 
 const FILE = new URL("../names/wikidata.txt", import.meta.url);
+const COMPANIES = new URL("../names/wikidata-companies.txt", import.meta.url);
 const MIN = Number(process.env.MIN_PAGES || 30);
+const MIN_COMPANY = Number(process.env.MIN_COMPANY_PAGES || 20);
 const OLDEST = 1900;
 const ENDPOINT = "https://query.wikidata.org/sparql";
 // Wikimedia asks scripts to say who they are and where to find who runs them.
@@ -21,6 +23,18 @@ export const query = (from, to) => `SELECT ?p ?born ?en ?mul ?pen WHERE {
   OPTIONAL { ?p rdfs:label ?en. FILTER(LANG(?en) = "en") }
   OPTIONAL { ?p rdfs:label ?mul. FILTER(LANG(?mul) = "mul") }
   OPTIONAL { ?p wdt:P742 ?pen. }
+}`;
+
+// Companies, banks, airlines, shops, broadcasters, websites, social networks, football clubs, parties, charities, agencies and the like.
+const KINDS = "Q4830453 Q6881511 Q783794 Q891723 Q22687 Q46970 Q18388277 Q507619 Q210167 Q1194970 Q15265344 Q1616075 Q484652 Q327333 Q35127 Q3220391 Q476028 Q163740 Q157031 Q431289 Q786820 Q11032 Q1110794 Q192350 Q178790 Q1331793 Q1137109 Q2085381 Q740752 Q1589009 Q219577 Q17127659 Q1668024 Q13479982".split(" ");
+export const companyQuery = (from, to) => `SELECT DISTINCT ?p ?en ?mul WHERE {
+  hint:Query hint:optimizer "None".
+  ?p wikibase:sitelinks ?n. hint:Prior hint:rangeSafe true.
+  FILTER(?n >= ${from} && ?n < ${to})
+  ?p wdt:P31 ?kind.
+  FILTER(?kind IN (${KINDS.map((id) => `wd:${id}`).join(", ")}))
+  OPTIONAL { ?p rdfs:label ?en. FILTER(LANG(?en) = "en") }
+  OPTIONAL { ?p rdfs:label ?mul. FILTER(LANG(?mul) = "mul") }
 }`;
 
 const LETTERS = { ø: "o", ł: "l", đ: "d", ð: "d", þ: "th", ß: "ss", æ: "ae", œ: "oe", ı: "i" };
@@ -49,6 +63,20 @@ const lasts = new Set(common.last.map(fold));
 /** James Jones, Luis Garcia: too many people have that name. */
 export const ordinary = (name) => { const words = name.split(" "); return firsts.has(fold(words[0])) && lasts.has(fold(words.slice(1).join(""))); };
 
+/** One to four words, and never only a very common first or last name. */
+export function company(text) {
+  const name = String(text ?? "").normalize("NFC").replace(/\(.*?\)/g, " ").replace(/[‘’`´]/g, "'").replace(/[!?*]/g, "").replace(/\s+/g, " ").trim();
+  const key = fold(name);
+  if (!name || name.split(" ").length > 4 || name.length > 40 || key.length < 4 || !/[a-z]/.test(key)) return "";
+  if (!/^[\p{Script=Latin}\p{M}\d .'&-]+$/u.test(name) || firsts.has(key) || lasts.has(key)) return "";
+  return name;
+}
+export function buildCompanies(rows, known = new Set()) {
+  const found = new Map();
+  for (const row of rows) { const name = company(row.en || row.mul); const key = fold(name); if (name && !known.has(key) && !found.has(key)) found.set(key, name); }
+  return [...found].sort(([a], [b]) => (a < b ? -1 : 1)).map(([, name]) => name);
+}
+
 /** Nobody under 18. now: for tests. */
 export const adult = (born, now = new Date()) => {
   const date = new Date(born);
@@ -71,11 +99,11 @@ export function build(rows, known = new Set(), now = new Date()) {
 
 export const read = (text) => text.split(/\r?\n/).map((line) => line.replace(/#.*/, "").trim()).filter(Boolean);
 
-async function ask(from, to, tries = 4) {
+async function ask(make, from, to, tries = 4) {
   for (let i = 1; ; i += 1) {
     let status = 0;
     try {
-      const res = await fetch(ENDPOINT, { method: "POST", headers: { "user-agent": AGENT, accept: "application/sparql-results+json", "content-type": "application/x-www-form-urlencoded" }, body: new URLSearchParams({ query: query(from, to) }), signal: AbortSignal.timeout(90_000) });
+      const res = await fetch(ENDPOINT, { method: "POST", headers: { "user-agent": AGENT, accept: "application/sparql-results+json", "content-type": "application/x-www-form-urlencoded" }, body: new URLSearchParams({ query: make(from, to) }), signal: AbortSignal.timeout(90_000) });
       status = res.status;
       if (res.ok) {
         const { results } = await res.json();
@@ -96,27 +124,34 @@ async function ask(from, to, tries = 4) {
 }
 
 /** One question at a time, and smaller ones when a question is too big. */
-async function collect(from, to) {
-  const rows = await ask(from, to);
+async function collect(make, from, to) {
+  const rows = await ask(make, from, to);
   await sleep(3000);
   if (rows) { console.log(`${from} to ${to - 1} pages: ${rows.length} rows`); return rows; }
   const half = Math.floor((from + to) / 2);
-  return [...await collect(from, half), ...await collect(half, to)];
+  return [...await collect(make, from, half), ...await collect(make, half, to)];
+}
+
+const listed = (names) => new Set(names.flatMap((name) => read(fs.readFileSync(new URL(`../names/${name}.txt`, import.meta.url), "utf8"))).map(fold));
+/** A bad answer never empties a list. */
+function save(file, names, least, about) {
+  const before = fs.existsSync(file) ? read(fs.readFileSync(file, "utf8")).length : 0;
+  if (names.length < least || names.length < before * 0.8) throw new Error(`Only ${names.length} names, and there were ${before}. Nothing was changed.`);
+  fs.writeFileSync(file, `# Made by scripts/update.mjs on ${new Date().toISOString().slice(0, 10)}. Do not change this file by hand: it is made again every month.\n${about}\n${names.join("\n")}\n`);
+  console.log(`${names.length} names, there were ${before}.`);
 }
 
 async function main() {
   const rows = [];
   const steps = [1000, 150, 100, 80, 65, 55, 48, 43, 39, 36, 34, 32, 31, 30].filter((step) => step > MIN).concat(MIN);
-  for (let i = 1; i < steps.length; i += 1) rows.push(...await collect(steps[i], steps[i - 1]));
-  const known = new Set(["closed", "famous", "removed"].flatMap((name) => read(fs.readFileSync(new URL(`../names/${name}.txt`, import.meta.url), "utf8"))).map(fold));
-  const names = build(rows, known);
-  const before = fs.existsSync(FILE) ? read(fs.readFileSync(FILE, "utf8")).length : 0;
-  // A bad answer never empties the list.
-  if (names.length < 2000 || names.length < before * 0.8) throw new Error(`Only ${names.length} names, and there were ${before}. Nothing was changed.`);
-  fs.writeFileSync(FILE, `# Made by scripts/update.mjs on ${new Date().toISOString().slice(0, 10)}. Do not change this file by hand: it is made again every month.
-# People born since ${OLDEST}, 18 or older, with a page in at least ${MIN} projects like Wikipedia, from Wikidata (CC0).
-# Names that are in closed.txt or famous.txt are left out here. Ordinary people can have these names too: flag, never block.
-${names.join("\n")}\n`);
-  console.log(`${names.length} names, there were ${before}.`);
+  for (let i = 1; i < steps.length; i += 1) rows.push(...await collect(query, steps[i], steps[i - 1]));
+  save(FILE, build(rows, listed(["closed", "famous", "removed"])), 2000, `# People born since ${OLDEST}, 18 or older, with a page in at least ${MIN} projects like Wikipedia, from Wikidata (CC0).
+# Names that are in closed.txt or famous.txt are left out here. Ordinary people can have these names too: flag, never block.`);
+
+  const found = [];
+  const parts = [1000, 100, 60, 45, 36, 30, 26, 23, 20].filter((step) => step > MIN_COMPANY).concat(MIN_COMPANY);
+  for (let i = 1; i < parts.length; i += 1) found.push(...await collect(companyQuery, parts[i], parts[i - 1]));
+  save(COMPANIES, buildCompanies(found, listed(["companies", "removed"])), 1000, `# Companies and organisations with a page in at least ${MIN_COMPANY} projects like Wikipedia, from Wikidata (CC0).
+# Many of these are ordinary words too. Only suspicious together with a word from official-words.txt, and then: flag, never block.`);
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();

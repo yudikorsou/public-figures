@@ -29,7 +29,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add names/wikidata.txt
+          git add names/wikidata.txt names/wikidata-companies.txt
           git diff --cached --quiet || git commit -m "Names from Wikidata, $(date -u +%Y-%m-%d)"
           git pull --rebase
           git push
