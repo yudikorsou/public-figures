@@ -1,0 +1,27 @@
+name: Check a proposal
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  proposal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # The script of this repository checks the proposal. The proposal itself is only read, never run.
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          path: proposal
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node base/scripts/contributions.mjs pr base proposal

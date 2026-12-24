@@ -1,0 +1,35 @@
+name: Add approved names
+
+on:
+  push:
+    branches: [main]
+    paths: ["professions/**", "names/removed.txt", "scripts/contributions.mjs"]
+
+permissions:
+  contents: write
+
+concurrency: community
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npm run check
+      # Is the lookup in Wikidata still working?
+      - run: node scripts/contributions.mjs live
+      - run: npm run build
+      - name: Save the list
+        run: |
+          [ -f names/community.txt ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add names/community.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "Names from the community"
+          git pull --rebase
+          git push

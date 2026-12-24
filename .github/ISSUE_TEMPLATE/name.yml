@@ -1,0 +1,41 @@
+name: Add names
+description: Names of public figures that others might pretend to be
+title: "Names: "
+body:
+  - type: dropdown
+    id: section
+    attributes:
+      label: Profession
+      options:
+        - Singers and bands
+        - Musicians and composers
+        - Music producers and DJs
+        - Actors
+        - Comedians
+        - YouTubers and video creators
+        - Streamers
+        - Football players
+        - Athletes
+        - Politicians and public leaders
+        - Crypto developers and founders
+        - Business leaders
+        - Writers and journalists
+        - TV and radio presenters
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: names
+    attributes:
+      label: Names
+      description: "One per line, with a link that shows who it is, like Wikipedia or an official website."
+      placeholder: "Name | https://link"
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Check
+      options:
+        - label: These are well-known people of 18 or older, and I opened the links.
+          required: true

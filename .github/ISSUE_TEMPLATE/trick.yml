@@ -1,0 +1,14 @@
+name: Report a trick
+description: A new way in which people write a famous name to pretend to be someone
+title: "Trick: "
+body:
+  - type: markdown
+    attributes:
+      value: "Do not name the account, and do not put a link to it here. Report the account on the platform itself."
+  - type: textarea
+    id: how
+    attributes:
+      label: How does the trick work?
+      placeholder: "For example: they put a word like giveaway behind the name."
+    validations:
+      required: true

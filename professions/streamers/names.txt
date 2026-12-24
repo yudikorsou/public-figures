@@ -1,0 +1,2 @@
+# Streamers. One per line: Name | https://link
+# See README.md in this folder. Names that are approved here go to names/community.txt by themselves.

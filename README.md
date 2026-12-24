@@ -4,6 +4,10 @@ Names of famous people and companies that others might try to impersonate. For w
 
 Being on this list says only one thing: this name is well known. It says nothing about the person, and nothing about someone who happens to have the same name.
 
+## Help with your AI
+
+You and your AI can help to collect names. Every profession has its own section with a prompt that you can copy: **[choose a profession](professions/README.md)**. Nothing is added before a person approves it. See [`CONTRIBUTING.md`](CONTRIBUTING.md), and for AI agents [`AGENTS.md`](AGENTS.md).
+
 ## The lists
 
 | File | What is in it | Meant for |
@@ -16,6 +20,7 @@ Being on this list says only one thing: this name is well known. It says nothing
 | [`names/wikidata-companies.txt`](names/wikidata-companies.txt) | Thousands more companies and organisations, made by a script every month | Only together with an official word, and then let a person look |
 | [`names/footballers.txt`](names/footballers.txt) | Football players from the whole world with a page in at least 10 projects like Wikipedia, made by a script every month | Allow it, but let a person look |
 | [`names/footballers-all.txt`](names/footballers-all.txt) | All other football players in Wikidata, also from small clubs | Only together with a word like `official` or `real`, and then let a person look |
+| `names/community.txt` | Names that people proposed in [`professions`](professions/README.md), checked and approved. The file is there after the first approved names. | Allow it, but let a person look |
 
 One name per line. Empty lines and lines with `#` are not names. A line with `!` in `famous.txt` is an ordinary name that only looks like a famous one, such as `!Christine`: never flag it.
 
@@ -53,7 +58,7 @@ To run it yourself: `npm run update` and `npm run update:players`, with Node.js 
 
 ## Add or remove a name
 
-Open an issue or a pull request. For `closed.txt`, the question is: would nearly everyone think of this one person? If many ordinary people have the name, it belongs in `famous.txt`.
+Use [a form](https://github.com/yudikorsou/public-figures/issues/new/choose) or a section in [`professions`](professions/README.md). For `closed.txt`, the question is: would nearly everyone think of this one person? If many ordinary people have the name, it belongs in `famous.txt`.
 
 Is your own name on a list, and do you want it removed? Open an issue. Names in `wikidata.txt` and the football lists come back every month, so for those we put it in [`names/removed.txt`](names/removed.txt), and the update leaves it out.
 

@@ -1,0 +1,19 @@
+name: Remove or correct a name
+description: Your own name, or a mistake
+title: "Remove: "
+body:
+  - type: markdown
+    attributes:
+      value: "Everyone can read this. Never put an ID, address or other private documents here."
+  - type: input
+    id: name
+    attributes:
+      label: Which name?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+    validations:
+      required: true
