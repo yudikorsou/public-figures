@@ -135,6 +135,7 @@ The lists made by hand were written with the help of AI, so there can be mistake
 Everything here is [CC0](LICENSE): use it for anything, without asking. The names come from:
 
 - [Wikidata](https://www.wikidata.org/wiki/Wikidata:Licensing), CC0
+- [MusicBrainz](https://musicbrainz.org/doc/MusicBrainz_Database), core data only, CC0
 - Pantheon 1.0: Yu, A. Z., Ronen, S., Hu, K., Lu, T., Hidalgo, C. A. (2016), [doi:10.7910/DVN/28201](https://doi.org/10.7910/DVN/28201), CC0
 - "Celebrities" from [dariusk/corpora](https://github.com/dariusk/corpora), CC0
 - Names added by hand
