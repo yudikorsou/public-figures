@@ -59,7 +59,7 @@ test("names per profession", () => {
   const more = sorter({ Q3: new Set(["writers", "politicians"]) }, new Set(), now);
   more.add([row(1, "Maya Vale", 4, "Q3")]);
   assert.deepEqual([more.lists("writers")[1], more.lists("politicians")[1]], [[], ["Maya Vale"]]);
-  assert.deepEqual(["Marshall Mathers", "Maya van der Vale", "Marshall Bruce Mathers III", "J. K. Vale", "The King", "King Vale", "maya vale", "Slim", "M V"].map(also), ["Marshall Mathers", "Maya van der Vale", "", "", "", "", "", "", ""]);
+  assert.deepEqual(["Marshall Mathers", "Maya van der Vale", "Marshall Bruce Mathers III", "J. K. Vale", "The King", "King Vale", "maya vale", "Slim", "Alex Ander"].map(also), ["Marshall Mathers", "Maya van der Vale", "", "", "", "", "", "", ""]);
   assert.match(alsoQuery(0, 12), /altLabel/);
   assert.match(belowQuery("Q1", true)(), /P279\? wd:Q1/);
   assert.ok(Object.values(GROUPS).every((group) => ["stars", "leaders"].includes(group.part) && group.least.length === 2));

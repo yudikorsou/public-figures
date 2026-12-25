@@ -64,11 +64,12 @@ export const bandQuery = (kind) => (from, to) => `SELECT ?p ?pages ?en ?mul WHER
 }`;
 
 const SMALL = new Set("van von der den de del della di da das dos la le el al bin ibn ten ter".split(" "));
-/** Another name of someone: "Marshall Mathers" for Eminem. These lists have nicknames and mistakes too, so only what looks like a first and last name. */
+/** Another name of someone: "Marshall Mathers" for Eminem. These lists have nicknames and mistakes too, so only what looks like a first and last name.
+ * Short ones are often an ordinary first name when written as one word: Alex Ander, Mary Beth. */
 export function also(text) {
   const name = tidy(text);
   const words = name.split(" ");
-  return name && words.every((word, n) => /^\p{Lu}[\p{L}\p{M}'’-]{2,}$/u.test(word) || (n > 0 && n < words.length - 1 && SMALL.has(word.toLowerCase()))) && !/^(Miss|Mrs|Sir|Lady|Lord|Prince|Princess|King|Queen|President|Doctor|Saint|Little|Big|Young|Old|Mister|Uncle|Father|Mother|Sister|Brother|Pope|General|Captain|Judge|Senator|Baron|Count|Countess|Duke|Duchess)$/.test(words[0]) ? name : "";
+  return name && fold(name).length >= 10 && words.every((word, n) => /^\p{Lu}[\p{L}\p{M}'’-]{2,}$/u.test(word) || (n > 0 && n < words.length - 1 && SMALL.has(word.toLowerCase()))) && !/^(Miss|Mrs|Sir|Lady|Lord|Prince|Princess|King|Queen|President|Doctor|Saint|Little|Big|Young|Old|Mister|Uncle|Father|Mother|Sister|Brother|Pope|General|Captain|Judge|Senator|Baron|Count|Countess|Duke|Duchess)$/.test(words[0]) ? name : "";
 }
 
 /** Collects names a part at a time, because all answers together are too big to keep. jobs: { Q33999: ["actors"] }. */
