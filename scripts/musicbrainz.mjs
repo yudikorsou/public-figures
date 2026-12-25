@@ -16,8 +16,8 @@ const STAGE = { releases: 25, works: 6 };
 // Nobody under 18. Without a date of birth: someone whose first release is this many years old.
 const YEARS = 15;
 
-// The tables that are used, with the number of columns. When MusicBrainz changes a table, this has to be looked at again.
-const COLUMNS = { artist: 18, artist_alias: 15, artist_credit_name: 5, release_group: 7, release: 13, release_country: 5, release_unknown_country: 4 };
+// The tables that are used, with the number of columns. The bigger number is with the column edits_pending, which MusicBrainz is taking away. When MusicBrainz changes a table, this has to be looked at again.
+const COLUMNS = { artist: [18, 19], artist_alias: [15, 16], artist_credit_name: [5], release_group: [7, 8], release: [13, 14], release_country: [5], release_unknown_country: [4] };
 export const TABLES = Object.keys(COLUMNS);
 
 const text = (value) => (value === "\\N" ? "" : value.replace(/\\(.)/g, (_, c) => ({ t: " ", n: " ", r: " " })[c] ?? c));
@@ -27,7 +27,7 @@ async function* rows(folder, table) {
   let first = true;
   for await (const line of readline.createInterface({ input: fs.createReadStream(path.join(folder, table)), crlfDelay: Infinity })) {
     const row = line.split("\t");
-    if (first && row.length !== COLUMNS[table]) throw new Error(`The table ${table} of MusicBrainz has ${row.length} columns now, and not ${COLUMNS[table]}. Look at scripts/musicbrainz.mjs again.`);
+    if (first && !COLUMNS[table].includes(row.length)) throw new Error(`The table ${table} of MusicBrainz has ${row.length} columns now, and not ${COLUMNS[table].join(" or ")}. Look at scripts/musicbrainz.mjs again.`);
     first = false;
     yield row;
   }
@@ -70,7 +70,7 @@ export async function artists(folder, least = OTHERS) {
     found.set(id, { name: text(row[2]), group: row[10] !== "1", born, first: allFirst.get(id), releases: allReleases.get(id), works: allWorks.get(id), also: [] });
   }
   // 1 another artist name, 2 the legal name. Not: 3, which are only mistakes that people make in the search box.
-  for await (const row of rows(folder, "artist_alias")) if (["1", "2"].includes(row[5])) found.get(Number(row[1]))?.also.push(text(row[2]));
+  for await (const row of rows(folder, "artist_alias")) if (["1", "2"].includes(row[row.length - 10])) found.get(Number(row[1]))?.also.push(text(row[2]));
   return [...found.values()];
 }
 
