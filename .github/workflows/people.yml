@@ -5,6 +5,10 @@ on:
     # Every month, on the 5th.
     - cron: "17 4 5 * *"
   workflow_dispatch:
+    inputs:
+      parts:
+        description: Which parts
+        default: '["stars", "leaders", "names"]'
   push:
     branches: [main]
     paths: ["scripts/people.mjs"]
@@ -18,19 +22,28 @@ concurrency: update
 jobs:
   update:
     runs-on: ubuntu-latest
+    strategy:
+      # One after the other. When one does not work, the others still do.
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(inputs.parts || '["stars", "leaders", "names"]') }}
     timeout-minutes: 340
     steps:
       - uses: actions/checkout@v5
+        with:
+          # Also what the part before this one saved.
+          ref: main
       - uses: actions/setup-node@v5
         with:
           node-version: 22
-      - run: npm run update:people
+      - run: npm run update:people -- ${{ matrix.part }}
       - run: npm test
       - name: Save the new list
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add names
-          git diff --cached --quiet || git commit -m "Names per profession from Wikidata, $(date -u +%Y-%m-%d)"
+          git diff --cached --quiet || git commit -m "Names per profession from Wikidata (${{ matrix.part }}), $(date -u +%Y-%m-%d)"
           git pull --rebase
           git push

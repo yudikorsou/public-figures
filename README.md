@@ -32,6 +32,23 @@ You and your AI can help to collect names. Every profession has its own section 
 | [`names/creators-all.txt`](names/creators-all.txt) | The same, with a page in 3 to 9 projects | Only together with a word like `official` or `real`, and then let a person look |
 | [`names/athletes.txt`](names/athletes.txt) | Athletes in all other sports with a page in at least 10 projects like Wikipedia, made by a script every month | Allow it, but let a person look |
 | [`names/athletes-all.txt`](names/athletes-all.txt) | The same, with a page in 3 to 9 projects | Only together with a word like `official` or `real`, and then let a person look |
+| [`names/politicians.txt`](names/politicians.txt) | Politicians, activists and judges with a page in at least 10 projects like Wikipedia, made by a script every month | Allow it, but let a person look |
+| [`names/politicians-all.txt`](names/politicians-all.txt) | The same, with a page in 3 to 9 projects | Only together with a word like `official` or `real`, and then let a person look |
+| [`names/presenters.txt`](names/presenters.txt) | Presenters on TV and radio with a page in at least 10 projects like Wikipedia, made by a script every month | Allow it, but let a person look |
+| [`names/presenters-all.txt`](names/presenters-all.txt) | The same, with a page in 3 to 9 projects | Only together with a word like `official` or `real`, and then let a person look |
+| [`names/journalists.txt`](names/journalists.txt) | Journalists with a page in at least 10 projects like Wikipedia, made by a script every month | Allow it, but let a person look |
+| [`names/journalists-all.txt`](names/journalists-all.txt) | The same, with a page in 3 to 9 projects | Only together with a word like `official` or `real`, and then let a person look |
+| [`names/writers.txt`](names/writers.txt) | Writers and poets with a page in at least 10 projects like Wikipedia, made by a script every month | Allow it, but let a person look |
+| [`names/writers-all.txt`](names/writers-all.txt) | The same, with a page in 5 to 9 projects | Only together with a word like `official` or `real`, and then let a person look |
+| [`names/business.txt`](names/business.txt) | Business people and founders with a page in at least 10 projects like Wikipedia, made by a script every month | Allow it, but let a person look |
+| [`names/business-all.txt`](names/business-all.txt) | The same, with a page in 5 to 9 projects | Only together with a word like `official` or `real`, and then let a person look |
+| [`names/models.txt`](names/models.txt) | Models with a page in at least 10 projects like Wikipedia, made by a script every month | Allow it, but let a person look |
+| [`names/models-all.txt`](names/models-all.txt) | The same, with a page in 3 to 9 projects | Only together with a word like `official` or `real`, and then let a person look |
+| [`names/scientists.txt`](names/scientists.txt) | Scientists with a page in at least 10 projects like Wikipedia, made by a script every month | Allow it, but let a person look |
+| [`names/scientists-all.txt`](names/scientists-all.txt) | The same, with a page in 5 to 9 projects | Only together with a word like `official` or `real`, and then let a person look |
+| [`names/filmmakers.txt`](names/filmmakers.txt) | Film directors and producers with a page in at least 10 projects like Wikipedia, made by a script every month | Allow it, but let a person look |
+| [`names/filmmakers-all.txt`](names/filmmakers-all.txt) | The same, with a page in 5 to 9 projects | Only together with a word like `official` or `real`, and then let a person look |
+| [`names/also-known-as.txt`](names/also-known-as.txt) | Other names of well-known people, such as Marshall Mathers for Eminem, made by a script every month | Allow it, but let a person look |
 | [`names/stage-names.txt`](names/stage-names.txt) | Stage names of one word, made by a script every month. Many are ordinary words too. | Only together with a word like `official` or `real`, and then let a person look |
 | `names/community.txt` | Names that people proposed in [`professions`](professions/README.md), checked and approved. The file is there after the first approved names. | Allow it, but let a person look |
 
@@ -58,6 +75,23 @@ https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/creators.
 https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/creators-all.txt
 https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/athletes.txt
 https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/athletes-all.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/politicians.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/politicians-all.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/presenters.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/presenters-all.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/journalists.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/journalists-all.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/writers.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/writers-all.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/business.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/business-all.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/models.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/models-all.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/scientists.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/scientists-all.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/filmmakers.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/filmmakers-all.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/also-known-as.txt
 https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/stage-names.txt
 ```
 
@@ -78,10 +112,10 @@ On the 3rd of every month GitHub runs [`scripts/update.mjs`](scripts/update.mjs)
 - Only names. No birth dates, accounts, pictures or anything else are kept.
 - Companies and organisations with a page in at least 20 projects go in `names/wikidata-companies.txt`.
 - On the 4th, football players go in `names/footballers.txt` and `names/footballers-all.txt`. New players are added when they are in Wikidata and 18 or older.
-- On the 5th, the lists per profession are made, by [`scripts/people.mjs`](scripts/people.mjs): music, bands, actors, comedians, creators and athletes.
+- On the 5th, the lists per profession are made, by [`scripts/people.mjs`](scripts/people.mjs): music, bands, actors, comedians, creators, athletes, politicians, presenters, journalists, writers, business people, models, scientists and film-makers. After that come other names of well-known people.
 - The lists made by hand are never changed by the script. When the answer looks wrong, such as far fewer names than before, nothing is changed.
 
-To run it yourself: `npm run update`, `npm run update:players` and `npm run update:people`, with Node.js 20 or newer. To check the lists: `npm test`.
+To run it yourself: `npm run update`, `npm run update:players` and `npm run update:people -- stars` (or `leaders`, or `names`), with Node.js 20 or newer. To check the lists: `npm test`.
 
 ## Add or remove a name
 
