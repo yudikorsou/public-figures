@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { GROUPS, also, alsoQuery, peopleQuery, sortBands, sorter } from "../scripts/people.mjs";
+import { GROUPS, also, alsoQuery, belowQuery, peopleQuery, sortBands, sorter } from "../scripts/people.mjs";
 import { adult, build, buildCompanies, buildPlayers, company, fold, ordinary, pen, playerQuery, read, tidy } from "../scripts/update.mjs";
 
 const list = (name) => { const file = new URL(`../names/${name}.txt`, import.meta.url); return fs.existsSync(file) ? read(fs.readFileSync(file, "utf8")) : []; };
@@ -61,6 +61,7 @@ test("names per profession", () => {
   assert.deepEqual([more.lists("writers")[1], more.lists("politicians")[1]], [[], ["Maya Vale"]]);
   assert.deepEqual(["Marshall Mathers", "Maya van der Vale", "Marshall Bruce Mathers III", "J. K. Vale", "The King", "King Vale", "maya vale", "Slim", "M V"].map(also), ["Marshall Mathers", "Maya van der Vale", "", "", "", "", "", "", ""]);
   assert.match(alsoQuery(0, 12), /altLabel/);
+  assert.match(belowQuery("Q1", true)(), /P279\? wd:Q1/);
   assert.ok(Object.values(GROUPS).every((group) => ["stars", "leaders"].includes(group.part) && group.least.length === 2));
   assert.match(peopleQuery(["Q1", "Q2"])(0, 12), /IN \(wd:Q1, wd:Q2\)/);
 });

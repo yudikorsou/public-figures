@@ -17,11 +17,11 @@ export const GROUPS = {
   actors: { part: "stars", about: "Actors in films, series and theatre", roots: { Q33999: /^actor$/ }, least: [5000, 5000] },
   creators: { part: "stars", about: "YouTubers, streamers and influencers", roots: { Q17125263: /^youtuber$/, Q2906862: /influencer$/ }, least: [200, 200] },
   athletes: { part: "stars", about: "Athletes in all sports except football (soccer), which has its own lists", roots: { Q2066131: /^athlete$/ }, without: "Q937857", least: [5000, 10000] },
-  politicians: { part: "leaders", about: "Politicians, activists and judges", roots: { Q82955: /^politician$/, Q15253558: /^activist$/, Q16533: /^judge$/ }, least: [3000, 3000] },
+  politicians: { part: "leaders", about: "Politicians, activists and judges", direct: true, roots: { Q82955: /^politician$/, Q15253558: /^activist$/, Q16533: /^judge$/ }, least: [3000, 3000] },
   presenters: { part: "leaders", about: "Presenters on TV and radio", roots: { Q947873: /^television presenter$/, Q2722764: /^radio (personality|host|presenter)$/ }, least: [500, 500] },
   journalists: { part: "leaders", about: "Journalists", roots: { Q1930187: /^journalist$/ }, least: [1000, 1000] },
   writers: { part: "leaders", about: "Writers and poets", roots: { Q36180: /^writer$/ }, others: 5, least: [3000, 3000] },
-  business: { part: "leaders", about: "Business people and founders", roots: { Q43845: /^business ?person$/, Q131524: /^entrepreneur$/ }, others: 5, least: [500, 500] },
+  business: { part: "leaders", about: "Business people and founders", direct: true, roots: { Q43845: /^business ?person$/, Q131524: /^entrepreneur$/ }, others: 5, least: [500, 500] },
   models: { part: "leaders", about: "Models", roots: { Q4610556: /^model$/ }, least: [300, 300] },
   scientists: { part: "leaders", about: "Scientists", roots: { Q901: /^scientist$/ }, others: 5, least: [2000, 2000] },
   filmmakers: { part: "leaders", about: "Film directors and producers", roots: { Q2526255: /^film director$/, Q3282637: /^film producer$/ }, others: 5, least: [1000, 1000] },
@@ -30,7 +30,8 @@ const BAND = "Q215380";
 
 const idOf = (url) => /Q\d+$/.exec(url)?.[0] ?? "";
 export const labelQuery = (ids) => () => `SELECT ?p ?en WHERE { VALUES ?p { ${ids.map((id) => `wd:${id}`).join(" ")} } ?p rdfs:label ?en. FILTER(LANG(?en) = "en") }`;
-export const belowQuery = (id) => () => `SELECT DISTINCT ?p WHERE { ?p wdt:P279* wd:${id}. }`;
+// direct: only one step below. Below "politician" Wikidata has every single office in the world.
+export const belowQuery = (id, direct = false) => () => `SELECT DISTINCT ?p WHERE { ?p wdt:P279${direct ? "?" : "*"} wd:${id}. }`;
 export const peopleQuery = (jobs) => (from, to) => `SELECT ?p ?born ?pages ?job ?en ?mul ?pen WHERE {
   hint:Query hint:optimizer "None".
   ?p wdt:P569 ?born. hint:Prior hint:rangeSafe true.
@@ -134,20 +135,22 @@ async function main(part) {
   if (part === "names") return alsoKnownAs();
   if (!Object.values(GROUPS).some((group) => group.part === part)) throw new Error('Use "stars", "leaders" or "names".');
   const mine = Object.entries(GROUPS).filter(([, group]) => group.part === part);
-  const below = async (id) => (await ask(belowQuery(id), 0, 1)).map((row) => idOf(row.p)).filter(Boolean);
+  const below = async (id, direct) => (await ask(belowQuery(id, direct), 0, 1)).map((row) => idOf(row.p)).filter(Boolean);
   const roots = mine.flatMap(([, group]) => Object.keys(group.roots));
   const labels = Object.fromEntries((await ask(labelQuery(roots), 0, 1)).map((row) => [idOf(row.p), row.en]));
   const jobs = {};
   const wrong = mine.flatMap(([group, { roots: wanted }]) => Object.entries(wanted).filter(([id, right]) => !right.test(String(labels[id] ?? "").toLowerCase())).map(([id]) => `${id} is "${labels[id]}" in Wikidata, and that is not right for ${group}.`));
   if (wrong.length) throw new Error(wrong.join("\n"));
-  for (const [group, { roots: wanted, without }] of mine) {
+  for (const [group, { roots: wanted, without, direct }] of mine) {
     const not = new Set(without ? await below(without) : []);
     for (const id of Object.keys(wanted)) {
-      for (const job of await below(id)) if (!not.has(job)) (jobs[job] ??= new Set()).add(group);
+      for (const job of await below(id, direct)) if (!not.has(job)) (jobs[job] ??= new Set()).add(group);
       await new Promise((done) => setTimeout(done, 1000));
     }
     console.log(`${group}: ${Object.values(jobs).filter((set) => set.has(group)).length} professions`);
   }
+  // A longer question is refused.
+  if (Object.keys(jobs).length > 6000) throw new Error(`${Object.keys(jobs).length} professions are too many for one question.`);
   if (process.argv[3] === "probe") return;
 
   const removed = listed(["closed", "famous", "removed"]);

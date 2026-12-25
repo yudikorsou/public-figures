@@ -132,7 +132,7 @@ export async function ask(make, from, to, tries = 4) {
         return results.bindings.map((row) => Object.fromEntries(Object.entries(row).map(([key, { value }]) => [key, value])));
       }
       // Not allowed: asking again does not help.
-      if (status === 403) throw Object.assign(new Error(`Wikidata refused: ${(await res.text()).slice(0, 300)}`), { final: true });
+      if (status === 403 || status === 413) throw Object.assign(new Error(`Wikidata refused: ${(await res.text()).slice(0, 300)}`), { final: true });
       if (status === 429) { await sleep(Math.min(Number(res.headers.get("retry-after")) || 60, 300) * 1000); continue; }
     } catch (error) {
       if (error.final) throw error;
