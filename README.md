@@ -48,6 +48,8 @@ You and your AI can help to collect names. Every profession has its own section 
 | [`names/scientists-all.txt`](names/scientists-all.txt) | The same, with a page in 5 to 9 projects | Only together with a word like `official` or `real`, and then let a person look |
 | [`names/filmmakers.txt`](names/filmmakers.txt) | Film directors and producers with a page in at least 10 projects like Wikipedia, made by a script every month | Allow it, but let a person look |
 | [`names/filmmakers-all.txt`](names/filmmakers-all.txt) | The same, with a page in 5 to 9 projects | Only together with a word like `official` or `real`, and then let a person look |
+| `names/musicbrainz.txt` | Music artists and groups with at least 40 releases that are not on another list, and their other names, from [MusicBrainz](https://musicbrainz.org), made by a script every month | Allow it, but let a person look |
+| `names/musicbrainz-all.txt` | The same with at least 12 releases, and stage names of one word | Only together with a word like `official` or `real`, and then let a person look |
 | [`names/also-known-as.txt`](names/also-known-as.txt) | Other names of well-known people, such as Marshall Mathers for Eminem, made by a script every month | Allow it, but let a person look |
 | [`names/stage-names.txt`](names/stage-names.txt) | Stage names of one word, made by a script every month. Many are ordinary words too. | Only together with a word like `official` or `real`, and then let a person look |
 | `names/community.txt` | Names that people proposed in [`professions`](professions/README.md), checked and approved. The file is there after the first approved names. | Allow it, but let a person look |
@@ -92,6 +94,8 @@ https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/scientist
 https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/filmmakers.txt
 https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/filmmakers-all.txt
 https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/also-known-as.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/musicbrainz.txt
+https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/musicbrainz-all.txt
 https://raw.githubusercontent.com/yudikorsou/public-figures/main/names/stage-names.txt
 ```
 
@@ -113,6 +117,7 @@ On the 3rd of every month GitHub runs [`scripts/update.mjs`](scripts/update.mjs)
 - Companies and organisations with a page in at least 20 projects go in `names/wikidata-companies.txt`.
 - On the 4th, football players go in `names/footballers.txt` and `names/footballers-all.txt`. New players are added when they are in Wikidata and 18 or older.
 - On the 5th, the lists per profession are made, by [`scripts/people.mjs`](scripts/people.mjs): music, bands, actors, comedians, creators, athletes, politicians, presenters, journalists, writers, business people, models, scientists and film-makers. After that come other names of well-known people.
+- On the 8th, music artists from MusicBrainz are added, by [`scripts/musicbrainz.mjs`](scripts/musicbrainz.mjs). It uses only the core data, which is CC0. Ratings and tags have another licence and are not used.
 - The lists made by hand are never changed by the script. When the answer looks wrong, such as far fewer names than before, nothing is changed.
 
 To run it yourself: `npm run update`, `npm run update:players` and `npm run update:people -- stars` (or `leaders`, or `names`), with Node.js 20 or newer. To check the lists: `npm test`.
