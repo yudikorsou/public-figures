@@ -1,0 +1,61 @@
+name: Update from MusicBrainz
+
+on:
+  schedule:
+    # Every month, on the 8th, after the other lists.
+    - cron: "17 4 8 * *"
+  workflow_dispatch:
+    inputs:
+      look:
+        description: Only look, and save nothing
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      FROM: https://data.metabrainz.org/pub/musicbrainz/data/fullexport
+      AGENT: public-figures/1.0 (https://github.com/yudikorsou/public-figures)
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: sudo apt-get install -y -q lbzip2
+      # Only the tables that are needed are kept. The checksum shows if the whole file came through.
+      - name: Download
+        shell: bash
+        run: |
+          set -euo pipefail
+          latest=$(curl -fsS --retry 5 -A "$AGENT" "$FROM/LATEST" | tr -d '[:space:]')
+          [[ "$latest" =~ ^[0-9]{8}-[0-9]{6}$ ]]
+          echo "MusicBrainz of $latest"
+          curl -fsS --retry 5 -A "$AGENT" "$FROM/$latest/SHA256SUMS" | grep -E ' \*?mbdump\.tar\.bz2$' | cut -d' ' -f1 > want
+          mkdir -p "$RUNNER_TEMP/mb"
+          mkfifo copy
+          sha256sum < copy | cut -d' ' -f1 > got &
+          curl -fsS -A "$AGENT" "$FROM/$latest/mbdump.tar.bz2" | tee copy | lbzip2 -dc | tar -x -C "$RUNNER_TEMP/mb" mbdump/artist mbdump/artist_alias mbdump/artist_credit_name mbdump/release_group mbdump/release mbdump/release_country mbdump/release_unknown_country
+          wait
+          cmp want got
+          rm want got copy
+          ls -l "$RUNNER_TEMP/mb/mbdump"
+      - run: node --max-old-space-size=8192 scripts/musicbrainz.mjs "$RUNNER_TEMP/mb/mbdump" ${{ inputs.look && 'look' || '' }}
+      - run: npm test
+      - name: Save the new list
+        if: ${{ !inputs.look }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add names
+          git diff --cached --quiet || git commit -m "Names from MusicBrainz, $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push
