@@ -1,6 +1,6 @@
 # TV and radio presenters
 
-This section is for presenters, news readers, chefs, models and other people known from TV or radio. Contestants of a show only when they stayed well known afterwards.
+This section is for presenters, news readers, chefs and other people known from TV or radio. Contestants of a show only when they stayed well known afterwards.
 
 ## Help with your AI
 
@@ -18,7 +18,7 @@ No GitHub experience, or only one name? [Fill in the form](https://github.com/yu
 ```text
 You help to collect names of public figures for an open list. Websites use the list to notice people who pretend to be someone famous.
 
-Find well-known presenters, news readers, chefs, models and other people known from TV or radio.
+Find well-known presenters, news readers, chefs and other people known from TV or radio.
 Country, region or language: [FILL IN, for example: Brazil]
 How many: at most 50
 

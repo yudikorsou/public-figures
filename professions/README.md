@@ -17,6 +17,7 @@ Every profession has its own section, with an explanation and a prompt that you 
 | [Crypto developers and founders](crypto-developers/README.md) | Developers, researchers and founders in crypto |
 | [Business leaders](business-leaders/README.md) | Founders, directors and investors that the public knows |
 | [Writers and journalists](writers-and-journalists/README.md) | Writers, poets, journalists and critics |
-| [TV and radio presenters](tv-and-radio/README.md) | Presenters, news readers, chefs, models and other people known from TV or radio |
+| [Models](models/README.md) | Fashion models, photo models and winners of big beauty contests |
+| [TV and radio presenters](tv-and-radio/README.md) | Presenters, news readers, chefs and other people known from TV or radio |
 
 Is a profession missing? [Open an issue](https://github.com/yudikorsou/public-figures/issues/new).
